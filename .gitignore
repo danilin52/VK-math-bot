@@ -1,0 +1,25 @@
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Секреты и локальные настройки
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Временные файлы, создаваемые ботом при работе
+input_*.png
+answer_*.png
+answer_steps.png
+processed_formula.png
+
+# Прочее
+*.log
