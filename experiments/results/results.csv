@@ -1,0 +1,1351 @@
+formula_id,category,condition,pipeline,seed,selected_mode,ground_truth,prediction,exact_match,cer,prep_time_s,rec_time_s
+0,limit,clean,baseline,11,,\lim_{x \to 0} \frac{\sin x}{x},\operatorname{liIII}_{x\to0}{\frac{\sin x}{x}},False,0.7143,0.0,0.411
+0,limit,clean,baseline,22,,\lim_{x \to 0} \frac{\sin x}{x},\operatorname{lim}_{x\to0}{\frac{\sin x}{x}},True,0.0,0.0,0.357
+0,limit,clean,baseline,33,,\lim_{x \to 0} \frac{\sin x}{x},\operatorname{lim}_{x\to0}{\frac{\sin x}{x}},True,0.0,0.0,0.355
+0,limit,clean,full,11,,\lim_{x \to 0} \frac{\sin x}{x},\begin{array}{c}{{\ {\sum}\displaystyle\sum_{1}\sum_{i}\frac{\sin x}{\sqrt{}}}}\end{array},False,1.8095,0.0958,0.777
+0,limit,clean,full,22,,\lim_{x \to 0} \frac{\sin x}{x},\begin{array}{c}{{\ {\sum}\displaystyle\sum_{1}\sum_{i}\frac{\sin{\mathcal{X}}}{\mathcal{L}}}}\end{array},False,2.4286,0.0987,0.745
+0,limit,clean,full,33,,\lim_{x \to 0} \frac{\sin x}{x},\begin{array}{c}{{\ {\sum}\displaystyle\sum_{1}\sum_{i}\frac{\sin{\mathcal{X}}}{\mathcal{L}}}}\end{array},False,2.4286,0.0898,0.721
+0,limit,clean,adaptive,11,clean,\lim_{x \to 0} \frac{\sin x}{x},\operatorname{liIII}_{x\to0}{\frac{\sin x}{x}},False,0.7143,0.0019,0.37
+0,limit,clean,adaptive,22,clean,\lim_{x \to 0} \frac{\sin x}{x},\operatorname{lim}_{x\to0}{\frac{\sin x}{x}},True,0.0,0.0022,0.357
+0,limit,clean,adaptive,33,clean,\lim_{x \to 0} \frac{\sin x}{x},\operatorname{lim}_{x\to0}{\frac{\sin x}{x}},True,0.0,0.0021,0.358
+0,limit,blur,baseline,11,,\lim_{x \to 0} \frac{\sin x}{x},\begin{array}{r}{\mathbf{i}\mathbf{j}\mathbf{l}\mathbf{j}+{\boldsymbol{x}}}\\ {T\to0}\end{array},False,2.9524,0.0,0.638
+0,limit,blur,baseline,22,,\lim_{x \to 0} \frac{\sin x}{x},\begin{array}{r}{\mathbf{i}\mathbf{j}\mathbf{l}\mathbf{j}+{\boldsymbol{x}}}\\ {T\to0}\end{array},False,2.9524,0.0,0.619
+0,limit,blur,baseline,33,,\lim_{x \to 0} \frac{\sin x}{x},\begin{array}{r}{\mathbf{i}\mathbf{j}\mathbf{l}\mathbf{j}+{\boldsymbol{x}}}\\ {T\to0}\end{array},False,2.9524,0.0,0.613
+0,limit,blur,full,11,,\lim_{x \to 0} \frac{\sin x}{x},\begin{array}{c}{{\mid\sum_{I}\mathbf{\hat{I}}\mathbf{\hat{I}}\Pi\ L\Delta\ l^{I}}}\\ {{\d r^{\prime}\ \cdot\left\langle\frac{1}{2}~^{I}}}\end{array}\right.,False,4.381,0.0967,1.467
+0,limit,blur,full,22,,\lim_{x \to 0} \frac{\sin x}{x},\begin{array}{c}{{\mid\sum_{I}\d m_{1}\frac{\sin\lambda^{\prime}}{\sqrt{J}}}}\end{array},False,2.4286,0.0848,0.654
+0,limit,blur,full,33,,\lim_{x \to 0} \frac{\sin x}{x},"\begin{array}{c}{{\mid\sum_{I}\Pi\Im\quad\geq\frac{\sin\nu}{\mid\Omega\mid\Delta^{\prime}}}}\\ {{\quad,\qquad}}\end{array}",False,3.2857,0.094,0.842
+0,limit,blur,adaptive,11,blur,\lim_{x \to 0} \frac{\sin x}{x},\operatorname*{lim}_{x\to0}{\frac{\sin x}{x}},True,0.0,0.0878,0.352
+0,limit,blur,adaptive,22,blur,\lim_{x \to 0} \frac{\sin x}{x},\operatorname*{lim}_{x\to0}{\frac{\sin x}{x}},True,0.0,0.0831,0.37
+0,limit,blur,adaptive,33,blur,\lim_{x \to 0} \frac{\sin x}{x},\operatorname*{lim}_{x\to0}{\frac{\sin x}{x}},True,0.0,0.0767,0.363
+0,limit,noise,baseline,11,,\lim_{x \to 0} \frac{\sin x}{x},\operatorname{lim}_{x\to0}{\frac{\sin x}{x}},True,0.0,0.0,0.362
+0,limit,noise,baseline,22,,\lim_{x \to 0} \frac{\sin x}{x},\operatorname{lim}_{x\to0}{\frac{\sin x}{x}},True,0.0,0.0,0.357
+0,limit,noise,baseline,33,,\lim_{x \to 0} \frac{\sin x}{x},\operatorname{lim}_{x\to0}{\frac{\sin x}{x}},True,0.0,0.0,0.36
+0,limit,noise,full,11,,\lim_{x \to 0} \frac{\sin x}{x},\begin{array}{l}{{\mathrm{liII}\displaystyle\Omega{\stackrel{\sin{x}}}{x}}}\end{array},False,1.9048,0.0936,0.558
+0,limit,noise,full,22,,\lim_{x \to 0} \frac{\sin x}{x},\begin{array}{l}{{\mathrm{liIIn}{\frac{\sin x}{x}}}}\\ {{\mathrm{z\to0}}}\end{array},False,2.0476,0.0932,0.765
+0,limit,noise,full,33,,\lim_{x \to 0} \frac{\sin x}{x},\begin{array}{r}{\mathbf{i}\mathbf{I}\mathbf{I}\mathbf{D}{\frac{\sin x}{x}}}\\ {x\to0}\end{array},False,2.619,0.0999,0.713
+0,limit,noise,adaptive,11,noise,\lim_{x \to 0} \frac{\sin x}{x},\operatorname*{lim}_{x\to0}{\frac{\sin x}{x}},True,0.0,0.0035,0.357
+0,limit,noise,adaptive,22,noise,\lim_{x \to 0} \frac{\sin x}{x},\operatorname*{lim}_{x\to0}{\frac{\sin x}{x}},True,0.0,0.0037,0.355
+0,limit,noise,adaptive,33,noise,\lim_{x \to 0} \frac{\sin x}{x},\operatorname*{lim}_{x\to0}{\frac{\sin x}{x}},True,0.0,0.0036,0.352
+0,limit,lowres,baseline,11,,\lim_{x \to 0} \frac{\sin x}{x},\operatorname{liIII}_{X\to0}{\frac{\sin x}{X}},False,0.8095,0.0,0.325
+0,limit,lowres,baseline,22,,\lim_{x \to 0} \frac{\sin x}{x},\begin{array}{c}{{\vert\mathbf{\sinh}x\ ~}}\\ {{x\rightarrow}}\end{array},False,1.7619,0.0,0.419
+0,limit,lowres,baseline,33,,\lim_{x \to 0} \frac{\sin x}{x},\begin{array}{r}{\ {\Big|}\displaystyle{\prod_{X\to\cdot}^{}{\frac{\sin\left(X\right)}{X}}}}\end{array},False,1.9524,0.0,0.686
+0,limit,lowres,full,11,,\lim_{x \to 0} \frac{\sin x}{x},"\prod_{l^{*}\mathbf{\hat{l}}^{*}\mathbf{\hat{l}},(l)}{\frac{\sin\mathbf{l}\cdot l^{*}}{l^{2}}}",False,2.5238,0.0288,0.787
+0,limit,lowres,full,22,,\lim_{x \to 0} \frac{\sin x}{x},\begin{array}{c}{{\left|\mathbf{\hat{l}}_{1}\right|\mathbf{\hat{l}}_{1}\geq\mathbf{\hat{l}}_{11}\cdot t^{2}}}\\ {{r}\mathbf{\hat{l}}_{2}}\end{array},False,3.9524,0.0301,1.353
+0,limit,lowres,full,33,,\lim_{x \to 0} \frac{\sin x}{x},"\begin{array}{c}{{\left|\mathbf{\hat{l}},\mathbf{\hat{l}}\right|\mathbf{\hat{l}}\uparrow_{1}\geq s}}\\ {{r}}\end{array}",False,3.1905,0.0309,0.918
+0,limit,lowres,adaptive,11,lowres,\lim_{x \to 0} \frac{\sin x}{x},\operatorname{liIII}_{x\to0}{\frac{\sin x}{x}},False,0.7143,0.0272,0.335
+0,limit,lowres,adaptive,22,lowres,\lim_{x \to 0} \frac{\sin x}{x},"\begin{array}{c}{{\mathrm{l{III}}\mathrm{kin}\,x}}\\ {{x\to0}}\end{array}",False,1.9524,0.035,0.539
+0,limit,lowres,adaptive,33,lowres,\lim_{x \to 0} \frac{\sin x}{x},"\begin{array}{l}{{\mathrm{l{III}}\mathrm{sin}\,x}}\\ {{x\to0}}\end{array}",False,1.9048,0.028,0.535
+0,limit,photo,baseline,11,,\lim_{x \to 0} \frac{\sin x}{x},\begin{array}{c}{{\vdots}}\\ {{x{\bmod{x}}}}\end{array},False,1.4286,0.0,0.408
+0,limit,photo,baseline,22,,\lim_{x \to 0} \frac{\sin x}{x},\frac{\sinh{2}\mathrm{H}_{\mathrm{\Delta}}\mathrm{kin}\cdot x}{x_{\mathrm{\Delta}}\quad x},False,2.5714,0.0,0.623
+0,limit,photo,baseline,33,,\lim_{x \to 0} \frac{\sin x}{x},\frac{\textstyle\sum_{\scriptstyle C\mid\Omega\mid X}}{x\rightarrow0},False,1.1905,0.0,0.36
+0,limit,photo,full,11,,\lim_{x \to 0} \frac{\sin x}{x},\operatorname*{lim}_{x\to0}{\frac{\sin x}{x}},True,0.0,0.1597,0.362
+0,limit,photo,full,22,,\lim_{x \to 0} \frac{\sin x}{x},\operatorname*{lim}_{x\to0}{\frac{\sin x}{x}},True,0.0,0.1564,0.351
+0,limit,photo,full,33,,\lim_{x \to 0} \frac{\sin x}{x},\operatorname*{lim}_{x\to0}{\frac{\sin x}{x}},True,0.0,0.1658,0.351
+0,limit,photo,adaptive,11,photo,\lim_{x \to 0} \frac{\sin x}{x},\frac{\sin\theta}{x\!\rightarrow\!0}{\frac{\sin x}{x}},False,0.8095,0.0049,0.347
+0,limit,photo,adaptive,22,photo,\lim_{x \to 0} \frac{\sin x}{x},\frac{\sin\theta}{x\!\rightarrow\!0}{\frac{\sin x}{x}},False,0.8095,0.0046,0.396
+0,limit,photo,adaptive,33,photo,\lim_{x \to 0} \frac{\sin x}{x},\frac{\sin\Omega}{x{\rightarrow}0}\frac{\sin x}{x},False,0.7619,0.0047,0.377
+1,limit,clean,baseline,11,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)^{x},True,0.0,0.0,0.559
+1,limit,clean,baseline,22,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)^{x},True,0.0,0.0,0.53
+1,limit,clean,baseline,33,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)^{x},True,0.0,0.0,0.534
+1,limit,clean,full,11,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{T}\sum_{\gamma\times}\left(\bf{1}\!+\!\frac{1}{\cal T}\right)l^{\prime},False,1.0714,0.1365,0.693
+1,limit,clean,full,22,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{T}\sum_{\gamma\times}\left(\bf{1}_{}+\frac{1}{\cal{A}}\right)l^{\prime},False,1.1071,0.126,0.825
+1,limit,clean,full,33,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{T}\sum_{\gamma\times}\left(\bf{1}_{}+\frac{1}{\cal{T}}\right)l^{\prime},False,1.1071,0.1251,0.784
+1,limit,clean,adaptive,11,clean,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)^{x},True,0.0,0.0026,0.564
+1,limit,clean,adaptive,22,clean,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)^{x},True,0.0,0.0026,0.57
+1,limit,clean,adaptive,33,clean,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)^{x},True,0.0,0.0026,0.571
+1,limit,blur,baseline,11,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},"\operatorname*{lim}_{T\rightarrow\infty}\left(\,1+\frac{1}{\mathcal{v}}\,\right)^{x}",False,0.5,0.0,0.571
+1,limit,blur,baseline,22,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},"\operatorname*{lim}_{T\rightarrow\infty}\left(\,1+\frac{1}{\mathcal{v}}\,\right)^{x}",False,0.5,0.0,0.575
+1,limit,blur,baseline,33,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},"\operatorname*{lim}_{T\rightarrow\infty}\left(\,1+\frac{1}{\mathcal{v}}\,\right)^{x}",False,0.5,0.0,0.573
+1,limit,blur,full,11,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname{lim}_{r}{\Big(}1+{\frac{1}{r}}{\Big)}^{\mathcal{I}},False,0.7857,0.1216,0.566
+1,limit,blur,full,22,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname{lim}_{r}{\bf\hat{\Sigma}}_{\sim}\left(\ln{\frac{1}{r}}\right)^{\prime},False,0.9286,0.1306,0.665
+1,limit,blur,full,33,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname{lim}_{r}{\bf\hat{\Sigma}}_{\sim}\left(\ln{\frac{1}{r}}\right)\!^{2},False,0.75,0.1259,0.682
+1,limit,blur,adaptive,11,blur,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)^{x},True,0.0,0.129,0.576
+1,limit,blur,adaptive,22,blur,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)^{x},True,0.0,0.1184,0.559
+1,limit,blur,adaptive,33,blur,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)^{x},True,0.0,0.1236,0.553
+1,limit,noise,baseline,11,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)^{x},True,0.0,0.0,0.577
+1,limit,noise,baseline,22,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)^{x},True,0.0,0.0001,0.593
+1,limit,noise,baseline,33,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)^{x},True,0.0,0.0,0.592
+1,limit,noise,full,11,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)^{x},True,0.0,0.1262,0.56
+1,limit,noise,full,22,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)^{x},True,0.0,0.1153,0.618
+1,limit,noise,full,33,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)^{x},True,0.0,0.1234,0.578
+1,limit,noise,adaptive,11,noise,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\rightarrow\infty}\left(1+{\frac{1}{x}}\right)^{x},False,0.1429,0.0048,0.552
+1,limit,noise,adaptive,22,noise,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\rightarrow\infty}\left(1+{\frac{1}{x}}\right)^{x},False,0.1429,0.0049,0.588
+1,limit,noise,adaptive,33,noise,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\rightarrow\infty}\left(1+{\frac{1}{x}}\right)^{x},False,0.1429,0.0054,0.564
+1,limit,lowres,baseline,11,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},"\operatorname*{lim}_{x\rightarrow\infty}\left(\,1-\frac{1}{x}\,\right)^{x}",False,0.1786,0.0,0.508
+1,limit,lowres,baseline,22,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},"\operatorname*{lim}_{x\rightarrow\infty}\left(\,1-\frac{1}{x}\,\right)^{x}",False,0.1786,0.0,0.494
+1,limit,lowres,baseline,33,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},"\operatorname*{lim}_{x\rightarrow\infty}\left(\,1-\frac{1}{x}\,\right)^{x}",False,0.1786,0.0,0.505
+1,limit,lowres,full,11,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},|\I^{*}\operatorname{su}_{\gamma\to\infty}{\Big(}1+{\frac{1}{\mathcal{H}}}{\Big)}^{\mathcal{I}},False,1.7857,0.0408,0.761
+1,limit,lowres,full,22,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},|\I^{*}\operatorname{su}_{\gamma\setminus\infty}\left(\mid+\frac{1}{\mathcal{H}}\right)^{\prime},False,1.7857,0.0371,0.652
+1,limit,lowres,full,33,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},|\I^{*}\operatorname{su}_{\gamma\setminus\infty}\left(\mid+\frac{1}{\mathcal{H}}\right)^{\prime},False,1.7857,0.0381,0.694
+1,limit,lowres,adaptive,11,lowres,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)^{x},True,0.0,0.0385,0.5
+1,limit,lowres,adaptive,22,lowres,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)^{x},True,0.0,0.037,0.503
+1,limit,lowres,adaptive,33,lowres,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)^{x},True,0.0,0.0357,0.498
+1,limit,photo,baseline,11,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)x,False,0.0357,0.0001,0.695
+1,limit,photo,baseline,22,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)x,False,0.0357,0.0001,0.55
+1,limit,photo,baseline,33,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)x,False,0.0357,0.0001,0.507
+1,limit,photo,full,11,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)x,False,0.0357,0.1654,0.579
+1,limit,photo,full,22,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)x,False,0.0357,0.1662,0.568
+1,limit,photo,full,33,,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)x,False,0.0357,0.1788,0.661
+1,limit,photo,adaptive,11,photo,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)x,False,0.0357,0.0078,0.467
+1,limit,photo,adaptive,22,photo,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)x,False,0.0357,0.0076,0.473
+1,limit,photo,adaptive,33,photo,\lim_{x \to \infty} \left(1+\frac{1}{x}\right)^{x},\operatorname*{lim}_{x\to\infty}\left(1+{\frac{1}{x}}\right)x,False,0.0357,0.0079,0.457
+2,limit,clean,baseline,11,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0,0.531
+2,limit,clean,baseline,22,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0,0.495
+2,limit,clean,baseline,33,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0,0.498
+2,limit,clean,full,11,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{r}{\frac{x^{2}}{x}}{\frac{1}{1}},False,0.5217,0.1132,0.576
+2,limit,clean,full,22,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{r}{\underline{{x}}}^{2}\ {\frac{1}{1}},False,0.7391,0.1207,0.501
+2,limit,clean,full,33,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{r}{\underline{{x}}}^{2}\frac{1}{r},False,0.6957,0.1077,0.47
+2,limit,clean,adaptive,11,clean,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.002,0.476
+2,limit,clean,adaptive,22,clean,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0021,0.481
+2,limit,clean,adaptive,33,clean,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0022,0.474
+2,limit,blur,baseline,11,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0,0.441
+2,limit,blur,baseline,22,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0,0.447
+2,limit,blur,baseline,33,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0,0.435
+2,limit,blur,full,11,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}}{x}}{\frac{1}{1}},False,0.3043,0.1047,0.513
+2,limit,blur,full,22,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\atop x\downarrow}{\frac{x^{2}}{x}}{\frac{1}{1}},False,0.8696,0.1106,0.558
+2,limit,blur,full,33,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}}{x}}{\frac{1}{1}},False,0.3043,0.1224,0.517
+2,limit,blur,adaptive,11,blur,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{2-1}},False,0.0435,0.0946,0.44
+2,limit,blur,adaptive,22,blur,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{2-1}},False,0.0435,0.098,0.437
+2,limit,blur,adaptive,33,blur,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0938,0.436
+2,limit,noise,baseline,11,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0,0.497
+2,limit,noise,baseline,22,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0,0.491
+2,limit,noise,baseline,33,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0,0.487
+2,limit,noise,full,11,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x}{\frac{x^{2}}{x}}{\frac{1}{1}},False,0.4783,0.0995,0.487
+2,limit,noise,full,22,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to{\frac{x^{2}}{x}}{\frac{1}{1}}},False,0.3478,0.1148,0.523
+2,limit,noise,full,33,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to{\frac{x^{2}}{x}}{\frac{1}{1}}},False,0.3478,0.0907,0.516
+2,limit,noise,adaptive,11,noise,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0038,0.499
+2,limit,noise,adaptive,22,noise,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0041,0.467
+2,limit,noise,adaptive,33,noise,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0042,0.473
+2,limit,lowres,baseline,11,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},"\begin{array}{r}{\ {\frac{}{}}\mathbf{i}\mathbf{T}\mathbf{n}{\frac{}{x-1}}}\,\!}\\ {x-\gamma\,\!}\end{array}",False,2.4348,0.0,0.772
+2,limit,lowres,baseline,22,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\begin{array}{r}{\ {\Big|}{\boldsymbol{\Im}}\mathbf{T}{\frac{x^{2}\ -1}{x-1}}}\end{array},False,1.9565,0.0,0.64
+2,limit,lowres,baseline,33,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},"\begin{array}{r}{\ {\frac{}{}}\mathbf{i}\mathbf{T}\mathbf{n}{\frac{}{x-1}}}\,\!}\\ {x-\gamma\,{\frac{}{}x-1}}&{}\end{array}",False,2.7391,0.0,0.962
+2,limit,lowres,full,11,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{r}{\underline{{x}}}{\frac{x^{2}}{x}}\ {\frac{1}{1}},False,0.8261,0.0329,0.576
+2,limit,lowres,full,22,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{r}{\underline{{x}}}{\frac{x^{2}}{x}}\ {\frac{1}{1}},False,0.8261,0.0343,0.588
+2,limit,lowres,full,33,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{r}{\underline{{x}}}{\frac{x^{2}}{x}}\ {\frac{1}{1}},False,0.8261,0.036,0.6
+2,limit,lowres,adaptive,11,lowres,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0343,0.456
+2,limit,lowres,adaptive,22,lowres,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0382,0.406
+2,limit,lowres,adaptive,33,lowres,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0294,0.387
+2,limit,photo,baseline,11,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0001,0.437
+2,limit,photo,baseline,22,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0001,0.441
+2,limit,photo,baseline,33,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0,0.437
+2,limit,photo,full,11,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}\ \cdot1}{x-1}},False,0.2609,0.1949,0.476
+2,limit,photo,full,22,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}\ \cdot1}{x-1}},False,0.2609,0.1978,0.476
+2,limit,photo,full,33,,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}\ \cdot1}{x-1}},False,0.2609,0.2154,0.483
+2,limit,photo,adaptive,11,photo,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0054,0.425
+2,limit,photo,adaptive,22,photo,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0057,0.413
+2,limit,photo,adaptive,33,photo,\lim_{x \to 1} \frac{x^{2}-1}{x-1},\operatorname*{lim}_{x\to1}{\frac{x^{2}-1}{x-1}},True,0.0,0.0057,0.415
+3,limit,clean,baseline,11,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\begin{array}{c l c r}{{\l_{1}\displaystyle\mathbf{\sigma}\l_{2}\l_{3}x^{2}+1}}\\ {{\l_{2}\rightarrow\infty}}&{{\l^{2}-2}}\end{array},False,1.9677,0.0,1.238
+3,limit,clean,baseline,22,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\begin{array}{c l c r}{{\l_{1}\displaystyle{\uparrow_{\displaystyle\prod}}\!\!\!}}&{{\j_{\displaystyle{X}}\!^{2}+1}}\\ {{\l}}&{{\l_{\displaystyle{X}}\!^{2}-2}}&{{}}\end{array},False,1.6452,0.0,1.437
+3,limit,clean,baseline,33,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\begin{array}{c l c r}{{\l_{1}\displaystyle1\!\!_{1}\displaystyle3x^{2}+1}}\\ {{\l_{2}\ \!\rightarrow\infty}}&{{\l^{2}\l-2}}\end{array},False,1.6452,0.0,1.148
+3,limit,clean,full,11,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{r}\underbrace{3x^{2}}_{x^{2}}\longmapsto1,False,0.8065,0.1117,0.488
+3,limit,clean,full,22,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{r}\underbrace{3x^{2}}_{x^{2}}\longmapsto1,False,0.8065,0.1276,0.463
+3,limit,clean,full,33,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{r}\operatorname*{jin}_{\times\times}{\frac{3x^{2}\ \mid1}{x^{2}\ }},False,1.0323,0.1132,0.697
+3,limit,clean,adaptive,11,clean,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\begin{array}{c l c r}{{\l_{1}\displaystyle\mathbf{\sigma}\l_{2}\l_{3}x^{2}+1}}\\ {{\l_{2}\rightarrow\infty}}&{{\l^{2}-2}}\end{array},False,1.9677,0.0025,1.19
+3,limit,clean,adaptive,22,clean,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\begin{array}{c l c r}{{\l_{1}\displaystyle{\uparrow_{\displaystyle\prod}}\!\!\!}}&{{\j_{\displaystyle{X}}\!^{2}+1}}\\ {{\l}}&{{\l_{\displaystyle{X}}\!^{2}-2}}&{{}}\end{array},False,1.6452,0.003,1.542
+3,limit,clean,adaptive,33,clean,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\begin{array}{c l c r}{{\l_{1}\displaystyle1\!\!_{1}\displaystyle3x^{2}+1}}\\ {{\l_{2}\ \!\rightarrow\infty}}&{{\l^{2}\l-2}}\end{array},False,1.6452,0.0021,1.119
+3,limit,blur,baseline,11,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}\ +1}{x^{2}\ -2}},False,0.0645,0.0,0.516
+3,limit,blur,baseline,22,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},"\operatorname*{lim}_{r\to\infty}{\frac{3\,v^{2}\,+\,1}{x^{2}\,-\,2}}",False,0.0645,0.0,0.569
+3,limit,blur,baseline,33,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}\ +1}{x^{2}\ -2}},False,0.0645,0.0,0.523
+3,limit,blur,full,11,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{r}{\underline{{\mathbf{n}}}}{\frac{3x^{2}\ \cdot\ 1}{x^{2}}},False,0.7742,0.1148,0.643
+3,limit,blur,full,22,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{r}{\underline{{\mathbf{-}}}}{\frac{3x^{2}\ \cdot1}{x^{2}}},False,0.7419,0.1176,0.628
+3,limit,blur,full,33,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{r}{\underline{{\mathbf{n}}}}{\frac{3x^{2}\ \cdot\ 1}{x^{2}}},False,0.7742,0.1004,0.641
+3,limit,blur,adaptive,11,blur,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}+1}{x^{2}-2}},True,0.0,0.1222,0.509
+3,limit,blur,adaptive,22,blur,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}+1}{x^{2}-2}},True,0.0,0.1165,0.5
+3,limit,blur,adaptive,33,blur,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}+1}{x^{2}-2}},True,0.0,0.0995,0.522
+3,limit,noise,baseline,11,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\begin{array}{c l c r}{{\l_{1}\l_{\mathrm{III}}\l_{\l}\dots\l^{3}\l_{\l}\l_{\l}+1}}\\ {{x\rightarrow\infty}}&{{x^{2}-2}}\end{array},False,2.3226,0.0,1.372
+3,limit,noise,baseline,22,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\begin{array}{c l c r}{{\l_{1}\displaystyle1\!\!_{1}\displaystyle3x^{2}+1}}\\ {{\l_{2}\ \!\rightarrow\infty}}&{{\l^{2}\l-2}}\end{array},False,1.6452,0.0,1.157
+3,limit,noise,baseline,33,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\begin{array}{c l c r}{{\l_{1}\displaystyle1\!\!_{1}\displaystyle3x^{2}+1}}\\ {{\l_{2}\ \!\rightarrow\infty}}&{{\l^{2}\l-2}}\end{array},False,1.6452,0.0,1.121
+3,limit,noise,full,11,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}\ \mid1}{^{2}}},False,0.2258,0.1156,0.538
+3,limit,noise,full,22,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}\ \mid1}{^{2}}},False,0.2258,0.1184,0.528
+3,limit,noise,full,33,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}\ \mid1}{^{2}}},False,0.2258,0.1022,0.534
+3,limit,noise,adaptive,11,noise,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}+1}{x^{2}-2}},True,0.0,0.0038,0.535
+3,limit,noise,adaptive,22,noise,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}+1}{x^{2}-2}},True,0.0,0.0041,0.536
+3,limit,noise,adaptive,33,noise,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}+1}{x^{2}-2}},True,0.0,0.0038,0.562
+3,limit,lowres,baseline,11,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\begin{array}{c}{{\vert\mathrm{\bf{1}}\!1\!\!1\!\!1\!\!1\!\!1\!\!1\!\!1^{2}\ +1}}\\ {{\mathrm{\bf{2}}\!\!-\!\!\sim\!\!\infty\!\infty\!\infty\!\stackrel{3\!\!\!2}{x^{2}\!\!-\!2}}}\end{array},False,2.6129,0.0,1.577
+3,limit,lowres,baseline,22,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\begin{array}{c}{{\vert\mathrm{1111}\displaystyle{\frac{3{x^{2}}+1}{x^{2}-2}}}}\end{array},False,1.0645,0.0,0.654
+3,limit,lowres,baseline,33,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\begin{array}{c}{{\vert\mathbf{i}\mathbf{l}\mathbf{u}\cdot{\frac{3{\boldsymbol{x}}^{2}}{x^{2}-2}}}}\end{array},False,1.9677,0.0,0.787
+3,limit,lowres,full,11,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{r}\underbrace{3r^{2}\ \cdot1}_{r},False,0.6774,0.0344,0.477
+3,limit,lowres,full,22,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{r}\underbrace{3r^{2}\ \cdot1}_{r},False,0.6774,0.0382,0.474
+3,limit,lowres,full,33,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{r}\underbrace{3r^{2}\ \cdot1}_{r},False,0.6774,0.0363,0.475
+3,limit,lowres,adaptive,11,lowres,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}+1}{x^{2}-2}},True,0.0,0.0327,0.542
+3,limit,lowres,adaptive,22,lowres,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}+1}{x^{2}-2}},True,0.0,0.0443,0.496
+3,limit,lowres,adaptive,33,lowres,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}+1}{x^{2}-2}},True,0.0,0.0307,0.467
+3,limit,photo,baseline,11,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}+1}{x^{2}-2}},True,0.0,0.0001,0.534
+3,limit,photo,baseline,22,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}+1}{x^{2}-2}},True,0.0,0.0001,0.524
+3,limit,photo,baseline,33,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}+1}{x^{2}-2}},True,0.0,0.0,0.531
+3,limit,photo,full,11,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}+1}{x^{2}-2}},True,0.0,0.2158,0.522
+3,limit,photo,full,22,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}+1}{x^{2}-2}},True,0.0,0.2174,0.519
+3,limit,photo,full,33,,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}+1}{x^{2}-2}},True,0.0,0.2222,0.525
+3,limit,photo,adaptive,11,photo,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}+1}{x^{2}-2}},True,0.0,0.0062,0.525
+3,limit,photo,adaptive,22,photo,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}+1}{x^{2}-2}},True,0.0,0.0063,0.541
+3,limit,photo,adaptive,33,photo,\lim_{x \to \infty} \frac{3x^{2}+1}{x^{2}-2},\operatorname*{lim}_{x\to\infty}{\frac{3x^{2}+1}{x^{2}-2}},True,0.0,0.0064,0.537
+4,limit,clean,baseline,11,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{r}{\mid{}_{1}\d1\mid_{-\mid0}\overbrace{x^{2}}}\end{array},False,1.72,0.0,0.593
+4,limit,clean,baseline,22,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{r}{\mid{}_{1}\d1\mid_{-\mid0}\overbrace{x^{2}}}\end{array},False,1.72,0.0,0.589
+4,limit,clean,baseline,33,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},"\rfloor{\sum_{Y\to\infty}}{\frac{1-\cos3\,\nu}{x^{2}}}",False,0.76,0.0,0.509
+4,limit,clean,full,11,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\rfloor\rfloor\uparrow\uparrow\uparrow\uparrow\leq\ <\lfloor3\leq2,False,2.2,0.1083,0.303
+4,limit,clean,full,22,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\rfloor\rfloor\uparrow\uparrow\uparrow\uparrow\leq\ <\uparrow\leq\ 2,False,2.24,0.1159,0.311
+4,limit,clean,full,33,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\rfloor\rfloor\uparrow\uparrow\uparrow\uparrow\leq\ <\cdots\leq\imath,False,2.28,0.1017,0.313
+4,limit,clean,adaptive,11,clean,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{r}{\mid{}_{1}\d1\mid_{-\mid0}\overbrace{x^{2}}}\end{array},False,1.72,0.0019,0.592
+4,limit,clean,adaptive,22,clean,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{r}{\mid{}_{1}\d1\mid_{-\mid0}\overbrace{x^{2}}}\end{array},False,1.72,0.0023,0.637
+4,limit,clean,adaptive,33,clean,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},"\rfloor{\sum_{Y\to\infty}}{\frac{1-\cos3\,\nu}{x^{2}}}",False,0.76,0.0021,0.49
+4,limit,blur,baseline,11,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{r l}{\left|\mathbf{i}\right|\mathbf{I}-\cos x}\\ {r\to0}&{{}x^{2}}\end{array},False,1.72,0.0,0.678
+4,limit,blur,baseline,22,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{r l}{\left|\mathbf{i}\right|\mathbf{I}-\cos x}\\ {r\to0}&{{}x^{2}}\end{array},False,1.72,0.0,0.683
+4,limit,blur,baseline,33,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{r l}{\left|\mathbf{i}\right|\mathbf{I}-\cos x}\\ {r\to0}&{{}x^{2}}\end{array},False,1.72,0.0,0.672
+4,limit,blur,full,11,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\textstyle\vert\uparrow\uparrow\uparrow\uparrow_{1}{\frac{1}{x^{2}}},False,1.52,0.1238,0.416
+4,limit,blur,full,22,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},"\textstyle\vert\mathrm{jln}_{r}\mathrm{\frac{~}{~}}\underbrace{\mathrm{cos},}_{x^{2}}",False,1.52,0.1043,0.641
+4,limit,blur,full,33,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\textstyle\vert\mathrm{jln}_{r}\mathrm{\frac{1}{~}}\underbrace{\mathrm{cos}\cdot r}_{x}\vert}_{r},False,2.0,0.1043,0.696
+4,limit,blur,adaptive,11,blur,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\operatorname*{lim}_{x\to0}{\frac{1-\cos x}{x^{2}}},True,0.0,0.1118,0.448
+4,limit,blur,adaptive,22,blur,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\operatorname*{lim}_{x\to0}{\frac{1-\cos x}{x^{2}}},True,0.0,0.0878,0.498
+4,limit,blur,adaptive,33,blur,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\operatorname*{lim}_{x\to0}{\frac{1-\cos x}{x^{2}}},True,0.0,0.1119,0.486
+4,limit,noise,baseline,11,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{c}{{\left|\o{\bf\nabla}}{\partial V\rightarrow\gamma}\right|=\cos\mathcal{A}\mathcal{A}}}\\ {{\left|\mathcal{V}\overline{{{-\rho}}}\right|}}\end{array},False,3.68,0.0,1.161
+4,limit,noise,baseline,22,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{c}{{\left|\o{\bf\nabla}}{\partial V\rightarrow}}\end{array}\right|\frac{1-\mathrm{COS}\;\mathcal{U}}{\mathcal{U}}}\\ {{\left.{\mathcal{U}}^{2}}}\end{array},False,3.6,0.0,1.26
+4,limit,noise,baseline,33,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{c}{{\left|\o{\bf\nabla}}{\partial V\rightarrow\gamma(\frac{\bf\nabla}{\sqrt{-2\sqrt{2}}})\right.}}\end{array},False,2.8,0.0,0.853
+4,limit,noise,full,11,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{c}{{\left|{}^{*}\right|\mathbf{\mathcal{V}}\mathbf{\mathcal{L}}\right|\equiv\mathbf{\theta}\cos{\mathcal{L}}}}\\ {{\left|{\mathcal{L}}^{*}\right|}}\end{array},False,3.64,0.0957,1.278
+4,limit,noise,full,22,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{c}{{\left|{}^{*}\right|\mathbf{\hat{J}}\mathbf{\hat{J}}\mathbf{\hat{J}}\left|{\frac{\mathbf{\hat{J}}\cos{\mathcal{L}}}{\ldots}}\right|}\end{array}\right|}}\end{array}\begin{array}{,False,4.24,0.0985,1.538
+4,limit,noise,full,33,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{c}{{\left|{}^{*}\right|\mathbf{\mathcal{V}}\mathbf{\mathcal{L}}\right|\int\mathbf{\nabla}\cos{\mathcal{L}}}}\\ {{\left|{\mathcal{L}}^{*}{\rightarrow}\right|}}\end{array},False,3.76,0.1033,1.339
+4,limit,noise,adaptive,11,noise,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},"\begin{array}{r}{\ {\Big|}\mathbf{i}\mathbf{p}\displaystyle\mathbf{n}{\Big|}\displaystyle{\frac{1-\mathbf{c}\circ\mathbf{s}\,x}{x^{2}}}}\\ {x\to0}\end{array}",False,3.04,0.0037,1.125
+4,limit,noise,adaptive,22,noise,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{r}{\ {\Big|}{\Big|}\prod_{X\to0}{\frac{1-\cos X}{x^{2}}}}\end{array},False,1.48,0.0041,0.735
+4,limit,noise,adaptive,33,noise,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},"\begin{array}{r}{\ {\Big|}\mathbf{i}\mathbf{p}\displaystyle\mathbf{n}{\Big|}\displaystyle{\frac{1-\mathbf{c}\circ\mathbf{s}\,x}{x^{2}}}}\\ {x\to0}\end{array}",False,3.04,0.0042,1.137
+4,limit,lowres,baseline,11,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{r l}{\left|\mathbf{i}\mathbf{j}\right|\mathbf{I}-\cos\left|x\right|}\\ {x{\rightarrow}(}\end{array},False,2.04,0.0,0.718
+4,limit,lowres,baseline,22,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{r l}{\left|\mathbf{i}\mathbf{I}\right|\mathbf{I}-\cos\left.x}\\ {x{\rightarrow}(}\end{array},False,2.0,0.0,0.713
+4,limit,lowres,baseline,33,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{r l}{\left|\mathbf{i}\mathbf{j}\right|\mathbf{I}-\cos\left|x\right|}\\ {x{\rightarrow}(}\end{array},False,2.04,0.0,0.76
+4,limit,lowres,full,11,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{c}{{\ {\hat{l}}_{\mathrm{II}}\displaystyle\frac{1}{<\cdots\cdot r}}}\\ {{{\hat{l}}^{*}\ \cdot\rangle(\hat{~}}}\end{array},False,2.72,0.04,1.074
+4,limit,lowres,full,22,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{c}{{\ {\hat{l}}_{\mathrm{II}}\displaystyle{\hat{l}}_{\mathrm{I}}\displaystyle{\frac{\mathbf{\hat{r}}\circ\mathbf{\hat{r}}}{\mathbf{\hat{r}}^{\cdot\mathbf{\hat{r}}}}}}}\end{array},False,4.08,0.0326,1.49
+4,limit,lowres,full,33,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{c}{{\ {\hat{l}}_{\mathrm{II}}\displaystyle{\hat{l}}_{\mathrm{I}}\displaystyle{\frac{\mathbf{\hat{r}}\circ\mathbf{\hat{r}}}{\mathbf{\hat{r}}^{\cdot\mathbf{\hat{r}}}}}}}\end{array},False,4.08,0.0334,1.491
+4,limit,lowres,adaptive,11,lowres,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\operatorname*{lim}_{x\to0}{\frac{1-\cos x}{x^{2}}},True,0.0,0.0315,0.397
+4,limit,lowres,adaptive,22,lowres,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\operatorname*{lim}_{x\to0}{\frac{1-\cos x}{x^{2}}},True,0.0,0.0297,0.392
+4,limit,lowres,adaptive,33,lowres,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\operatorname*{lim}_{x\to0}{\frac{1-\cos x}{x^{2}}},True,0.0,0.0285,0.401
+4,limit,photo,baseline,11,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{c}{{\ {}^{*}\!I\mathbf{\alpha},False,1.04,0.0001,0.341
+4,limit,photo,baseline,22,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{c}{{\ {}^{*}\!1}}\\ {{{}^{~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~}}}\end{array},False,0.96,0.0001,1.647
+4,limit,photo,baseline,33,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{c}{{\displaystyle{\cal{H}}V\displaystyle{\cal{T}}\displaystyle{\cal{L}}\displaystyle{\frac{\displaystyle{\cal{L}}-\mathrm{cos}\cdot\mathcal{U}}{\displaystyle{\mathcal{C}}^{2}}}}}\\ {{\displaystyle{\overline{{{\cal{A}}}}^{-}}}}\end{array},False,3.44,0.0,1.789
+4,limit,photo,full,11,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\operatorname*{lim}_{x\to0}{\frac{1-\cos{x}}{x^{2}}},True,0.0,0.1931,0.482
+4,limit,photo,full,22,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\operatorname*{lim}_{x\to0}{\frac{1-\cos{x}}{x^{2}}},True,0.0,0.2147,0.479
+4,limit,photo,full,33,,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\operatorname*{lim}_{x\to0}{\frac{1-\cos{x}}{x^{2}}},True,0.0,0.2114,0.49
+4,limit,photo,adaptive,11,photo,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{c}{{\displaystyle{\cal\ I}\!{\mit\Pi}\!{\cal\Pi}\!{\cal\Pi}}}\\ {{\displaystyle{x\!\rightarrow}}}\end{array}\quad{\displaystyle{x^{2}}}}\end{array},False,2.28,0.0059,1.041
+4,limit,photo,adaptive,22,photo,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{c}{{\displaystyle{\cal H}\displaystyle{\bf I}\displaystyle{\bf U}\displaystyle{\bf C}\displaystyle{\bf o s}\displaystyle{x}}}\\ {{\displaystyle{x\rightarrow0}\displaystyle{\cal A}\displaystyle{\bar{\bf\omega}}}}\end{array},False,2.44,0.006,1.24
+4,limit,photo,adaptive,33,photo,\lim_{x \to 0} \frac{1-\cos x}{x^{2}},\begin{array}{c}{{\displaystyle{\cal I}\!1\!1\!1\!1\!1\!-\!\cos{x}}}\\ {{x\!\to\!0}}\end{array}\frac{1-\cos{x}}{x^{2}},False,1.48,0.0057,0.982
+5,integral,clean,baseline,11,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.0,0.364
+5,integral,clean,baseline,22,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.0001,0.345
+5,integral,clean,baseline,33,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.0,0.372
+5,integral,clean,full,11,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.1287,0.326
+5,integral,clean,full,22,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.1373,0.323
+5,integral,clean,full,33,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.1484,0.32
+5,integral,clean,adaptive,11,clean,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.002,0.347
+5,integral,clean,adaptive,22,clean,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.0023,0.348
+5,integral,clean,adaptive,33,clean,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.0029,0.348
+5,integral,blur,baseline,11,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{5}x^{3}\,d x",False,0.0769,0.0,0.271
+5,integral,blur,baseline,22,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{5}x^{3}\,d x",False,0.0769,0.0,0.269
+5,integral,blur,baseline,33,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{5}x^{3}\,d x",False,0.0769,0.0,0.268
+5,integral,blur,full,11,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.1385,0.301
+5,integral,blur,full,22,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.1437,0.299
+5,integral,blur,full,33,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.1439,0.314
+5,integral,blur,adaptive,11,blur,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.1253,0.303
+5,integral,blur,adaptive,22,blur,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.1254,0.306
+5,integral,blur,adaptive,33,blur,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.1294,0.309
+5,integral,noise,baseline,11,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}\!x^{3}\,d x",True,0.0,0.0,0.325
+5,integral,noise,baseline,22,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}\!x^{3}\,d x",True,0.0,0.0,0.324
+5,integral,noise,baseline,33,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}\!x^{3}\,d x",True,0.0,0.0,0.32
+5,integral,noise,full,11,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.1525,0.299
+5,integral,noise,full,22,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.1304,0.309
+5,integral,noise,full,33,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.13,0.298
+5,integral,noise,adaptive,11,noise,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.0049,0.298
+5,integral,noise,adaptive,22,noise,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.0049,0.324
+5,integral,noise,adaptive,33,noise,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.0051,0.301
+5,integral,lowres,baseline,11,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}\!x^{3}\,d x",True,0.0,0.0,0.251
+5,integral,lowres,baseline,22,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}\!x^{3}\,d x",True,0.0,0.0,0.248
+5,integral,lowres,baseline,33,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}\!x^{3}\,d x",True,0.0,0.0,0.244
+5,integral,lowres,full,11,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.0414,0.26
+5,integral,lowres,full,22,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.0452,0.264
+5,integral,lowres,full,33,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.0482,0.254
+5,integral,lowres,adaptive,11,lowres,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.0443,0.235
+5,integral,lowres,adaptive,22,lowres,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.0367,0.241
+5,integral,lowres,adaptive,33,lowres,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.0379,0.236
+5,integral,photo,baseline,11,,"\int_{1}^{3} x^{3}\,dx",\int_{1}^{3}\!x^{3}d x,True,0.0,0.0001,0.276
+5,integral,photo,baseline,22,,"\int_{1}^{3} x^{3}\,dx",\int_{1}^{3}\!x^{3}d x,True,0.0,0.0001,0.28
+5,integral,photo,baseline,33,,"\int_{1}^{3} x^{3}\,dx",\int_{1}^{3}\!x^{3}d x,True,0.0,0.0001,0.274
+5,integral,photo,full,11,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.2467,0.294
+5,integral,photo,full,22,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.235,0.299
+5,integral,photo,full,33,,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}x^{3}\,d x",True,0.0,0.235,0.294
+5,integral,photo,adaptive,11,photo,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}\!x^{3}\,d x",True,0.0,0.0062,0.286
+5,integral,photo,adaptive,22,photo,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}\!x^{3}\,d x",True,0.0,0.0071,0.291
+5,integral,photo,adaptive,33,photo,"\int_{1}^{3} x^{3}\,dx","\int_{1}^{3}\!x^{3}\,d x",True,0.0,0.0067,0.278
+6,integral,clean,baseline,11,,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.0,0.41
+6,integral,clean,baseline,22,,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.0001,0.371
+6,integral,clean,baseline,33,,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.0,0.369
+6,integral,clean,full,11,,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.1623,0.348
+6,integral,clean,full,22,,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.1627,0.345
+6,integral,clean,full,33,,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.1508,0.344
+6,integral,clean,adaptive,11,clean,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.003,0.373
+6,integral,clean,adaptive,22,clean,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.0028,0.358
+6,integral,clean,adaptive,33,clean,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.0032,0.365
+6,integral,blur,baseline,11,,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.0,0.32
+6,integral,blur,baseline,22,,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.0,0.32
+6,integral,blur,baseline,33,,\int \left(2x^{2}+1\right)^{3} dx,"\int\!(2x^{2}+1\,)^{3}d x",True,0.0,0.0,0.339
+6,integral,blur,full,11,,\int \left(2x^{2}+1\right)^{3} dx,"\int\!\!(2x^{2}+1\,)^{3}d x",True,0.0,0.1755,0.381
+6,integral,blur,full,22,,\int \left(2x^{2}+1\right)^{3} dx,\int\!\!(2x^{2}+1)^{3}d x,True,0.0,0.1695,0.362
+6,integral,blur,full,33,,\int \left(2x^{2}+1\right)^{3} dx,\int\!\!(2x^{2}+1)^{3}d x,True,0.0,0.1496,0.387
+6,integral,blur,adaptive,11,blur,\int \left(2x^{2}+1\right)^{3} dx,\int\!\!\!\!\left(2x^{2}+1\right)^{3}d x,True,0.0,0.163,0.396
+6,integral,blur,adaptive,22,blur,\int \left(2x^{2}+1\right)^{3} dx,\int\!\!\!\!\left(2x^{2}+1\right)^{3}\!d x,True,0.0,0.1589,0.409
+6,integral,blur,adaptive,33,blur,\int \left(2x^{2}+1\right)^{3} dx,\int\!\!\!\!\left(2x^{2}+1\right)^{3}d x,True,0.0,0.1504,0.407
+6,integral,noise,baseline,11,,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.0,0.367
+6,integral,noise,baseline,22,,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.0,0.362
+6,integral,noise,baseline,33,,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.0,0.378
+6,integral,noise,full,11,,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.1664,0.347
+6,integral,noise,full,22,,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.1604,0.35
+6,integral,noise,full,33,,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.1581,0.349
+6,integral,noise,adaptive,11,noise,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.0058,0.348
+6,integral,noise,adaptive,22,noise,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.006,0.343
+6,integral,noise,adaptive,33,noise,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.0058,0.346
+6,integral,lowres,baseline,11,,\int \left(2x^{2}+1\right)^{3} dx,"\int\!(2\pi^{2}+1\,1\,)^{3}d x",False,0.25,0.0,0.297
+6,integral,lowres,baseline,22,,\int \left(2x^{2}+1\right)^{3} dx,"\int\!(2\pi^{2}+1\,1\,)^{3}d x",False,0.25,0.0,0.304
+6,integral,lowres,baseline,33,,\int \left(2x^{2}+1\right)^{3} dx,"\int\!(2\pi^{2}+1\,1\,)^{3}d x",False,0.25,0.0,0.3
+6,integral,lowres,full,11,,\int \left(2x^{2}+1\right)^{3} dx,"\int_{0}^{}\underline{{{\lambda}}}_{,i}z^{;i}\;\cdot\;\mid{\dot{\theta}}^{,\dagger}y_{,i}",False,3.5,0.0467,0.706
+6,integral,lowres,full,22,,\int \left(2x^{2}+1\right)^{3} dx,\int_{0}^{a}\!x^{-^{2}}\ \cdot\ \ 1\ i^{.5}\!\left(J_{.}\right),False,1.4375,0.0539,0.564
+6,integral,lowres,full,33,,\int \left(2x^{2}+1\right)^{3} dx,"\int_{0}^{a}\!x^{-^{2}}\ \cdot\ \ 1\ i^{\cdot\;\cdot}l y_{,}",False,1.8125,0.0553,0.519
+6,integral,lowres,adaptive,11,lowres,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.0493,0.271
+6,integral,lowres,adaptive,22,lowres,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.0482,0.269
+6,integral,lowres,adaptive,33,lowres,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.056,0.268
+6,integral,photo,baseline,11,,\int \left(2x^{2}+1\right)^{3} dx,\int\!\!\!\!\!\!\left(2x^{2}+1\right)^{3}\!\!\!d x,True,0.0,0.0001,0.448
+6,integral,photo,baseline,22,,\int \left(2x^{2}+1\right)^{3} dx,\int\!\!\!\!\!\!\left(2x^{2}+1\right)^{3}\!\!\!d x,True,0.0,0.0001,0.459
+6,integral,photo,baseline,33,,\int \left(2x^{2}+1\right)^{3} dx,\int\!(2x^{2}+1)^{3}d x,True,0.0,0.0001,0.334
+6,integral,photo,full,11,,\int \left(2x^{2}+1\right)^{3} dx,\int\!\!(2x^{2}+1)^{3}d x,True,0.0,0.2044,0.353
+6,integral,photo,full,22,,\int \left(2x^{2}+1\right)^{3} dx,\int\!\!(2x^{2}+1)^{3}d x,True,0.0,0.1972,0.356
+6,integral,photo,full,33,,\int \left(2x^{2}+1\right)^{3} dx,\int\!\!(2x^{2}+1)^{3}d x,True,0.0,0.2091,0.351
+6,integral,photo,adaptive,11,photo,\int \left(2x^{2}+1\right)^{3} dx,\int\!\!\!\!\left(2x^{2}+1\right)^{3}\!d x,True,0.0,0.0099,0.415
+6,integral,photo,adaptive,22,photo,\int \left(2x^{2}+1\right)^{3} dx,\int\!\!\!\!\!\left(2x^{2}+1\right)^{3}\!\!\!\!d x,True,0.0,0.0099,0.431
+6,integral,photo,adaptive,33,photo,\int \left(2x^{2}+1\right)^{3} dx,\int\!\!\!\!\left(2x^{2}+1\right)^{3}\!d x,True,0.0,0.0095,0.392
+7,integral,clean,baseline,11,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.0,0.328
+7,integral,clean,baseline,22,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin{x}\,d x",True,0.0,0.0,0.341
+7,integral,clean,baseline,33,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\mathrm{sin}\,x\,d x",False,0.3529,0.0,0.389
+7,integral,clean,full,11,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\mathrm{sin}\,x\,d x",False,0.3529,0.1447,0.366
+7,integral,clean,full,22,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\mathrm{sin}\,x\,d x",False,0.3529,0.1606,0.359
+7,integral,clean,full,33,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\mathrm{sin}\,x\,d x",False,0.3529,0.1367,0.36
+7,integral,clean,adaptive,11,clean,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.003,0.324
+7,integral,clean,adaptive,22,clean,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin{x}\,d x",True,0.0,0.0028,0.328
+7,integral,clean,adaptive,33,clean,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\mathrm{sin}\,x\,d x",False,0.3529,0.0026,0.383
+7,integral,blur,baseline,11,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\mathrm{sin}\,x\,d x",False,0.3529,0.0,0.34
+7,integral,blur,baseline,22,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\mathrm{sin}\,x\,d x",False,0.3529,0.0,0.341
+7,integral,blur,baseline,33,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\mathrm{sin}\,x\,d x",False,0.3529,0.0,0.341
+7,integral,blur,full,11,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.1542,0.321
+7,integral,blur,full,22,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.1578,0.316
+7,integral,blur,full,33,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.1531,0.319
+7,integral,blur,adaptive,11,blur,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.1521,0.302
+7,integral,blur,adaptive,22,blur,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.1397,0.292
+7,integral,blur,adaptive,33,blur,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.1518,0.299
+7,integral,noise,baseline,11,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.0,0.316
+7,integral,noise,baseline,22,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.0,0.317
+7,integral,noise,baseline,33,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.0,0.321
+7,integral,noise,full,11,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.1449,0.308
+7,integral,noise,full,22,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.1544,0.312
+7,integral,noise,full,33,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.1538,0.309
+7,integral,noise,adaptive,11,noise,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.005,0.328
+7,integral,noise,adaptive,22,noise,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.0054,0.329
+7,integral,noise,adaptive,33,noise,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.0055,0.323
+7,integral,lowres,baseline,11,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.0,0.228
+7,integral,lowres,baseline,22,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.0,0.229
+7,integral,lowres,baseline,33,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.0,0.236
+7,integral,lowres,full,11,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin{,}x\,d x",False,0.0588,0.0572,0.266
+7,integral,lowres,full,22,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin{,}x\,d x",False,0.0588,0.0424,0.269
+7,integral,lowres,full,33,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin{,}x\,d x",False,0.0588,0.046,0.274
+7,integral,lowres,adaptive,11,lowres,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.0478,0.239
+7,integral,lowres,adaptive,22,lowres,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.043,0.233
+7,integral,lowres,adaptive,33,lowres,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.0437,0.235
+7,integral,photo,baseline,11,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin{x}\,d x",True,0.0,0.0001,0.318
+7,integral,photo,baseline,22,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin{x}\,d x",True,0.0,0.0001,0.312
+7,integral,photo,baseline,33,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin{x}\,d x",True,0.0,0.0001,0.308
+7,integral,photo,full,11,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.1691,0.337
+7,integral,photo,full,22,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.1912,0.318
+7,integral,photo,full,33,,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.1746,0.329
+7,integral,photo,adaptive,11,photo,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.0086,0.274
+7,integral,photo,adaptive,22,photo,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.0086,0.281
+7,integral,photo,adaptive,33,photo,"\int_{0}^{\pi} \sin x\,dx","\int_{0}^{\pi}\sin x\,d x",True,0.0,0.0082,0.281
+8,integral,clean,baseline,11,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0,0.46
+8,integral,clean,baseline,22,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0,0.454
+8,integral,clean,baseline,33,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0001,0.459
+8,integral,clean,full,11,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1\ +\ x^{2}}}\,d x",False,0.0952,0.1627,0.458
+8,integral,clean,full,22,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1\ +\ x^{2}}}\,d x",False,0.0952,0.1575,0.454
+8,integral,clean,full,33,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1\ +\ x^{2}}}\,d x",False,0.0952,0.1544,0.462
+8,integral,clean,adaptive,11,clean,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0028,0.455
+8,integral,clean,adaptive,22,clean,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0029,0.508
+8,integral,clean,adaptive,33,clean,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0041,0.508
+8,integral,blur,baseline,11,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0,0.461
+8,integral,blur,baseline,22,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0,0.411
+8,integral,blur,baseline,33,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0,0.411
+8,integral,blur,full,11,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1\ +\ x^{2}}}\,d x",False,0.0952,0.1691,0.471
+8,integral,blur,full,22,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1\ +\ x^{2}}}\,d x",False,0.0952,0.154,0.46
+8,integral,blur,full,33,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1\ +\ x^{2}}}\,d x",False,0.0952,0.1477,0.463
+8,integral,blur,adaptive,11,blur,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.1576,0.439
+8,integral,blur,adaptive,22,blur,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.1308,0.437
+8,integral,blur,adaptive,33,blur,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.1326,0.436
+8,integral,noise,baseline,11,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0,0.46
+8,integral,noise,baseline,22,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0,0.461
+8,integral,noise,baseline,33,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0,0.46
+8,integral,noise,full,11,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1\ +x^{2}}}\,d x",False,0.0476,0.1552,0.471
+8,integral,noise,full,22,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1\ +x^{2}}}\,d x",False,0.0476,0.1497,0.446
+8,integral,noise,full,33,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1\ +x^{2}}}\,d x",False,0.0476,0.1475,0.447
+8,integral,noise,adaptive,11,noise,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0058,0.481
+8,integral,noise,adaptive,22,noise,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.006,0.446
+8,integral,noise,adaptive,33,noise,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0058,0.447
+8,integral,lowres,baseline,11,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0,0.365
+8,integral,lowres,baseline,22,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0,0.372
+8,integral,lowres,baseline,33,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0,0.363
+8,integral,lowres,full,11,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1\cdot\mathbf{r}^{2}}}\,d x",False,0.619,0.0465,0.44
+8,integral,lowres,full,22,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1\cdot\mathbf{r}^{2}}}\,d x",False,0.619,0.0559,0.429
+8,integral,lowres,full,33,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1\cdot\mathbf{r}^{2}}}\,d x",False,0.619,0.0453,0.432
+8,integral,lowres,adaptive,11,lowres,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0432,0.371
+8,integral,lowres,adaptive,22,lowres,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0413,0.365
+8,integral,lowres,adaptive,33,lowres,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0409,0.368
+8,integral,photo,baseline,11,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0001,0.397
+8,integral,photo,baseline,22,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0001,0.407
+8,integral,photo,baseline,33,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0001,0.415
+8,integral,photo,full,11,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.1797,0.457
+8,integral,photo,full,22,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.1919,0.448
+8,integral,photo,full,33,,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.1779,0.454
+8,integral,photo,adaptive,11,photo,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0083,0.415
+8,integral,photo,adaptive,22,photo,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0078,0.412
+8,integral,photo,adaptive,33,photo,"\int_{0}^{1} \frac{1}{1+x^{2}}\,dx","\int_{0}^{1}{\frac{1}{1+x^{2}}}\,d x",True,0.0,0.0076,0.408
+9,integral,clean,baseline,11,,"\int x e^{x}\,dx","\int\!e e^{x}\,d x",False,0.1,0.0,0.245
+9,integral,clean,baseline,22,,"\int x e^{x}\,dx","\int\!e e^{x}\,d x",False,0.1,0.0,0.243
+9,integral,clean,baseline,33,,"\int x e^{x}\,dx","\int\!e e^{x}\,d x",False,0.1,0.0,0.239
+9,integral,clean,full,11,,"\int x e^{x}\,dx","\int\!e\,e^{r}\,d x",False,0.2,0.119,0.247
+9,integral,clean,full,22,,"\int x e^{x}\,dx","\int\!e\,e^{x}\,d x",False,0.1,0.1108,0.256
+9,integral,clean,full,33,,"\int x e^{x}\,dx","\int\!e\,e^{r}\,d x",False,0.2,0.1142,0.26
+9,integral,clean,adaptive,11,clean,"\int x e^{x}\,dx","\int\!e e^{x}\,d x",False,0.1,0.0022,0.247
+9,integral,clean,adaptive,22,clean,"\int x e^{x}\,dx","\int\!e e^{x}\,d x",False,0.1,0.0024,0.246
+9,integral,clean,adaptive,33,clean,"\int x e^{x}\,dx","\int\!e e^{x}\,d x",False,0.1,0.0024,0.246
+9,integral,blur,baseline,11,,"\int x e^{x}\,dx","\int\!e\,e^{x}\,d x",False,0.1,0.0,0.216
+9,integral,blur,baseline,22,,"\int x e^{x}\,dx","\int\!e\,e^{x}\,d x",False,0.1,0.0,0.219
+9,integral,blur,baseline,33,,"\int x e^{x}\,dx","\int\!e\,e^{x}\,d x",False,0.1,0.0,0.211
+9,integral,blur,full,11,,"\int x e^{x}\,dx","\int\!e\,e^{x}\,d x",False,0.1,0.1193,0.25
+9,integral,blur,full,22,,"\int x e^{x}\,dx","\int\!e\,e^{x}\,d x",False,0.1,0.112,0.254
+9,integral,blur,full,33,,"\int x e^{x}\,dx","\int\!e\,e^{x}\,d x",False,0.1,0.1243,0.255
+9,integral,blur,adaptive,11,blur,"\int x e^{x}\,dx","\int\!x e^{x}\,d x",True,0.0,0.1056,0.199
+9,integral,blur,adaptive,22,blur,"\int x e^{x}\,dx","\int\!x e^{x}\,d x",True,0.0,0.111,0.206
+9,integral,blur,adaptive,33,blur,"\int x e^{x}\,dx","\int\!x e^{x}\,d x",True,0.0,0.1216,0.206
+9,integral,noise,baseline,11,,"\int x e^{x}\,dx","\int\!e e^{x}\,d x",False,0.1,0.0,0.242
+9,integral,noise,baseline,22,,"\int x e^{x}\,dx","\int\!e e^{x}\,d x",False,0.1,0.0,0.244
+9,integral,noise,baseline,33,,"\int x e^{x}\,dx","\int\!e e^{x}\,d x",False,0.1,0.0,0.248
+9,integral,noise,full,11,,"\int x e^{x}\,dx","\int\!e\,e^{x}\,d x",False,0.1,0.108,0.249
+9,integral,noise,full,22,,"\int x e^{x}\,dx","\int\!e\,e^{x}\,d x",False,0.1,0.1154,0.26
+9,integral,noise,full,33,,"\int x e^{x}\,dx","\int\!e\,e^{x}\,d x",False,0.1,0.1095,0.254
+9,integral,noise,adaptive,11,noise,"\int x e^{x}\,dx","\int\!e e^{x}\,d x",False,0.1,0.0043,0.229
+9,integral,noise,adaptive,22,noise,"\int x e^{x}\,dx","\int\!e e^{x}\,d x",False,0.1,0.0044,0.233
+9,integral,noise,adaptive,33,noise,"\int x e^{x}\,dx","\int\!e e^{x}\,d x",False,0.1,0.0046,0.226
+9,integral,lowres,baseline,11,,"\int x e^{x}\,dx","\int\!\!\!\!\!\!\subset\!{\boldsymbol{\epsilon}}\,{\boldsymbol{\epsilon}}^{x}\,d{\boldsymbol{x}}",False,5.5,0.0,0.494
+9,integral,lowres,baseline,22,,"\int x e^{x}\,dx","\int\!\!\!\!\!\!\!\subset\!{\boldsymbol{\epsilon}}\,^{x}\,d x",False,2.5,0.0,0.393
+9,integral,lowres,baseline,33,,"\int x e^{x}\,dx","\int\!\!\!\!\!\!\!\subset\!{\boldsymbol{\epsilon}}\,^{x}\,d x",False,2.5,0.0,0.35
+9,integral,lowres,full,11,,"\int x e^{x}\,dx","\int\!x\,e^{x}\,d x",True,0.0,0.0368,0.215
+9,integral,lowres,full,22,,"\int x e^{x}\,dx","\int\!x\,e^{x}\,d x",True,0.0,0.0329,0.198
+9,integral,lowres,full,33,,"\int x e^{x}\,dx","\int\!x\,e^{x}\,d x",True,0.0,0.0372,0.21
+9,integral,lowres,adaptive,11,lowres,"\int x e^{x}\,dx","\int\!e e^{x}\,d x",False,0.1,0.0342,0.17
+9,integral,lowres,adaptive,22,lowres,"\int x e^{x}\,dx","\int\!e e^{x}\,d x",False,0.1,0.0307,0.169
+9,integral,lowres,adaptive,33,lowres,"\int x e^{x}\,dx","\int\!e e^{x}\,d x",False,0.1,0.0316,0.179
+9,integral,photo,baseline,11,,"\int x e^{x}\,dx","\int\!e\,e^{x}\,d x",False,0.1,0.0,0.239
+9,integral,photo,baseline,22,,"\int x e^{x}\,dx","\int\!e\,e^{x}\,d x",False,0.1,0.0001,0.237
+9,integral,photo,baseline,33,,"\int x e^{x}\,dx","\int\!e\,e^{x}\,d x",False,0.1,0.0001,0.235
+9,integral,photo,full,11,,"\int x e^{x}\,dx","\int\!e e^{x}\,d x",False,0.1,0.2174,0.227
+9,integral,photo,full,22,,"\int x e^{x}\,dx","\int\!e e^{x}\,d x",False,0.1,0.1989,0.224
+9,integral,photo,full,33,,"\int x e^{x}\,dx","\int\!e e^{x}\,d x",False,0.1,0.1928,0.221
+9,integral,photo,adaptive,11,photo,"\int x e^{x}\,dx","\int\!e e^{x}\,d x",False,0.1,0.0062,0.206
+9,integral,photo,adaptive,22,photo,"\int x e^{x}\,dx","\int\!e e^{x}\,d x",False,0.1,0.0068,0.205
+9,integral,photo,adaptive,33,photo,"\int x e^{x}\,dx","\int\!e e^{x}\,d x",False,0.1,0.0059,0.202
+10,derivative,clean,baseline,11,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{Q\llap/}{\sqrt{\slash_{\scriptscriptstyle V}\llap/}}\left(\phantom{\frac{\mathcal{C}\ \!D}{\e\bigcap{\mathcal O}}\partial_{\phantom{\dagger}\mathcal{C}\bigcup{}}\begin{array}{c l}{{\begin{array}{c}{{\mathcal{C}\right)\Sigma}\end{array}}}\\ {{\qquad\Delta\mathcal{C}\mathcal{X}\mathcal{Y}}}\end{array}\right),False,13.6875,0.0,2.508
+10,derivative,clean,baseline,22,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{Q\llap/}{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\ }}}}\ }}}}}}}~\frac{\epsilon\gamma\f}{\longrightarrow}~\stackrel{\epsilon\supset\infty}{\longrightarrow}\frac{\zeta\sim\sqrt{\strut\sum}\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\vphantom{\sqrt{\sqrt{\sqrt{\sqrt{\vphantom{\sqrt{\sqrt{\sqrt{\ }}}}}}}}}}}}}}}}\right.}}}}\right.}}}\right.}}}}}}}}},False,23.5,0.0,6.072
+10,derivative,clean,baseline,33,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{Q\llap/}{\sqrt{\slash_{\star}\parallel}}\ \frac{\epsilon_{\ \/\mathord{\textstyle\uparrow}}}{\epsilon\slash\qquad\prod}\c{array}{c}{\epsilon\Im\bigcap_{\~\sim}}\\ {\epsilon\1\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\times\times\times O,False,9.1875,0.0,10.578
+10,derivative,clean,full,11,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{(\not l_{\vee}}{(\displaystyle l_{\varsigma}\Bigg l_{\star}\Bigg l_{\star}\stackrel{\cdot}{\longleftrightarrow}}{\left(\begin{array}{l l}{\sqrt{\Bigg>}}&{\cdot\Bigg[}\\ {\cdot\sqrt{\Bigg>}^{\cdot\cal V}}&{\longrightarrow}\\ {\mathrm{e}\Bigg>}\end{array}\right)},False,11.5,0.1053,2.021
+10,derivative,clean,full,22,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{(\not l_{\vee}}{(\displaystyle l_{\varsigma}\Bigg l_{\star}\Bigg l_{\star}\displaystyle\left(\begin{array}{c c}{{\circ}}&{{\cdot\widehat l_{\star}\displaystyle\widehat m}}\\ {{\circ\widehat l_{\vartheta}\displaystyle\widehat l_{\star}\displaystyle\widehat l_{\star}\displaystyle}}\end{array}\right)},False,9.9375,0.1232,2.103
+10,derivative,clean,full,33,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{(\not l_{\vee}}{(\overbrace l_{...}\j_{\vee}^{\prime})}\left(\begin{array}{c c}{{\circ\m}}&{{\langle\displaystyle\pi_{\vee}\rangle}}\\ {{\E\mathrm{\Large\stackrel{\circ}{\sim}}^{\prime}}}&{{-\displaystyle\frac{\downarrow}{\longrightarrow}}\end{array}\right)\nonumber,False,11.0,0.1157,2.144
+10,derivative,clean,adaptive,11,clean,\frac{d}{dx}\left(x^{3}+2x\right),\frac{Q\llap/}{\sqrt{\slash_{\scriptscriptstyle V}\llap/}}\left(\phantom{\frac{\mathcal{C}\ \!D}{\e\bigcap{\mathcal O}}\partial_{\phantom{\dagger}\mathcal{C}\bigcup{}}\begin{array}{c l}{{\begin{array}{c}{{\mathcal{C}\right)\Sigma}\end{array}}}\\ {{\qquad\Delta\mathcal{C}\mathcal{X}\mathcal{Y}}}\end{array}\right),False,13.6875,0.0024,2.503
+10,derivative,clean,adaptive,22,clean,\frac{d}{dx}\left(x^{3}+2x\right),\frac{Q\llap/}{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\ }}}}\ }}}}}}}~\frac{\epsilon\gamma\f}{\longrightarrow}~\stackrel{\epsilon\supset\infty}{\longrightarrow}\frac{\zeta\sim\sqrt{\strut\sum}\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\vphantom{\sqrt{\sqrt{\sqrt{\sqrt{\vphantom{\sqrt{\sqrt{\sqrt{\ }}}}}}}}}}}}}}}}\right.}}}}\right.}}}\right.}}}}}}}}},False,23.5,0.0023,5.911
+10,derivative,clean,adaptive,33,clean,\frac{d}{dx}\left(x^{3}+2x\right),\frac{Q\llap/}{\sqrt{\slash_{\star}\parallel}}\ \frac{\epsilon_{\ \/\mathord{\textstyle\uparrow}}}{\epsilon\slash\qquad\prod}\c{array}{c}{\epsilon\Im\bigcap_{\~\sim}}\\ {\epsilon\1\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\times\times\times O,False,9.1875,0.0025,10.707
+10,derivative,blur,baseline,11,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d x}\Bigl(\mathcal{Q}^{3}+\mathcal{Z}\mathcal{A}\Bigr),False,2.3125,0.0,0.471
+10,derivative,blur,baseline,22,,\frac{d}{dx}\left(x^{3}+2x\right),"\frac{d}{d x}\Bigl(\mathcal{Q}^{3}\,+\,\mathcal{Z}.v\Bigr)",False,1.875,0.0,0.451
+10,derivative,blur,baseline,33,,\frac{d}{dx}\left(x^{3}+2x\right),"\frac{d}{d x}\Bigl(\mathcal{Q}^{3}\,+\,\mathcal{Z}.v\Bigr)",False,1.875,0.0,0.461
+10,derivative,blur,full,11,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d x}\left(\mathcal{Q}^{3}+\mathcal{Z}\mathcal{Q}\right),False,1.6875,0.1147,0.471
+10,derivative,blur,full,22,,\frac{d}{dx}\left(x^{3}+2x\right),{\frac{d}{d x}}\left(\mathcal{Q}^{3}+\mathcal{Z}\mathcal{Q}\right),False,1.6875,0.1162,0.498
+10,derivative,blur,full,33,,\frac{d}{dx}\left(x^{3}+2x\right),{\frac{d}{d x}}\left(\mathcal{Q}^{3}+\mathcal{Z}\mathcal{Q}\right),False,1.6875,0.1038,0.492
+10,derivative,blur,adaptive,11,blur,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d x}(\alpha^{3}+2\alpha),False,0.75,0.1034,0.321
+10,derivative,blur,adaptive,22,blur,\frac{d}{dx}\left(x^{3}+2x\right),{\frac{d}{d x}}(\alpha^{3}+2\alpha),False,0.75,0.1064,0.341
+10,derivative,blur,adaptive,33,blur,\frac{d}{dx}\left(x^{3}+2x\right),{\frac{d}{d x}}(\alpha^{3}+2\alpha),False,0.75,0.1029,0.334
+10,derivative,noise,baseline,11,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{Q l}{\displaystyle\frac{\iiint_{\scriptstyle(\mathcal{V})}}{\displaystyle(\frac{\gamma}{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\ }}}}}}}}}}}}}}}}}\right.}}}}}}}}}}}}\end{array}\nonumber},False,13.4375,0.0,3.327
+10,derivative,noise,baseline,22,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{Q l}{\displaystyle\frac{\displaystyle\cal{(}J)}{\displaystyle\left.\overline{{{\cal{(}}}}\right.\stackrel{\displaystyle\mathrm{~}}{\displaystyle\mathrm{~}}}~\stackrel{\displaystyle\mathrm{~}}{\displaystyle\left\{\begin{array}{l l}{\displaystyle{\cal{C}}\right\}\right.\sum_{~}\sim\frac{\displaystyle\mathrm{~}\gg\sqrt{\displaystyle{\frac{~}{\displaystyle\vphantom{\displaystyle\vphantom{\displaystyle{\Delta}}}}{\displaystyle\cal{(}\displaystyle{\displaystyle\vphantom{\Delta}}^{\displaystyle\frac{~}{\displaystyle\vphantom{\Delta}}}\right)}}\sinh{\displaystyle\vphantom{\frac{\displaystyle\kern~}{\displaystyle\sqrt{\displaystyle{\cal{V}}}^{\displaystyle\vphantom{\Delta}}}\gg\displaystyle\frac{\displaystyle\sqrt{\displaystyle{\sqrt{\displaystyle{\cal{V}}}}}\sin{\displaystyle\sqrt{\displaystyle\vphantom{\displaystyle\cal{V}}}}}\times\right\}}}}\right\}},False,18.1875,0.0,8.605
+10,derivative,noise,baseline,33,,\frac{d}{dx}\left(x^{3}+2x\right),"\frac{Q l}{\displaystyle\frac{\iiint_{\scriptstyle(\mathcal{V},\Omega}}{\displaystyle\left({\begin{array}{l l}{\displaystyle\nabla J^{0}}\\ {\displaystyle e\nabla_{}}\end{array}}\right.}\displaystyle=\frac{\displaystyle\bigoplus_{\displaystyle=\Delta}\O_{\displaystyle\Delta}}{\displaystyle\sum_{\displaystyle\theta}\sqrt{\displaystyle\int_{\displaystyle\Delta}}}\displaystyle\left(\frac{\displaystyle\sum_{\displaystyle=\frac{\displaystyle\nabla}{\displaystyle\Delta}}\right)}{\displaystyle\left(\frac{\displaystyle\nabla}{\displaystyle\nabla\displaystyle\langle\frac{\displaystyle\nabla}{\displaystyle\nabla}\right)}}\displaystyle\left(\frac{\displaystyle\right)}{\displaystyle\left(\frac{\displaystyle\nabla}{\displaystyle\frac{\displaystyle\exp^{2}}{\displaystyle\sqrt{\displaystyle\sqrt{\displaystyle\sqrt{\displaystyle\sqrt{\displaystyle\sqrt{\displaystyle\sqrt{\displaystyle\sqrt{\displaystyle\frac{3}{\displaystyle\sqrt{\displaystyle\sqrt{\displaystyle\sqrt{\displaystyle\sqrt{\displaystyle\sqrt{\displaystyle\sqrt{\displaystyle\sqrt{\displaystyle\sqrt{\displaystyle\sqrt{\sqrt{\sqrt{\displaystyle\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt",False,37.3125,0.0,20.924
+10,derivative,noise,full,11,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d.t}\left(\mathcal{Q}^{3}\mathbf{\theta}\cup\mathsf{\ z}\mathcal{Q}\right),False,2.875,0.1201,0.667
+10,derivative,noise,full,22,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d.t}\left(\mathcal{Q}^{3}\mathbf{\theta}\partial\mathsf{v}\mathsf{\theta}\mathsf{\theta}\mathsf{\theta}\mathsf{\theta},False,5.75,0.1142,0.826
+10,derivative,noise,full,33,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d.t}\left(\mathcal{Q}^{3}\mathbf{\theta}\cup\mathsf{\ z}\mathcal{Q}\right),False,2.875,0.1174,0.627
+10,derivative,noise,adaptive,11,noise,\frac{d}{dx}\left(x^{3}+2x\right),\frac{Q}{Q.Q}\left({}_{\star}\!>^{\star}\;\ E\sim\Lambda\right),False,1.8125,0.0042,0.511
+10,derivative,noise,adaptive,22,noise,\frac{d}{dx}\left(x^{3}+2x\right),\frac{Q}{Q.Q}\left({}_{\star}\!>^{\star}\;\ E\sim\Lambda\right),False,1.8125,0.0043,0.519
+10,derivative,noise,adaptive,33,noise,\frac{d}{dx}\left(x^{3}+2x\right),\frac{Q}{Q.Q}\left({}_{\star}\!>^{\star}\;\ E\sim\Lambda\right),False,1.8125,0.0042,0.518
+10,derivative,lowres,baseline,11,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d x}\Bigl(\mathcal{D}^{3}+\mathcal{D}.\mathcal{U}\Bigr),False,2.375,0.0,0.431
+10,derivative,lowres,baseline,22,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d x}\Bigl(\mathcal{U}^{3}+\mathcal{D}.\mathcal{U}\Bigr),False,2.375,0.0,0.418
+10,derivative,lowres,baseline,33,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d x}\Bigl(\mathcal{D}^{3}+\mathcal{D}.\mathcal{U}\Bigr),False,2.375,0.0,0.44
+10,derivative,lowres,full,11,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d.\tau}\left(.27^{3}+2.2\right),False,0.625,0.0353,0.363
+10,derivative,lowres,full,22,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d.c}\left(.7^{3}+2.2\right),False,0.375,0.0436,0.332
+10,derivative,lowres,full,33,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d.c}\left(.7^{3}+2.2\right),False,0.375,0.0355,0.393
+10,derivative,lowres,adaptive,11,lowres,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d x}\Big(\mathcal{D}^{3}+\mathcal{Z}\mathcal{A}\Big),False,2.1875,0.0329,0.421
+10,derivative,lowres,adaptive,22,lowres,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d x}\Big(\mathcal{L}^{3}+\mathcal{L}\mathcal{A}\big),False,2.1875,0.0321,0.416
+10,derivative,lowres,adaptive,33,lowres,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d x}\Big(\mathcal{D}^{3}+\mathcal{Z}\mathcal{A}\big),False,2.1875,0.0343,0.417
+10,derivative,photo,baseline,11,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d x}\left(x^{3}+2x\right),True,0.0,0.0001,0.337
+10,derivative,photo,baseline,22,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d x}\left(x^{3}+2x\right),True,0.0,0.0001,0.327
+10,derivative,photo,baseline,33,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d x}\left(x^{3}+\triangle x\right),False,0.5625,0.0001,0.374
+10,derivative,photo,full,11,,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d x}\left(\mathcal{Q}^{3}+\mathcal{Z}\mathcal{D}\right),False,1.6875,0.2507,0.492
+10,derivative,photo,full,22,,\frac{d}{dx}\left(x^{3}+2x\right),"\frac{d}{d x}\left(\mathcal{C}^{3}\,+\,\mathcal{Z}\mathcal{D}\right)",False,1.6875,0.2472,0.509
+10,derivative,photo,full,33,,\frac{d}{dx}\left(x^{3}+2x\right),"\frac{d}{d x}\left(\mathcal{C}^{3}\,+\,\mathcal{Z}\mathcal{D}\right)",False,1.6875,0.2356,0.52
+10,derivative,photo,adaptive,11,photo,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d x}\left(\alpha^{3}+\triangle x\right),False,0.9375,0.0065,0.335
+10,derivative,photo,adaptive,22,photo,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d x}\left(\alpha^{3}+\triangle x\right),False,0.9375,0.0072,0.345
+10,derivative,photo,adaptive,33,photo,\frac{d}{dx}\left(x^{3}+2x\right),\frac{d}{d x}\left(\alpha^{3}+\triangle\alpha\right),False,1.3125,0.0077,0.351
+11,derivative,clean,baseline,11,,\frac{d}{dx}\left(e^{x}\cos x\right),\frac{d}{d x}\left({\mathcal{C}}^{\mathcal{X}}\operatorname{C}\operatorname{OS}\mathcal{A}\right),False,3.0,0.0,0.62
+11,derivative,clean,baseline,22,,\frac{d}{dx}\left(e^{x}\cos x\right),\frac{d}{d x}\left({\mathcal{C}}^{\mathcal{X}}\operatorname{C}\operatorname{OS}\mathcal{A}\right),False,3.0,0.0,0.701
+11,derivative,clean,baseline,33,,\frac{d}{dx}\left(e^{x}\cos x\right),\frac{d}{d x}\left({\mathcal{C}}^{\mathcal{X}}\operatorname{C}\operatorname{OS}\mathcal{+}\right),False,3.0,0.0,0.684
+11,derivative,clean,full,11,,\frac{d}{dx}\left(e^{x}\cos x\right),{\frac{d}{d x}}({\mathcal{C}}^{\mathcal{A}}\operatorname{COS}\mathcal{X}),False,2.2778,0.1059,0.592
+11,derivative,clean,full,22,,\frac{d}{dx}\left(e^{x}\cos x\right),"{\frac{d}{d x}}{\big(}{\mathcal{C}}^{,2}\mathrm{COS}\;{\mathcal{C}}{\big)}",False,2.0,0.1195,0.69
+11,derivative,clean,full,33,,\frac{d}{dx}\left(e^{x}\cos x\right),{\frac{d}{d x}}({\mathcal{C}^{\mathcal{A}}}\operatorname{COS}\mathcal{X}),False,2.2778,0.1,0.599
+11,derivative,clean,adaptive,11,clean,\frac{d}{dx}\left(e^{x}\cos x\right),\frac{d}{d x}\left({\mathcal{C}}^{\mathcal{X}}\operatorname{C}\operatorname{OS}\mathcal{A}\right),False,3.0,0.0024,0.624
+11,derivative,clean,adaptive,22,clean,\frac{d}{dx}\left(e^{x}\cos x\right),\frac{d}{d x}\left({\mathcal{C}}^{\mathcal{X}}\operatorname{C}\operatorname{OS}\mathcal{A}\right),False,3.0,0.0026,0.617
+11,derivative,clean,adaptive,33,clean,\frac{d}{dx}\left(e^{x}\cos x\right),\frac{d}{d x}\left({\mathcal{C}}^{\mathcal{X}}\operatorname{C}\operatorname{OS}\mathcal{+}\right),False,3.0,0.0023,0.619
+11,derivative,blur,baseline,11,,\frac{d}{dx}\left(e^{x}\cos x\right),"{\frac{d}{d x}}\left({e^{x}}\mathrm{COS}\,\mathbb{X}\right)",False,0.9444,0.0,0.47
+11,derivative,blur,baseline,22,,\frac{d}{dx}\left(e^{x}\cos x\right),{\frac{d}{d x}}\left({\mathcal{C}}^{\mathcal{X}}\operatorname{GSS}\mathcal{U}\right),False,2.2778,0.0,0.565
+11,derivative,blur,baseline,33,,\frac{d}{dx}\left(e^{x}\cos x\right),"{\frac{d}{d x}}\left({e^{x}}\mathrm{COS}\,\mathbb{X}\right)",False,0.9444,0.0,0.473
+11,derivative,blur,full,11,,\frac{d}{dx}\left(e^{x}\cos x\right),"{\frac{d}{d x}}\,(e^{\,x}\cos x)",True,0.0,0.1027,0.341
+11,derivative,blur,full,22,,\frac{d}{dx}\left(e^{x}\cos x\right),"{\frac{d}{d x}}\,(e^{x}\cos x)",True,0.0,0.1114,0.334
+11,derivative,blur,full,33,,\frac{d}{dx}\left(e^{x}\cos x\right),{\frac{d}{d x}}(e^{x}\cos x),True,0.0,0.1127,0.349
+11,derivative,blur,adaptive,11,blur,\frac{d}{dx}\left(e^{x}\cos x\right),"{\frac{d}{d x}}({e^{x}}\mathrm{COS}\,\mathbb{Z})",False,0.9444,0.0872,0.43
+11,derivative,blur,adaptive,22,blur,\frac{d}{dx}\left(e^{x}\cos x\right),"{\frac{d}{d x}}({e^{x}}\mathrm{COS}\,\mathbb{Z})",False,0.9444,0.1032,0.437
+11,derivative,blur,adaptive,33,blur,\frac{d}{dx}\left(e^{x}\cos x\right),"{\frac{d}{d x}}({e^{x}}\mathrm{COS}\,\mathbb{Z})",False,0.9444,0.0973,0.431
+11,derivative,noise,baseline,11,,\frac{d}{dx}\left(e^{x}\cos x\right),"{\frac{d}{d x}}\,\bigl(\,{\mathcal{C}}^{\mathcal{X}}\operatorname{COS}\,{\mathcal{A}}\,\bigr)",False,2.8333,0.0,0.663
+11,derivative,noise,baseline,22,,\frac{d}{dx}\left(e^{x}\cos x\right),\frac{d}{d x}\left(\mathcal{C}^{\mathcal{X}}\operatorname{C}\operatorname{OS}\mathcal{A}\mathcal{)}\mathcal{+}\mathcal{\operatorname{C}},False,5.1667,0.0,0.815
+11,derivative,noise,baseline,33,,\frac{d}{dx}\left(e^{x}\cos x\right),\frac{d}{d x}\left(\mathcal{C}^{\mathcal{X}}\operatorname{COS}\mathcal{A}\mathcal{)}\mathcal{+}\mathcal{)}\mathcal{+}\mathcal{)},False,4.7222,0.0,0.862
+11,derivative,noise,full,11,,\frac{d}{dx}\left(e^{x}\cos x\right),{\frac{d}{d x}}\left({e^{x}}\mathrm{COS}\;\mathbb{Z}\right),False,0.9444,0.1008,0.5
+11,derivative,noise,full,22,,\frac{d}{dx}\left(e^{x}\cos x\right),\frac{d}{d x}\left({e^{x}}\mathrm{COS}\;\mathbb{Z}\right),False,0.9444,0.113,0.472
+11,derivative,noise,full,33,,\frac{d}{dx}\left(e^{x}\cos x\right),"{\frac{d}{d x}}\left({\mathcal{C}}^{\,x}\mathrm{COS}\,\mathbb{Z}\right)",False,1.4444,0.0971,0.556
+11,derivative,noise,adaptive,11,noise,\frac{d}{dx}\left(e^{x}\cos x\right),"{\frac{d}{d x}}(e^{x}{\mathrm{cos}}\,x)",False,0.3333,0.0039,0.408
+11,derivative,noise,adaptive,22,noise,\frac{d}{dx}\left(e^{x}\cos x\right),{\frac{d}{d x}}(e^{x}\cos x),True,0.0,0.0041,0.327
+11,derivative,noise,adaptive,33,noise,\frac{d}{dx}\left(e^{x}\cos x\right),{\frac{d}{d x}}(e^{x}\cos x),True,0.0,0.0042,0.327
+11,derivative,lowres,baseline,11,,\frac{d}{dx}\left(e^{x}\cos x\right),{\frac{d}{d x}}\left({\mathcal{C}}^{\mathcal{X}}\operatorname{GSS}\mathcal{T}\right),False,2.2778,0.0,0.522
+11,derivative,lowres,baseline,22,,\frac{d}{dx}\left(e^{x}\cos x\right),{\frac{d}{d x}}\left({\mathcal{C}}^{\mathcal{X}}\operatorname{GSS}\mathcal{T}\right),False,2.2778,0.0,0.53
+11,derivative,lowres,baseline,33,,\frac{d}{dx}\left(e^{x}\cos x\right),"{\frac{d}{d x}}\left({\mathcal{C}}^{\mathcal{X}}\mathrm{G}\mathrm{S}\,\mathbb{Z}\right)",False,2.2778,0.0,0.572
+11,derivative,lowres,full,11,,\frac{d}{dx}\left(e^{x}\cos x\right),"{\frac{d}{d x}}\left({\mathcal{C}},^{x}\mathbf{C}\Omega\varsigma{\mathcal{X}}\right)",False,2.2222,0.0285,0.565
+11,derivative,lowres,full,22,,\frac{d}{dx}\left(e^{x}\cos x\right),"{\frac{d}{d x}}\left({\mathcal{C}},^{x}\mathbf{C}\Omega\varsigma{\mathcal{X}}\right)",False,2.2222,0.0337,0.56
+11,derivative,lowres,full,33,,\frac{d}{dx}\left(e^{x}\cos x\right),"{\frac{d}{d x}}\left({\mathcal{C}},^{x}\mathbf{C}\Omega\varsigma{\mathcal{X}}\right)",False,2.2222,0.0387,0.561
+11,derivative,lowres,adaptive,11,lowres,\frac{d}{dx}\left(e^{x}\cos x\right),{\frac{d}{d x}}({e^{x}}\cos{x}),True,0.0,0.0345,0.302
+11,derivative,lowres,adaptive,22,lowres,\frac{d}{dx}\left(e^{x}\cos x\right),{\frac{d}{d x}}({e^{x}}\cos{x}),True,0.0,0.0301,0.329
+11,derivative,lowres,adaptive,33,lowres,\frac{d}{dx}\left(e^{x}\cos x\right),{\frac{d}{d x}}({e^{x}}\cos{x}),True,0.0,0.036,0.348
+11,derivative,photo,baseline,11,,\frac{d}{dx}\left(e^{x}\cos x\right),"{\frac{d}{d x}}\left({e^{x}}\mathrm{GOS}\,...\right)",False,0.6667,0.0001,0.53
+11,derivative,photo,baseline,22,,\frac{d}{dx}\left(e^{x}\cos x\right),"\frac{d}{d x}\left(e^{\,x}\mathrm{GOS}\,\mathbb{Z}\right)",False,0.9444,0.0001,0.507
+11,derivative,photo,baseline,33,,\frac{d}{dx}\left(e^{x}\cos x\right),"{\frac{d}{d x}}\left({e^{x}}\mathrm{GOS}\,...\right)",False,0.6667,0.0001,0.52
+11,derivative,photo,full,11,,\frac{d}{dx}\left(e^{x}\cos x\right),{\frac{d}{d x}}\left({e^{x}}\mathrm{COS}\;x\right),False,0.5,0.2321,0.494
+11,derivative,photo,full,22,,\frac{d}{dx}\left(e^{x}\cos x\right),{\frac{d}{d x}}({e^{x}}\cos x),True,0.0,0.2448,0.407
+11,derivative,photo,full,33,,\frac{d}{dx}\left(e^{x}\cos x\right),{\frac{d}{d x}}({e^{x}}\cos x),True,0.0,0.2226,0.366
+11,derivative,photo,adaptive,11,photo,\frac{d}{dx}\left(e^{x}\cos x\right),"{\frac{d}{d x}}(e^{x}{\mathrm{cos}}\,x)",False,0.3333,0.0067,0.393
+11,derivative,photo,adaptive,22,photo,\frac{d}{dx}\left(e^{x}\cos x\right),{\frac{d}{d x}}(e^{x}\cos x),True,0.0,0.0069,0.301
+11,derivative,photo,adaptive,33,photo,\frac{d}{dx}\left(e^{x}\cos x\right),{\frac{d}{d x}}(e^{x}\cos x),True,0.0,0.0069,0.302
+12,derivative,clean,baseline,11,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.0,0.434
+12,derivative,clean,baseline,22,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.0,0.432
+12,derivative,clean,baseline,33,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.0,0.433
+12,derivative,clean,full,11,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),\frac{d}{d x_{1}}\left(\frac{3^{\circ^{2}}\mathrm{\Large~u~}\mid}{2^{\circ}}\right),False,1.619,0.1102,0.662
+12,derivative,clean,full,22,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d y_{2}}}\left({\frac{3^{\circ^{2}}}{2}}\stackrel{!}{\underset{2}{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\vphantom{J}}}}}}}}}}}}}}\right),False,4.8095,0.1001,1.537
+12,derivative,clean,full,33,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),\frac{d}{d x}\left(\frac{\lambda^{*}^{2}\ \ \downarrow}{2^{*}}\right),False,1.1429,0.1035,0.508
+12,derivative,clean,adaptive,11,clean,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.0019,0.441
+12,derivative,clean,adaptive,22,clean,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.0021,0.442
+12,derivative,clean,adaptive,33,clean,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.0021,0.443
+12,derivative,blur,baseline,11,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{7}\ +\ 1}{7}}\right),False,0.1905,0.0,0.497
+12,derivative,blur,baseline,22,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{7}\ +\ 1}{7}}\right),False,0.1905,0.0,0.489
+12,derivative,blur,baseline,33,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{7}\ +\ 1}{7}}\right),False,0.1905,0.0,0.476
+12,derivative,blur,full,11,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),"{\frac{d}{d,\iota}}\left({\frac{r^{2}\ +\ 1}{\iota}}\right)",False,0.6667,0.1154,0.49
+12,derivative,blur,full,22,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d\imath^{*}}}\left({\frac{r^{2}\ \downarrow\ 1}{\mathcal{T}}}\right),False,1.4286,0.1129,0.571
+12,derivative,blur,full,33,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),"{\frac{d}{d,\iota}}\left({\frac{r^{2}\ \mid1}{\iota}}\right)",False,0.8095,0.1078,0.502
+12,derivative,blur,adaptive,11,blur,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.1012,0.456
+12,derivative,blur,adaptive,22,blur,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.108,0.444
+12,derivative,blur,adaptive,33,blur,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.1,0.443
+12,derivative,noise,baseline,11,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.0,0.433
+12,derivative,noise,baseline,22,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.0,0.435
+12,derivative,noise,baseline,33,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{\d x^{2}\ +\ 1}{\d x}}\right),False,0.2857,0.0,0.508
+12,derivative,noise,full,11,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}\downarrow1}{x}}\right),False,0.4762,0.103,0.462
+12,derivative,noise,full,22,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}\downarrow1}{x}}\right),False,0.4762,0.1203,0.5
+12,derivative,noise,full,33,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}\downarrow1}{x}}\right),False,0.4762,0.1187,0.45
+12,derivative,noise,adaptive,11,noise,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.0037,0.442
+12,derivative,noise,adaptive,22,noise,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.0039,0.442
+12,derivative,noise,adaptive,33,noise,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.0038,0.442
+12,derivative,lowres,baseline,11,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.0,0.383
+12,derivative,lowres,baseline,22,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.0,0.383
+12,derivative,lowres,baseline,33,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.0,0.382
+12,derivative,lowres,full,11,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d r}}\left({\frac{r^{2}\cdot\mathbf{\nabla}1}{r}}\right),False,1.0,0.0345,0.49
+12,derivative,lowres,full,22,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d r}}\left({\frac{r^{2}\cdot\mathbf{\nabla}1}{r}}\right),False,1.0,0.0392,0.497
+12,derivative,lowres,full,33,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d r}}\left({\frac{r^{2}\cdot\mathbf{\nabla}1}{r}}\right),False,1.0,0.0323,0.488
+12,derivative,lowres,adaptive,11,lowres,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.0274,0.397
+12,derivative,lowres,adaptive,22,lowres,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.0328,0.384
+12,derivative,lowres,adaptive,33,lowres,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.0258,0.398
+12,derivative,photo,baseline,11,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}\ +\ 1}{\mathcal{A}}}\right),False,0.5238,0.0001,0.482
+12,derivative,photo,baseline,22,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),\frac{d}{d x}\left(\frac{x^{2}+1}{x}\right),True,0.0,0.0001,0.365
+12,derivative,photo,baseline,33,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}\ +\ 1}{A}}\right),False,0.1429,0.0001,0.436
+12,derivative,photo,full,11,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}\downarrow1}{x}}\right),False,0.4762,0.1959,0.468
+12,derivative,photo,full,22,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}\downarrow1}{x}}\right),False,0.4762,0.2031,0.439
+12,derivative,photo,full,33,,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}\downarrow1}{x}}\right),False,0.4762,0.2084,0.445
+12,derivative,photo,adaptive,11,photo,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.005,0.417
+12,derivative,photo,adaptive,22,photo,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.0054,0.434
+12,derivative,photo,adaptive,33,photo,\frac{d}{dx}\left(\frac{x^{2}+1}{x}\right),{\frac{d}{d x}}\left({\frac{x^{2}+1}{x}}\right),True,0.0,0.0055,0.432
+13,derivative,clean,baseline,11,,\frac{d}{dx}\left(x^{2}+3x\right),"\frac{Q\llap/}{\displaystyle\frac{\not D}{\not D_{\star}}}\,\Bigg(\displaystyle\sum_{{\not D}_{{\not D}}_{{\not D}}}^{{\sf D}_{{\sf D}_{{\sf D}}_{{\sf D}}_{{\sf D}}_{{\sf O}}_{{\sf D}_{{\sf D}}_{{\sf D}_{{\sf O}}_{{\sf O}}_{{\sf O}}_{{\sf O}_{{\sf O}_{{\sf O}_{{\small D}_{{\small0}_{{\small O}}_{{\small0}}_{{\small1}}_{{\small0}}_{{\small0}}_{{\small0}}_{{\widetilde0}_{{\small0}_{{\small O}_{{\small0}}_{{\small O}_{{\small0}}_{{\small0}}_{{\small0}_{{\small O}}_{{\small O}}_{{\displaystyle1}}_{{\small0}_{{\displaystyle1}}_{{\displaystyle1}}_{{\displaystyle1}}_{{{\displaystyle1}}_{{\displaystyle1}}_{\displaystyle1}_{\displaystyle1}_{{\displaystyle1}_{{{{{\displaystyle1}}}_{{{{\displaystyle1}}}_{{{{{{{{\displaystyle1}}_{{{\displaystyle1}_{{{\displaystyle1}}_{{{\displaystyle1}}}_{{\displaystyle1}_{{{{{{{{{{{\displaystyle1}}_{\displaystyle1}}_{{{{{{{\times}^{{{\displaystyle1}}}}}}}_{{{{{",False,20.6875,0.0,21.448
+13,derivative,clean,baseline,22,,\frac{d}{dx}\left(x^{2}+3x\right),\frac{Q\llap/}{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\ }}}}\ }}}}}}}\begin{array}{c}{{\qquad\bigcap_{\mathrm{}}}}\\ {{\qquad\in\Im{\sqrt{\exp^{\prime}}}}\end{array}\biggr),False,8.0,0.0,1.737
+13,derivative,clean,baseline,33,,\frac{d}{dx}\left(x^{2}+3x\right),\frac{Q\llap/}{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\ }}}}\ }}}}}}}~\frac{\epsilon\overleftarrow{\phantom{\leftarrow}}}{\longrightarrow}~\operatorname*{dim}_{\P}\O_{\P}\O_{\notin\ \/{\sqrt{\2}}}\biggr\},False,10.5,0.0,1.949
+13,derivative,clean,full,11,,\frac{d}{dx}\left(x^{2}+3x\right),\frac{\langle\slash{\sum}}{\langle\underline{{{\E}}}\rangle}\left(\underline{{{\ D}}}^{\cdot\;2}\to\underline{{{\theta}}}\rangle\underline{{{\times}}}\right),False,6.3125,0.1118,1.168
+13,derivative,clean,full,22,,\frac{d}{dx}\left(x^{2}+3x\right),\frac{\langle\slash{\sum}}{\langle\Sigma_{\mathrm{{\Lambda}}}\rangle}\left(\begin{array}{c c}{{1}}&{{\langle\Im\right)}}\\ {{\downarrow}}&{{\downarrow}}\end{array}\right),False,6.8125,0.1278,1.217
+13,derivative,clean,full,33,,\frac{d}{dx}\left(x^{2}+3x\right),"\frac{\langle{\cal I}}{\langle{\cal J},\bar{\cal U}}\rangle",False,2.5625,0.0929,0.421
+13,derivative,clean,adaptive,11,clean,\frac{d}{dx}\left(x^{2}+3x\right),"\frac{Q\llap/}{\displaystyle\frac{\not D}{\not D_{\star}}}\,\Bigg(\displaystyle\sum_{{\not D}_{{\not D}}_{{\not D}}}^{{\sf D}_{{\sf D}_{{\sf D}}_{{\sf D}}_{{\sf D}}_{{\sf O}}_{{\sf D}_{{\sf D}}_{{\sf D}_{{\sf O}}_{{\sf O}}_{{\sf O}}_{{\sf O}_{{\sf O}_{{\sf O}_{{\small D}_{{\small0}_{{\small O}}_{{\small0}}_{{\small1}}_{{\small0}}_{{\small0}}_{{\small0}}_{{\widetilde0}_{{\small0}_{{\small O}_{{\small0}}_{{\small O}_{{\small0}}_{{\small0}}_{{\small0}_{{\small O}}_{{\small O}}_{{\displaystyle1}}_{{\small0}_{{\displaystyle1}}_{{\displaystyle1}}_{{\displaystyle1}}_{{{\displaystyle1}}_{{\displaystyle1}}_{\displaystyle1}_{\displaystyle1}_{{\displaystyle1}_{{{{{\displaystyle1}}}_{{{{\displaystyle1}}}_{{{{{{{{\displaystyle1}}_{{{\displaystyle1}_{{{\displaystyle1}}_{{{\displaystyle1}}}_{{\displaystyle1}_{{{{{{{{{{{\displaystyle1}}_{\displaystyle1}}_{{{{{{{\times}^{{{\displaystyle1}}}}}}}_{{{{{",False,20.6875,0.0021,22.175
+13,derivative,clean,adaptive,22,clean,\frac{d}{dx}\left(x^{2}+3x\right),\frac{Q\llap/}{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\ }}}}\ }}}}}}}\begin{array}{c}{{\qquad\bigcap_{\mathrm{}}}}\\ {{\qquad\in\Im{\sqrt{\exp^{\prime}}}}\end{array}\biggr),False,8.0,0.0023,1.726
+13,derivative,clean,adaptive,33,clean,\frac{d}{dx}\left(x^{2}+3x\right),\frac{Q\llap/}{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\sqrt{\ }}}}\ }}}}}}}~\frac{\epsilon\overleftarrow{\phantom{\leftarrow}}}{\longrightarrow}~\operatorname*{dim}_{\P}\O_{\P}\O_{\notin\ \/{\sqrt{\2}}}\biggr\},False,10.5,0.002,1.87
+13,derivative,blur,baseline,11,,\frac{d}{dx}\left(x^{2}+3x\right),"\frac{d}{d x}\Bigl(\mathcal{U}^{2}\,+\,\ ^{\gamma}\Im\mathcal{U}\Bigr)",False,2.4375,0.0,0.544
+13,derivative,blur,baseline,22,,\frac{d}{dx}\left(x^{2}+3x\right),"\frac{d}{d x}\Bigl(\mathcal{U}^{2}\,+\,\ ^{\gamma}\Im\mathcal{U}\Bigr)",False,2.4375,0.0,0.616
+13,derivative,blur,baseline,33,,\frac{d}{dx}\left(x^{2}+3x\right),"\frac{d}{d x}\Bigl(\mathcal{U}^{2}\,+\,\^{\gamma}\mathcal{\}}.v\Bigr)",False,2.375,0.0,0.64
+13,derivative,blur,full,11,,\frac{d}{dx}\left(x^{2}+3x\right),"{\frac{d}{d x}}\Big(\Omega^{2}\,+\,\vartheta_{\mathcal{Q}}\Big)",False,2.0625,0.111,0.522
+13,derivative,blur,full,22,,\frac{d}{dx}\left(x^{2}+3x\right),"{\frac{d}{d x}}\Big(\Omega^{2}\,+\,\vartheta_{\mathcal{Q}}\Big)",False,2.0625,0.1032,0.493
+13,derivative,blur,full,33,,\frac{d}{dx}\left(x^{2}+3x\right),"{\frac{d}{d x}}\Big(\Omega^{2}\,+\,\vartheta_{\big/\/A}\Big)",False,2.0,0.113,0.506
+13,derivative,blur,adaptive,11,blur,\frac{d}{dx}\left(x^{2}+3x\right),{\frac{d}{d x}}(\alpha^{2}+9x),False,0.4375,0.0993,0.332
+13,derivative,blur,adaptive,22,blur,\frac{d}{dx}\left(x^{2}+3x\right),\frac{d}{d x}(\alpha^{2}+9x),False,0.4375,0.0982,0.338
+13,derivative,blur,adaptive,33,blur,\frac{d}{dx}\left(x^{2}+3x\right),\frac{d}{d x}(\alpha^{2}+9x),False,0.4375,0.098,0.339
+13,derivative,noise,baseline,11,,\frac{d}{dx}\left(x^{2}+3x\right),\frac{Q}{Q\lambda}\left(\phantom{\frac{1}{\sqrt{0}}}\stackrel{\leftarrow}{\sim}\stackrel{\left|\gamma\right.}\stackrel{\leftrightarrow}{\rightarrow}\stackrel{\left|\gamma\right.}{\mathrm{\scriptsize~\frac{1}{\mathrm{\scriptsize{e}}}}}\sim,False,9.4375,0.0,1.565
+13,derivative,noise,baseline,22,,\frac{d}{dx}\left(x^{2}+3x\right),\frac{Q}{Q\lambda}\left(\phantom{\frac{1}{\sqrt{0}}}^{\frac{2}{\sqrt{0}}}\stackrel{\circ}{\longrightarrow}\stackrel{\circ}{\leftrightarrow}\stackrel{\circ}{\sim}\right),False,6.875,0.0,1.127
+13,derivative,noise,baseline,33,,\frac{d}{dx}\left(x^{2}+3x\right),\frac{Q}{Q\lambda}\left(\phantom{\frac{1}{\sqrt{0}}}\stackrel{\subset}{\sim}\stackrel{\Sigma}{\to}\stackrel{\epsilon}{\cal{\begin{array}{l}{\mathrm{\e}}}\rangle_{\epsilon}\phantom{\frac{1}{\cal{N}}}\right),False,8.9375,0.0,1.679
+13,derivative,noise,full,11,,\frac{d}{dx}\left(x^{2}+3x\right),"{\frac{d}{d x}}\Big(\mathcal{U}^{2}\,+\,\ 9\mathcal{U}\Big)",False,1.75,0.1159,0.529
+13,derivative,noise,full,22,,\frac{d}{dx}\left(x^{2}+3x\right),"\frac{d}{d x}\Bigl(\mathcal{U}^{2}\,+\,\vartheta\mathcal{U}\Bigr)",False,2.3125,0.1155,0.502
+13,derivative,noise,full,33,,\frac{d}{dx}\left(x^{2}+3x\right),"\frac{d}{d x}\Bigl(\mathcal{U}^{2}\,+\,\vartheta.C\Bigr)",False,1.875,0.1106,0.472
+13,derivative,noise,adaptive,11,noise,\frac{d}{dx}\left(x^{2}+3x\right),"{\frac{d}{d x}}\Big(\mathcal{U}^{2}\,\mathsf\,+\,\mathsf{\ x}\diamondsuit\mathcal{U}\Big)",False,3.3125,0.0043,0.658
+13,derivative,noise,adaptive,22,noise,\frac{d}{dx}\left(x^{2}+3x\right),\frac{d}{d x}\Bigl(\mathcal{U}^{2}\+\Bigr(\mathcal{V}\mathcal{U}\Bigr),False,2.75,0.0042,0.543
+13,derivative,noise,adaptive,33,noise,\frac{d}{dx}\left(x^{2}+3x\right),\frac{d}{d x}\Bigl(\mathcal{U}^{2}\+\Bigr(\mathcal{V}\mathcal{U}\Bigr),False,2.75,0.0045,0.561
+13,derivative,lowres,baseline,11,,\frac{d}{dx}\left(x^{2}+3x\right),"\frac{d}{d x}\Bigl(\mathcal{U}^{2}\,+\,*\Im\mathcal{U}\Bigr)",False,2.0,0.0,0.525
+13,derivative,lowres,baseline,22,,\frac{d}{dx}\left(x^{2}+3x\right),"\frac{d}{d x}\Bigl(\mathcal{U}^{2}\,+\,*\Im\mathcal{U}\Bigr)",False,2.0,0.0,0.556
+13,derivative,lowres,baseline,33,,\frac{d}{dx}\left(x^{2}+3x\right),"\frac{d}{d x}\Bigl(\mathcal{U}^{2}\,+\,*\Im\mathcal{U}\Bigr)",False,2.0,0.0,0.538
+13,derivative,lowres,full,11,,\frac{d}{dx}\left(x^{2}+3x\right),"\frac{d}{d.\tau}\left(.x^{\geq}\,+\,{'}_{3.4}\right)",False,0.875,0.0361,0.493
+13,derivative,lowres,full,22,,\frac{d}{dx}\left(x^{2}+3x\right),"\frac{d}{d.\zeta}\left(.x^{\geq}\,+\,{'}_{3.4}\right)",False,0.9375,0.0413,0.487
+13,derivative,lowres,full,33,,\frac{d}{dx}\left(x^{2}+3x\right),\frac{d}{d.c}\left(.7^{\frac{2}{3}}+\mathbf{\beta}_{*}^{\begin{array}{c}{{3}}\\ {{1}}\end{array}\right),False,3.0625,0.031,0.924
+13,derivative,lowres,adaptive,11,lowres,\frac{d}{dx}\left(x^{2}+3x\right),\frac{d}{d x}\Bigl(\mathcal{L}^{2}\ _{\textrm{t}1}^{\perp}\ 9\mathcal{D}\mathcal{D}\Bigr),False,3.4375,0.03,0.654
+13,derivative,lowres,adaptive,22,lowres,\frac{d}{dx}\left(x^{2}+3x\right),{\frac{d}{d x}}\Big({\mathcal{L}}^{2}\div{\frac{1}{1}}\div9...\Big),False,2.25,0.0322,0.58
+13,derivative,lowres,adaptive,33,lowres,\frac{d}{dx}\left(x^{2}+3x\right),\frac{d}{d x}\Big(\mathcal{L}^{2}\ _{\textrm{t}1}^{\perp}\ 9\mathcal{D}\mathcal{D}\Big),False,3.3125,0.0365,0.68
+13,derivative,photo,baseline,11,,\frac{d}{dx}\left(x^{2}+3x\right),"\frac{d}{d x}\left(\mathcal{U}^{2}+\,*9\mathcal{U}\right)",False,1.25,0.0001,0.489
+13,derivative,photo,baseline,22,,\frac{d}{dx}\left(x^{2}+3x\right),"\frac{d}{d x}\left(\mathcal{U}^{2}+\,*9\mathcal{U}\right)",False,1.25,0.0001,0.472
+13,derivative,photo,baseline,33,,\frac{d}{dx}\left(x^{2}+3x\right),"\frac{d}{d x}\left(\mathcal{U}^{2}+\,*9\mathcal{U}\right)",False,1.25,0.0001,0.48
+13,derivative,photo,full,11,,\frac{d}{dx}\left(x^{2}+3x\right),"\frac{d}{d x}\left(_{\star}\!\!\slash^{\,2}\ \longrightarrow\ \stackrel{\epsilon_{\!\sim}}{\P}_{\!\star}\!\!\slash\Sigma\right)",False,4.4375,0.2436,0.872
+13,derivative,photo,full,22,,\frac{d}{dx}\left(x^{2}+3x\right),\frac{d}{d\omega}\left(\bigtriangledown\dot{C}\stackrel{\sim}{\sim}\stackrel{\leftarrow}{\leftrightarrow}\stackrel{\epsilon\gamma}{\leftrightarrow}\stackrel{\leftarrow}{\circ}\stackrel{\leftarrow}{\sim}\right),False,8.625,0.2464,1.075
+13,derivative,photo,full,33,,\frac{d}{dx}\left(x^{2}+3x\right),"\frac{d}{d x}\left(_{\star}\!\!\slash^{\,2}\ \longrightarrow\ \stackrel{\epsilon_{\sim}}{\P}_{\star}\!\!\slash\sim\right)",False,4.3125,0.2395,0.835
+13,derivative,photo,adaptive,11,photo,\frac{d}{dx}\left(x^{2}+3x\right),\frac{d}{d x}\left(\mathcal{Q}^{2}+\aleph\mathcal{Q}\right),False,1.5,0.007,0.464
+13,derivative,photo,adaptive,22,photo,\frac{d}{dx}\left(x^{2}+3x\right),\frac{d}{d x}\left(\mathcal{Q}^{2}+\aleph\mathcal{Q}\right),False,1.5,0.0068,0.443
+13,derivative,photo,adaptive,33,photo,\frac{d}{dx}\left(x^{2}+3x\right),\frac{d}{d x}\left(\mathcal{Q}^{2}+\aleph\mathcal{Q}\right),False,1.5,0.0068,0.454
+14,derivative,clean,baseline,11,,\frac{d}{dx}\sin\left(x^{2}\right),\frac{d}{d x}\Sigma^{*}\Pi^{*},False,0.5882,0.0,0.333
+14,derivative,clean,baseline,22,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}\mathrm{S{\hat{l}}I I}\left(\mathcal{D}^{2}\right),False,1.3529,0.0,0.579
+14,derivative,clean,baseline,33,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}\mathrm{S{\hat{l}}I I}\left(\mathcal{D}^{2}\right),False,1.3529,0.0,0.569
+14,derivative,clean,full,11,,\frac{d}{dx}\sin\left(x^{2}\right),"\frac{d}{d,\cal{I}}S\dot{\mathrm{III}}\left(\mathcal{U}^{2}\right)",False,1.7059,0.0985,0.592
+14,derivative,clean,full,22,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d.t}}\mathrm{S{\hat{l}}I I}\;\big(\mathcal{L}\mathcal{L}\big),False,2.4118,0.0998,0.601
+14,derivative,clean,full,33,,\frac{d}{dx}\sin\left(x^{2}\right),\frac{d}{d.t}\mathrm{SiII}\;\big(\mathcal{U}^{2}\big),False,1.6471,0.1228,0.476
+14,derivative,clean,adaptive,11,clean,\frac{d}{dx}\sin\left(x^{2}\right),\frac{d}{d x}\Sigma^{*}\Pi^{*},False,0.5882,0.0021,0.336
+14,derivative,clean,adaptive,22,clean,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}\mathrm{S{\hat{l}}I I}\left(\mathcal{D}^{2}\right),False,1.3529,0.0023,0.563
+14,derivative,clean,adaptive,33,clean,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}\mathrm{S{\hat{l}}I I}\left(\mathcal{D}^{2}\right),False,1.3529,0.0026,0.582
+14,derivative,blur,baseline,11,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}{\mathrm{Sin}}\left(x^{2}\right),False,0.4118,0.0,0.455
+14,derivative,blur,baseline,22,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}{\mathrm{Sin}}\left(x^{2}\right),False,0.4118,0.0,0.44
+14,derivative,blur,baseline,33,,\frac{d}{dx}\sin\left(x^{2}\right),"{\frac{d}{d x}}\mathrm{Sin}\,\left(x^{2}\right)",False,0.4118,0.0,0.441
+14,derivative,blur,full,11,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}{\mathrm{Sin}}\left(x^{2}\right),False,0.4118,0.0968,0.426
+14,derivative,blur,full,22,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}{\mathrm{Sin}}\left(x^{2}\right),False,0.4118,0.0973,0.424
+14,derivative,blur,full,33,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}{\mathrm{Sin}}\left(x^{2}\right),False,0.4118,0.0821,0.421
+14,derivative,blur,adaptive,11,blur,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}\mathrm{sin}\left(x^{2}\right),False,0.3529,0.0857,0.4
+14,derivative,blur,adaptive,22,blur,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}\mathrm{Sin}\left(x^{2}\right),False,0.4118,0.1035,0.392
+14,derivative,blur,adaptive,33,blur,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}\mathrm{sin}\left(x^{2}\right),False,0.3529,0.0882,0.386
+14,derivative,noise,baseline,11,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}\mathrm{S{\hat{l}}I I}\left(\mathcal{D}^{2}\right),False,1.3529,0.0,0.55
+14,derivative,noise,baseline,22,,\frac{d}{dx}\sin\left(x^{2}\right),\frac{d}{d x}\Sigma^{*}\Pi^{*},False,0.5882,0.0,0.326
+14,derivative,noise,baseline,33,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}\mathrm{S{\hat{l}}I I}\left(\mathcal{U}^{2}\right),False,1.3529,0.0,0.553
+14,derivative,noise,full,11,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}{\mathrm{Sin}}\left(\alpha^{2}\right),False,0.7647,0.1036,0.427
+14,derivative,noise,full,22,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}{\mathrm{Sin}}\left(\alpha^{2}\right),False,0.7647,0.113,0.435
+14,derivative,noise,full,33,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}{\mathrm{Sin}}\left(\alpha^{2}\right),False,0.7647,0.1025,0.447
+14,derivative,noise,adaptive,11,noise,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}{\mathrm{Sin}}\left(\alpha^{2}\right),False,0.7647,0.0039,0.451
+14,derivative,noise,adaptive,22,noise,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}{\mathrm{Sin}}\left(\alpha^{2}\right),False,0.7647,0.0037,0.439
+14,derivative,noise,adaptive,33,noise,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}{\mathrm{Sin}}\left(\alpha^{2}\right),False,0.7647,0.0039,0.43
+14,derivative,lowres,baseline,11,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}{\mathrm{SiTI}}\left({\mathcal{D}}^{2}\right),False,1.0588,0.0,0.443
+14,derivative,lowres,baseline,22,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}{\mathrm{SiTI}}\left({\mathcal{D}}^{2}\right),False,1.0588,0.0,0.458
+14,derivative,lowres,baseline,33,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}{\mathrm{SiT}}\left({\mathcal{D}}^{2}\right),False,1.0,0.0,0.449
+14,derivative,lowres,full,11,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}\mathrm{Sill}\;\left({\frac{\chi}{\zeta}}^{2}\right),False,1.3529,0.0297,0.526
+14,derivative,lowres,full,22,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}\mathrm{Sill}\;\left({\frac{\chi}{\zeta}}^{2}\right),False,1.3529,0.0268,0.533
+14,derivative,lowres,full,33,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}\mathrm{Sill}\;\left({\frac{\chi}{\zeta\bar{z}}}\right),False,1.6471,0.0298,0.537
+14,derivative,lowres,adaptive,11,lowres,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}\mathrm{SiII}\left(x^{2}\right),False,0.5294,0.0287,0.365
+14,derivative,lowres,adaptive,22,lowres,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}\mathrm{SiII}\left(x^{2}\right),False,0.5294,0.0305,0.381
+14,derivative,lowres,adaptive,33,lowres,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}\mathrm{SiII}\left(x^{2}\right),False,0.5294,0.0268,0.391
+14,derivative,photo,baseline,11,,\frac{d}{dx}\sin\left(x^{2}\right),\frac{d}{d x}\S^{*}\Pi^{*}\left(\mathcal{D}^{2}\right),False,0.9412,0.0,0.511
+14,derivative,photo,baseline,22,,\frac{d}{dx}\sin\left(x^{2}\right),\frac{d}{d x}\S^{*}\Pi^{*}\left(\mathcal{D}^{2}\right),False,0.9412,0.0001,0.5
+14,derivative,photo,baseline,33,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}\S^{*}\ I^{*}\emptyset,False,0.8824,0.0001,0.352
+14,derivative,photo,full,11,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}{\mathrm{Sin}}\left({\mathcal{D}}^{2}\right),False,0.9412,0.1979,0.513
+14,derivative,photo,full,22,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}{\mathrm{Sin}}\left({\mathcal{D}}^{2}\right),False,0.9412,0.216,0.505
+14,derivative,photo,full,33,,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}{\mathrm{Sin}}\left({\mathcal{D}}^{2}\right),False,0.9412,0.1978,0.53
+14,derivative,photo,adaptive,11,photo,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}\mathrm{Sin}\left(x^{2}\right),False,0.4118,0.0065,0.412
+14,derivative,photo,adaptive,22,photo,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}\mathrm{Sin}\left(x^{2}\right),False,0.4118,0.0064,0.404
+14,derivative,photo,adaptive,33,photo,\frac{d}{dx}\sin\left(x^{2}\right),{\frac{d}{d x}}{\mathrm{Sin}}\left(x^{2}\right),False,0.4118,0.0064,0.421
+15,equation,clean,baseline,11,,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0,0.257
+15,equation,clean,baseline,22,,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0,0.239
+15,equation,clean,baseline,33,,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0,0.241
+15,equation,clean,full,11,,x^{2}-5x+6=0,\alpha^{2}\leftarrow\stackrel{\Gamma}{\sim}\L_{9}\alpha+\Theta\longrightarrow,False,6.1,0.1105,0.53
+15,equation,clean,full,22,,x^{2}-5x+6=0,"\mathcal{A}^{2}\,-\,{\overset{\epsilon}{9}}\mathcal{A}\,+\,\Theta\longrightarrow\emptyset",False,6.5,0.1094,0.612
+15,equation,clean,full,33,,x^{2}-5x+6=0,\Omega^{2}\ -\ _{\bar{1}}^{\dagger}\mathcal{A}\mathcal{+}\big6\longrightarrow\mathcal{C}\mathcal{+}\emptyset,False,8.5,0.1341,0.784
+15,equation,clean,adaptive,11,clean,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0022,0.249
+15,equation,clean,adaptive,22,clean,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0024,0.24
+15,equation,clean,adaptive,33,clean,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0028,0.24
+15,equation,blur,baseline,11,,x^{2}-5x+6=0,x^{2}-5.x+6=0,False,0.1,0.0,0.226
+15,equation,blur,baseline,22,,x^{2}-5x+6=0,x^{2}-5.x+6=0,False,0.1,0.0,0.215
+15,equation,blur,baseline,33,,x^{2}-5x+6=0,x^{2}-5.x+6=0,False,0.1,0.0,0.227
+15,equation,blur,full,11,,x^{2}-5x+6=0,"\mathcal{A}^{2}\,-\,\L{\ }_{\ 0}^{\mathsf{T}}\mathcal{A}\mathcal{+}\,\mathsf{6}\Longrightarrow\bigcup",False,7.0,0.1149,0.725
+15,equation,blur,full,22,,x^{2}-5x+6=0,"\mathcal{A}^{2}\,-\,\L_{\ 0}^{\mathsf{T}}\mathcal{A}\mathcal{+}\mathbb{G}\Longrightarrow\mathcal{0}",False,7.1,0.1273,0.696
+15,equation,blur,full,33,,x^{2}-5x+6=0,"\mathcal{A}^{2}\,-\,\L^{\mathsf{T}}\mathcal{A}\mathcal{+}\,\mathbb{B}\longrightarrow\mathsf{(p)}\,\bigcup",False,7.7,0.1296,0.708
+15,equation,blur,adaptive,11,blur,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.1194,0.229
+15,equation,blur,adaptive,22,blur,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.1179,0.201
+15,equation,blur,adaptive,33,blur,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.1161,0.218
+15,equation,noise,baseline,11,,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0,0.24
+15,equation,noise,baseline,22,,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0,0.252
+15,equation,noise,baseline,33,,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0,0.229
+15,equation,noise,full,11,,x^{2}-5x+6=0,"\mathcal{A}^{2}\,-\,{\overset{\mathsf{F}}{\mathfrak{p}}}\mathcal{B}\4\mathsf{G}\longrightarrow\bigcup",False,7.6,0.1236,0.629
+15,equation,noise,full,22,,x^{2}-5x+6=0,"\mathcal{A}^{2}\,-\,{\overset{\kappa}{9}}\mathcal{B}\mathcal{+6}\Longrightarrow\mathcal{0}",False,6.4,0.1204,0.587
+15,equation,noise,full,33,,x^{2}-5x+6=0,"\mathcal{A}^{2}\,-\,{\overset{\kappa}{9}}\mathcal{A}\,\vdash\,\Theta\Longrightarrow",False,6.0,0.1214,0.494
+15,equation,noise,adaptive,11,noise,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.005,0.238
+15,equation,noise,adaptive,22,noise,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0049,0.252
+15,equation,noise,adaptive,33,noise,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0055,0.25
+15,equation,lowres,baseline,11,,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0,0.178
+15,equation,lowres,baseline,22,,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0,0.185
+15,equation,lowres,baseline,33,,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0,0.175
+15,equation,lowres,full,11,,x^{2}-5x+6=0,x^{2}-5.r+6=0,False,0.2,0.0355,0.214
+15,equation,lowres,full,22,,x^{2}-5x+6=0,x^{2}-5.r+6=0,False,0.2,0.0359,0.215
+15,equation,lowres,full,33,,x^{2}-5x+6=0,x^{2}-5.r+6=0,False,0.2,0.0422,0.233
+15,equation,lowres,adaptive,11,lowres,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0326,0.194
+15,equation,lowres,adaptive,22,lowres,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.038,0.19
+15,equation,lowres,adaptive,33,lowres,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0377,0.192
+15,equation,photo,baseline,11,,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0001,0.241
+15,equation,photo,baseline,22,,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0001,0.258
+15,equation,photo,baseline,33,,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0001,0.224
+15,equation,photo,full,11,,x^{2}-5x+6=0,x^{2}-5\alpha+6=0,False,0.6,0.1875,0.247
+15,equation,photo,full,22,,x^{2}-5x+6=0,x^{2}-5\alpha+6=0,False,0.6,0.2146,0.234
+15,equation,photo,full,33,,x^{2}-5x+6=0,x^{2}-5\alpha+6=0,False,0.6,0.1845,0.233
+15,equation,photo,adaptive,11,photo,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0096,0.204
+15,equation,photo,adaptive,22,photo,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0096,0.21
+15,equation,photo,adaptive,33,photo,x^{2}-5x+6=0,x^{2}-5x+6=0,True,0.0,0.0094,0.199
+16,equation,clean,baseline,11,,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0,0.282
+16,equation,clean,baseline,22,,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0,0.275
+16,equation,clean,baseline,33,,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0,0.273
+16,equation,clean,full,11,,2x^{2}+3x-5=0,2{\alpha^{2}}+{\mathfrak{g}}{\alpha}-{\mathfrak{i}}^{\mathfrak{g}}\longrightarrow(),False,5.4545,0.1057,0.571
+16,equation,clean,full,22,,2x^{2}+3x-5=0,2{\alpha^{2}}+{\mathfrak{g}}{\alpha}-{\mathfrak{k}}={\mathfrak{k}},False,3.8182,0.1241,0.529
+16,equation,clean,full,33,,2x^{2}+3x-5=0,2{\alpha^{2}}+{\mathfrak{g}}{\alpha}-{\mathfrak{k}}={\mathfrak{k}}{\ =}{\ 0},False,4.0909,0.102,0.627
+16,equation,clean,adaptive,11,clean,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0017,0.277
+16,equation,clean,adaptive,22,clean,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.002,0.272
+16,equation,clean,adaptive,33,clean,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0023,0.27
+16,equation,blur,baseline,11,,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0,0.238
+16,equation,blur,baseline,22,,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0,0.218
+16,equation,blur,baseline,33,,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0,0.213
+16,equation,blur,full,11,,2x^{2}+3x-5=0,\begin{array}{c c c c c}{{\epsilon\triangleright}}&{{\stackrel{.}{\longrightarrow}\quad\stackrel{.}{\sim}\j_{\varphi}\lor\stackrel{.}{\longrightarrow}}&{\stackrel{\rightharpoonup}{\longrightarrow}}\end{array}\in\overset{\rightharpoonup}{\longrightarrow}\bigcup\stackrel{\rightharpoonup}{\longrightarrow}}\end{array}\in\stackrel{\rightharpoonup}{\longrightarrow}(\stackrel{\rightharpoonup}{\sim}),False,27.6364,0.1455,2.306
+16,equation,blur,full,22,,2x^{2}+3x-5=0,\begin{array}{c c c c c}{{\epsilon\o{\mathcal D}}}&{{\stackrel{\cdot\cdot}{\longrightarrow}\stackrel{\cdot}{\phantom{\prime}}\sim}}&{{\stackrel{\leftrightarrow}{\leftrightarrow}}}&{{\stackrel{\leftrightarrow}{\longrightarrow}}}&{{\stackrel{\leftrightarrow}{\longrightarrow}}}\end{array}\left(\end{array}\right),False,20.1818,0.1393,2.03
+16,equation,blur,full,33,,2x^{2}+3x-5=0,\begin{array}{c c c c c}{{\epsilon\rfloor_{\alpha\beta}}}&{{\beta_{\alpha\beta}}}&{{\beta_{\alpha\beta}}}&{{\beta_{\alpha}}}\\ {{\sum_{\beta\beta^{\alpha}}}}&{{\beta_{\alpha\beta}}}&{{\beta_{\alpha}}}&{{\beta_{\alpha\beta}}}\end{array},False,15.7273,0.1405,2.354
+16,equation,blur,adaptive,11,blur,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.1065,0.219
+16,equation,blur,adaptive,22,blur,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.1201,0.402
+16,equation,blur,adaptive,33,blur,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.1424,0.324
+16,equation,noise,baseline,11,,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0001,0.509
+16,equation,noise,baseline,22,,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0,0.469
+16,equation,noise,baseline,33,,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0,0.282
+16,equation,noise,full,11,,2x^{2}+3x-5=0,2q^{2}+{\mathfrak{L}}x-{\mathfrak{f}}\underline{{{-}}}0,False,2.9091,0.1304,0.487
+16,equation,noise,full,22,,2x^{2}+3x-5=0,\partial x^{2}+\ast^{9}w\leftarrow\bar{\mathsf{f}}\underline{{{-}}},False,3.9091,0.1285,0.492
+16,equation,noise,full,33,,2x^{2}+3x-5=0,2q^{2}+{\mathfrak{L}}x-{\mathfrak{f}}\Longrightarrow(),False,3.4545,0.1277,0.402
+16,equation,noise,adaptive,11,noise,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.004,0.258
+16,equation,noise,adaptive,22,noise,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0045,0.26
+16,equation,noise,adaptive,33,noise,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0043,0.248
+16,equation,lowres,baseline,11,,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0,0.202
+16,equation,lowres,baseline,22,,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0,0.207
+16,equation,lowres,baseline,33,,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0,0.21
+16,equation,lowres,full,11,,2x^{2}+3x-5=0,2{\lambda}{\stackrel{.}{-}}+{\sqrt3}{\eta}-{\textsf]\stackrel{r}{-}}\longrightarrow,False,5.4545,0.0453,0.514
+16,equation,lowres,full,22,,2x^{2}+3x-5=0,2{\lambda}{\stackrel{.}{-}}+{\sqrt3}{\eta}-{\stackrel{r}{c}})\stackrel{.}{=}(),False,4.6364,0.0388,0.641
+16,equation,lowres,full,33,,2x^{2}+3x-5=0,2{\lambda}{\stackrel{.}{-}}+{\sqrt{3}}{\eta}-{\stackrel{r}{c}})\stackrel{.}{=}\left(\right),False,4.6364,0.048,0.776
+16,equation,lowres,adaptive,11,lowres,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0352,0.201
+16,equation,lowres,adaptive,22,lowres,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.039,0.209
+16,equation,lowres,adaptive,33,lowres,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0335,0.2
+16,equation,photo,baseline,11,,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0001,0.293
+16,equation,photo,baseline,22,,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0001,0.266
+16,equation,photo,baseline,33,,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0001,0.262
+16,equation,photo,full,11,,2x^{2}+3x-5=0,2\alpha^{2}+9\alpha-\mathrm{{f}}\equiv0,False,2.4545,0.1904,0.356
+16,equation,photo,full,22,,2x^{2}+3x-5=0,2\alpha^{2}+9\alpha-\mathrm{{f}}\equiv0,False,2.4545,0.2027,0.38
+16,equation,photo,full,33,,2x^{2}+3x-5=0,2\alpha^{2}+9\alpha-\mathrm{{f}}=0,False,1.9091,0.2152,0.366
+16,equation,photo,adaptive,11,photo,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.009,0.209
+16,equation,photo,adaptive,22,photo,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0102,0.247
+16,equation,photo,adaptive,33,photo,2x^{2}+3x-5=0,2x^{2}+3x-5=0,True,0.0,0.0103,0.202
+17,equation,clean,baseline,11,,3x+7=1,9g x+7=1,False,0.3333,0.0,0.181
+17,equation,clean,baseline,22,,3x+7=1,9g x+7=1,False,0.3333,0.0,0.17
+17,equation,clean,baseline,33,,3x+7=1,9g x+7=1,False,0.3333,0.0,0.147
+17,equation,clean,full,11,,3x+7=1,3x+7=1,True,0.0,0.1055,0.17
+17,equation,clean,full,22,,3x+7=1,3x+7=1,True,0.0,0.0896,0.166
+17,equation,clean,full,33,,3x+7=1,3x+7=1,True,0.0,0.1,0.165
+17,equation,clean,adaptive,11,clean,3x+7=1,9g x+7=1,False,0.3333,0.0016,0.147
+17,equation,clean,adaptive,22,clean,3x+7=1,9g x+7=1,False,0.3333,0.0023,0.143
+17,equation,clean,adaptive,33,clean,3x+7=1,9g x+7=1,False,0.3333,0.002,0.147
+17,equation,blur,baseline,11,,3x+7=1,9g_{}x+7=1,False,0.5,0.0,0.171
+17,equation,blur,baseline,22,,3x+7=1,9g_{}x+7=1,False,0.5,0.0,0.165
+17,equation,blur,baseline,33,,3x+7=1,9g_{}x+7=1,False,0.5,0.0,0.164
+17,equation,blur,full,11,,3x+7=1,3x+7=1,True,0.0,0.0965,0.162
+17,equation,blur,full,22,,3x+7=1,3x+7=1,True,0.0,0.0928,0.163
+17,equation,blur,full,33,,3x+7=1,3x+7=1,True,0.0,0.0899,0.162
+17,equation,blur,adaptive,11,blur,3x+7=1,3x+7=1,True,0.0,0.0865,0.157
+17,equation,blur,adaptive,22,blur,3x+7=1,3x+7=1,True,0.0,0.1043,0.147
+17,equation,blur,adaptive,33,blur,3x+7=1,3x+7=1,True,0.0,0.0855,0.152
+17,equation,noise,baseline,11,,3x+7=1,9g x+7=1,False,0.3333,0.0,0.153
+17,equation,noise,baseline,22,,3x+7=1,9g x+7=1,False,0.3333,0.0,0.149
+17,equation,noise,baseline,33,,3x+7=1,9g w+7=1,False,0.5,0.0,0.149
+17,equation,noise,full,11,,3x+7=1,3x+7=1,True,0.0,0.0811,0.151
+17,equation,noise,full,22,,3x+7=1,3x+7=1,True,0.0,0.104,0.148
+17,equation,noise,full,33,,3x+7=1,3x+7=1,True,0.0,0.0871,0.154
+17,equation,noise,adaptive,11,noise,3x+7=1,9x+7=1,False,0.1667,0.0035,0.139
+17,equation,noise,adaptive,22,noise,3x+7=1,9x+7=1,False,0.1667,0.0036,0.136
+17,equation,noise,adaptive,33,noise,3x+7=1,9x+7=1,False,0.1667,0.0037,0.134
+17,equation,lowres,baseline,11,,3x+7=1,9.x+7=1,False,0.3333,0.0,0.112
+17,equation,lowres,baseline,22,,3x+7=1,9.x+7=1,False,0.3333,0.0,0.12
+17,equation,lowres,baseline,33,,3x+7=1,9.x+7=1,False,0.3333,0.0,0.131
+17,equation,lowres,full,11,,3x+7=1,3.t+7=1,False,0.3333,0.0298,0.141
+17,equation,lowres,full,22,,3x+7=1,3.t+7=1,False,0.3333,0.0328,0.151
+17,equation,lowres,full,33,,3x+7=1,3.t+7=1,False,0.3333,0.0342,0.134
+17,equation,lowres,adaptive,11,lowres,3x+7=1,3x+7=1,True,0.0,0.0263,0.127
+17,equation,lowres,adaptive,22,lowres,3x+7=1,3x+7=1,True,0.0,0.0271,0.13
+17,equation,lowres,adaptive,33,lowres,3x+7=1,3x+7=1,True,0.0,0.0313,0.131
+17,equation,photo,baseline,11,,3x+7=1,9x+7=1,False,0.1667,0.0,0.14
+17,equation,photo,baseline,22,,3x+7=1,9x+7=1,False,0.1667,0.0001,0.129
+17,equation,photo,baseline,33,,3x+7=1,9x+7=1,False,0.1667,0.0001,0.135
+17,equation,photo,full,11,,3x+7=1,3x+7=1,True,0.0,0.216,0.16
+17,equation,photo,full,22,,3x+7=1,3x+7=1,True,0.0,0.2013,0.166
+17,equation,photo,full,33,,3x+7=1,3x+7=1,True,0.0,0.1989,0.158
+17,equation,photo,adaptive,11,photo,3x+7=1,3x+7=1,True,0.0,0.0059,0.14
+17,equation,photo,adaptive,22,photo,3x+7=1,3x+7=1,True,0.0,0.006,0.138
+17,equation,photo,adaptive,33,photo,3x+7=1,3x+7=1,True,0.0,0.0062,0.131
+18,equation,clean,baseline,11,,x^{2}-4=0,"\mathcal{U}^{2}\,\subset\,\mathcal{A}\,\longrightarrow\,\mathcal{D}",False,7.0,0.0,0.383
+18,equation,clean,baseline,22,,x^{2}-4=0,"\mathcal{W}^{2}\,\subset\,\mathcal{A}\,\longrightarrow\,\mathcal{D}",False,7.0,0.0,0.408
+18,equation,clean,baseline,33,,x^{2}-4=0,"\mathcal{W}^{2}\,\subset\,\mathcal{A}\,\longrightarrow\,\mathcal{D}",False,7.0,0.0,0.398
+18,equation,clean,full,11,,x^{2}-4=0,x^{2}-4=0,True,0.0,0.0995,0.198
+18,equation,clean,full,22,,x^{2}-4=0,x^{2}-4=0,True,0.0,0.0906,0.198
+18,equation,clean,full,33,,x^{2}-4=0,x^{2}-4=0,True,0.0,0.0925,0.199
+18,equation,clean,adaptive,11,clean,x^{2}-4=0,"\mathcal{U}^{2}\,\subset\,\mathcal{A}\,\longrightarrow\,\mathcal{D}",False,7.0,0.0016,0.418
+18,equation,clean,adaptive,22,clean,x^{2}-4=0,"\mathcal{W}^{2}\,\subset\,\mathcal{A}\,\longrightarrow\,\mathcal{D}",False,7.0,0.0025,0.395
+18,equation,clean,adaptive,33,clean,x^{2}-4=0,"\mathcal{W}^{2}\,\subset\,\mathcal{A}\,\longrightarrow\,\mathcal{D}",False,7.0,0.002,0.388
+18,equation,blur,baseline,11,,x^{2}-4=0,"\mathcal{U}^{\mathcal{2}}\,\underline{{{\bigcup}}}\,\underline{{{\bigcup}}}\,\underline{{{\bigcup}}}",False,9.7143,0.0,0.613
+18,equation,blur,baseline,22,,x^{2}-4=0,\mathcal{U}^{\mathcal{2}}\underline{{{\L}}},False,4.1429,0.0,0.307
+18,equation,blur,baseline,33,,x^{2}-4=0,"\mathcal{U}^{\mathcal{2}}\,\underline{{{\bigcup}}}\,\underline{{{\bigcup}}}\,\underline{{{\bigcup}}}",False,9.7143,0.0,0.557
+18,equation,blur,full,11,,x^{2}-4=0,x^{2}-4=0,True,0.0,0.0941,0.193
+18,equation,blur,full,22,,x^{2}-4=0,x^{2}-4=0,True,0.0,0.1008,0.194
+18,equation,blur,full,33,,x^{2}-4=0,x^{2}-4=0,True,0.0,0.0874,0.191
+18,equation,blur,adaptive,11,blur,x^{2}-4=0,\alpha^{2}-4\underline{{{\alpha}}},False,3.1429,0.0765,0.259
+18,equation,blur,adaptive,22,blur,x^{2}-4=0,\alpha^{2}-4\underline{{{\alpha}}},False,3.1429,0.0744,0.247
+18,equation,blur,adaptive,33,blur,x^{2}-4=0,\alpha^{2}-4\underline{{{\alpha}}},False,3.1429,0.0938,0.257
+18,equation,noise,baseline,11,,x^{2}-4=0,"\mathcal{W}^{2}\,\subset\,\mathcal{A}\longrightarrow\overline{{{4}}}\,\mathcal{X}",False,8.2857,0.0,0.491
+18,equation,noise,baseline,22,,x^{2}-4=0,"\mathcal{U}^{2}\,\subset\,\mathcal{A}\,\longrightarrow\,\mathcal{D}",False,7.0,0.0,0.398
+18,equation,noise,baseline,33,,x^{2}-4=0,"\mathcal{W}^{2}\,\subset\,\mathcal{A}\longrightarrow\overline{{{4}}}\,\mathcal{X}",False,8.2857,0.0,0.483
+18,equation,noise,full,11,,x^{2}-4=0,\mathcal{A}^{\ 2}\mathcal{D}\mathcal{D}\mathcal{D},False,5.2857,0.0949,0.356
+18,equation,noise,full,22,,x^{2}-4=0,\mathcal{A}^{\ 2}\mathcal{D}\mathcal{D}\mathcal{D},False,5.2857,0.1012,0.379
+18,equation,noise,full,33,,x^{2}-4=0,\mathcal{A}^{\ 2}\mathcal{D}\mathcal{D}\mathcal{D},False,5.2857,0.0877,0.349
+18,equation,noise,adaptive,11,noise,x^{2}-4=0,"\mathcal{W}^{2}\,\subset\,\mathcal{A}\,\longrightarrow\,\mathcal{D}",False,7.0,0.0037,0.354
+18,equation,noise,adaptive,22,noise,x^{2}-4=0,"\mathcal{U}^{2}\,\subset\,\mathcal{A}\,\longrightarrow\mathcal{D}",False,7.0,0.0032,0.338
+18,equation,noise,adaptive,33,noise,x^{2}-4=0,"\mathcal{W}^{2}\,\subset\,\mathcal{A}\,\longrightarrow\mathcal{D}",False,7.0,0.0037,0.348
+18,equation,lowres,baseline,11,,x^{2}-4=0,"{\mathcal{U}}^{2}\,\mathbf{-}\,A\underline{{{\Lambda}}}\,\underline{{0}}",False,6.2857,0.0,0.406
+18,equation,lowres,baseline,22,,x^{2}-4=0,"{\mathcal{U}}^{2}\,\mathbf{-}\,A\underline{{{\Lambda}}}\,\underline{{0}}",False,6.2857,0.0,0.411
+18,equation,lowres,baseline,33,,x^{2}-4=0,"{\mathcal{U}}^{2}\,\mathbf{-}\,A\longrightarrow\bigcup",False,5.5714,0.0,0.261
+18,equation,lowres,full,11,,x^{2}-4=0,421_{\mathrm{q}}(2n)=\frac{2}{2}\left[-n q q^{2}+\frac{2}{12}\right]\left[-q q q^{2}+1\right]\right],False,7.0,0.029,0.835
+18,equation,lowres,full,22,,x^{2}-4=0,\ a^{2}-4=0,False,0.2857,0.0286,0.167
+18,equation,lowres,full,33,,x^{2}-4=0,\ a^{2}-4=0,False,0.2857,0.0293,0.162
+18,equation,lowres,adaptive,11,lowres,x^{2}-4=0,x^{2}-4=0,True,0.0,0.0231,0.135
+18,equation,lowres,adaptive,22,lowres,x^{2}-4=0,x^{2}-4=0,True,0.0,0.022,0.137
+18,equation,lowres,adaptive,33,lowres,x^{2}-4=0,x^{2}-4=0,True,0.0,0.0216,0.136
+18,equation,photo,baseline,11,,x^{2}-4=0,"\ B^{2}\,\iota_{\alpha}\,\iota_{\alpha}\,[\underline{{{\alpha}}}\,]",False,6.2857,0.0,0.448
+18,equation,photo,baseline,22,,x^{2}-4=0,"\ B^{2}\,\iota_{\alpha}\,\iota_{\alpha}=A\,\delta",False,4.7143,0.0,0.346
+18,equation,photo,baseline,33,,x^{2}-4=0,"\mathcal{V}^{2}\,\subset\,\mathcal{A}\,\longrightarrow\mathcal{D}",False,7.0,0.0001,0.333
+18,equation,photo,full,11,,x^{2}-4=0,"\mathcal{V}^{2}\,\subset\,\mathcal{A}\,\longrightarrow\,\mathcal{D}",False,7.0,0.2152,0.367
+18,equation,photo,full,22,,x^{2}-4=0,"\mathcal{V}^{2}\,\subset\,\mathcal{A}\,\longrightarrow\,\mathcal{D}",False,7.0,0.2007,0.348
+18,equation,photo,full,33,,x^{2}-4=0,"\mathcal{V}^{2}\,\subset\,\mathcal{A}\,\longrightarrow\overline{{{4}}}\,\mathcal{D}",False,8.2857,0.2092,0.451
+18,equation,photo,adaptive,11,photo,x^{2}-4=0,"\mathcal{V}^{2}\,\subset\,\mathcal{A}\longrightarrow\overline{{{A}}}\,\overline{{{-}}}",False,8.5714,0.0059,0.476
+18,equation,photo,adaptive,22,photo,x^{2}-4=0,"\mathcal{V}^{2}\,\subset\,\mathcal{A}\longrightarrow\overline{{{4}}}\,\mathcal{D}",False,8.2857,0.0052,0.423
+18,equation,photo,adaptive,33,photo,x^{2}-4=0,"\mathcal{V}^{2}\,\subset\,\mathcal{A}\,\longrightarrow\overline{{{4}}}\,\mathcal{D}",False,8.2857,0.0062,0.441
+19,equation,clean,baseline,11,,\frac{x}{2}+3=5,\frac{\mathcal{L}}{2}\ \longrightarrow\ (1-\mathcal{)}\ \longrightarrow\ \bigg(bigg),False,6.0,0.0,0.46
+19,equation,clean,baseline,22,,\frac{x}{2}+3=5,{\frac{...}{2}}\ \to\ (5\atop\to\ \vdash\ \vdash,False,2.8182,0.0,0.385
+19,equation,clean,baseline,33,,\frac{x}{2}+3=5,{\frac{mathcal{L}}{2}}\ \to\ {\overset{\leftrightarrow}{\leftrightarrow}}\ \mathbb{Z}\ \to\ {\overset{\uparrow}{\leftrightarrow}},False,7.3636,0.0,0.668
+19,equation,clean,full,11,,\frac{x}{2}+3=5,{\frac{r}{2}}+3=5,False,0.0909,0.0809,0.224
+19,equation,clean,full,22,,\frac{x}{2}+3=5,{\frac{r}{2}}+3=5,False,0.0909,0.082,0.225
+19,equation,clean,full,33,,\frac{x}{2}+3=5,{\frac{r}{2}}+3=5,False,0.0909,0.0881,0.228
+19,equation,clean,adaptive,11,clean,\frac{x}{2}+3=5,\frac{\mathcal{L}}{2}\ \longrightarrow\ (1-\mathcal{)}\ \longrightarrow\ \bigg(bigg),False,6.0,0.0018,0.436
+19,equation,clean,adaptive,22,clean,\frac{x}{2}+3=5,{\frac{...}{2}}\ \to\ (5\atop\to\ \vdash\ \vdash,False,2.8182,0.0024,0.384
+19,equation,clean,adaptive,33,clean,\frac{x}{2}+3=5,{\frac{mathcal{L}}{2}}\ \to\ {\overset{\leftrightarrow}{\leftrightarrow}}\ \mathbb{Z}\ \to\ {\overset{\uparrow}{\leftrightarrow}},False,7.3636,0.0021,0.65
+19,equation,blur,baseline,11,,\frac{x}{2}+3=5,{\frac{r}{2}}+3=5,False,0.0909,0.0,0.206
+19,equation,blur,baseline,22,,\frac{x}{2}+3=5,{\frac{r}{2}}+3=5,False,0.0909,0.0,0.215
+19,equation,blur,baseline,33,,\frac{x}{2}+3=5,{\frac{r}{2}}+3=5,False,0.0909,0.0,0.205
+19,equation,blur,full,11,,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.0799,0.23
+19,equation,blur,full,22,,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.0864,0.227
+19,equation,blur,full,33,,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.0842,0.22
+19,equation,blur,adaptive,11,blur,\frac{x}{2}+3=5,{\ddot{x}}+3=5,False,0.4545,0.0797,0.186
+19,equation,blur,adaptive,22,blur,\frac{x}{2}+3=5,{\ddot{x}}+3=5,False,0.4545,0.0789,0.193
+19,equation,blur,adaptive,33,blur,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.0766,0.221
+19,equation,noise,baseline,11,,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.0,0.251
+19,equation,noise,baseline,22,,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.0,0.241
+19,equation,noise,baseline,33,,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.0,0.244
+19,equation,noise,full,11,,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.083,0.251
+19,equation,noise,full,22,,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.0837,0.239
+19,equation,noise,full,33,,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.105,0.233
+19,equation,noise,adaptive,11,noise,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.0039,0.256
+19,equation,noise,adaptive,22,noise,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.0036,0.264
+19,equation,noise,adaptive,33,noise,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.0035,0.253
+19,equation,lowres,baseline,11,,\frac{x}{2}+3=5,"{\frac{x}{2}}\,+\,{\stackrel{.}{\sim}}\check{y}\check{--{}",False,2.6364,0.0,0.431
+19,equation,lowres,baseline,22,,\frac{x}{2}+3=5,"{\frac{x}{2}}\,+\,{\stackrel{.}{\sim}}\check{y}={\mathfrak{r}}\check{v}",False,3.4545,0.0,0.504
+19,equation,lowres,baseline,33,,\frac{x}{2}+3=5,"{\frac{x}{2}}\,+\,{\hat{\vec{\lambda}}}\supseteq\,\vec{\mathbb{C}}",False,3.2727,0.0,0.443
+19,equation,lowres,full,11,,\frac{x}{2}+3=5,\textstyle{\frac{1}{2}}+3=5,False,0.0909,0.0338,0.242
+19,equation,lowres,full,22,,\frac{x}{2}+3=5,\textstyle{\frac{1}{2}}+3=5,False,0.0909,0.0264,0.242
+19,equation,lowres,full,33,,\frac{x}{2}+3=5,\textstyle{\frac{1}{2}}+3=5,False,0.0909,0.0332,0.261
+19,equation,lowres,adaptive,11,lowres,\frac{x}{2}+3=5,\frac{x}{2}\;\frac{\leftarrow}{\l_{}}^{}\;\bar{\L}\stackrel{\leftarrow}{\sim}\Psi\longrightarrow\tilde{\L},False,5.9091,0.0212,0.632
+19,equation,lowres,adaptive,22,lowres,\frac{x}{2}+3=5,\frac{x}{2}\;\frac{\scriptscriptstyle(}{\scriptscriptstyle\epsilon}\!\stackrel{\leftarrow}{\sim}{\mathfrak{L}}\longrightarrow\tilde{\mathbb{I}},False,9.7273,0.0311,0.633
+19,equation,lowres,adaptive,33,lowres,\frac{x}{2}+3=5,\frac{x}{2}\;\frac{\leftarrow}{\l_{}}^{}\;\bar{\L}\stackrel{\leftarrow}{\sim}\Psi\longrightarrow\tilde{\L},False,5.9091,0.0324,0.685
+19,equation,photo,baseline,11,,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.0001,0.233
+19,equation,photo,baseline,22,,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.0001,0.223
+19,equation,photo,baseline,33,,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.0001,0.222
+19,equation,photo,full,11,,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.182,0.224
+19,equation,photo,full,22,,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.1879,0.229
+19,equation,photo,full,33,,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.1885,0.223
+19,equation,photo,adaptive,11,photo,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.0055,0.212
+19,equation,photo,adaptive,22,photo,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.0055,0.221
+19,equation,photo,adaptive,33,photo,\frac{x}{2}+3=5,{\frac{x}{2}}+3=5,True,0.0,0.0049,0.21
+20,series,clean,baseline,11,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0,0.411
+20,series,clean,baseline,22,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0,0.405
+20,series,clean,baseline,33,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0,0.383
+20,series,clean,full,11,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n-1}^{\infty}{\frac{1}{n^{2}}},False,0.0417,0.0951,0.354
+20,series,clean,full,22,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n-1}^{\infty}{\frac{1}{n^{2}}},False,0.0417,0.1027,0.35
+20,series,clean,full,33,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n-1}^{\infty}{\frac{1}{n^{2}}},False,0.0417,0.108,0.341
+20,series,clean,adaptive,11,clean,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0019,0.383
+20,series,clean,adaptive,22,clean,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.002,0.365
+20,series,clean,adaptive,33,clean,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0019,0.381
+20,series,blur,baseline,11,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n-1}^{\infty}{\frac{1}{n^{2}}},False,0.0417,0.0001,0.38
+20,series,blur,baseline,22,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n-1}^{\infty}{\frac{1}{n^{2}}},False,0.0417,0.0,0.359
+20,series,blur,baseline,33,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n-1}^{\infty}{\frac{1}{n^{2}}},False,0.0417,0.0,0.363
+20,series,blur,full,11,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{i}^{\infty}{\frac{1}{i^{2}}},False,0.1667,0.0923,0.401
+20,series,blur,full,22,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{i}^{\infty}{\frac{1}{i^{2}}},False,0.1667,0.1099,0.416
+20,series,blur,full,33,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{i}^{\infty}{\frac{1}{i^{2}}},False,0.1667,0.1181,0.43
+20,series,blur,adaptive,11,blur,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.1002,0.456
+20,series,blur,adaptive,22,blur,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.1041,0.44
+20,series,blur,adaptive,33,blur,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.1112,0.432
+20,series,noise,baseline,11,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0,0.376
+20,series,noise,baseline,22,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0,0.379
+20,series,noise,baseline,33,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0,0.405
+20,series,noise,full,11,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.1185,0.363
+20,series,noise,full,22,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0982,0.35
+20,series,noise,full,33,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0953,0.36
+20,series,noise,adaptive,11,noise,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0036,0.506
+20,series,noise,adaptive,22,noise,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0041,0.488
+20,series,noise,adaptive,33,noise,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.004,0.449
+20,series,lowres,baseline,11,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0,0.313
+20,series,lowres,baseline,22,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0,0.321
+20,series,lowres,baseline,33,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0,0.314
+20,series,lowres,full,11,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n{\begin{array}{l}{1}\leq{\frac{1}{l^{\prime2}}}},False,0.875,0.0301,0.466
+20,series,lowres,full,22,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n{\begin{array}{l}{1\leq1}\\ {i}\end{array}}_{1},False,1.125,0.0291,0.449
+20,series,lowres,full,33,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n{\begin{array}{l}{1}\leq{\frac{1}{l^{\prime2}}}},False,0.875,0.0389,0.46
+20,series,lowres,adaptive,11,lowres,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0281,0.418
+20,series,lowres,adaptive,22,lowres,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0471,0.439
+20,series,lowres,adaptive,33,lowres,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0478,0.425
+20,series,photo,baseline,11,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0,0.369
+20,series,photo,baseline,22,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0,0.362
+20,series,photo,baseline,33,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0,0.359
+20,series,photo,full,11,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n-1}^{\infty}{\frac{1}{r^{2}}},False,0.0833,0.1897,0.439
+20,series,photo,full,22,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n-1}^{\infty}{\frac{1}{r^{2}}},False,0.0833,0.1765,0.462
+20,series,photo,full,33,,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n-1}^{\infty}{\frac{1}{r^{2}}},False,0.0833,0.2203,0.504
+20,series,photo,adaptive,11,photo,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0081,0.44
+20,series,photo,adaptive,22,photo,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0056,0.453
+20,series,photo,adaptive,33,photo,\sum_{n=1}^{\infty} \frac{1}{n^{2}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},True,0.0,0.0057,0.5
+21,series,clean,baseline,11,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.0,0.389
+21,series,clean,baseline,22,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.0,0.431
+21,series,clean,baseline,33,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.0,0.333
+21,series,clean,full,11,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n}^{\infty}{\frac{1}{1}},False,0.1364,0.1448,0.298
+21,series,clean,full,22,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n}^{\infty}{\frac{1}{1}},False,0.1364,0.0859,0.335
+21,series,clean,full,33,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n}^{\infty}{\frac{1}{1}},False,0.1364,0.0869,0.288
+21,series,clean,adaptive,11,clean,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.0017,0.351
+21,series,clean,adaptive,22,clean,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.002,0.357
+21,series,clean,adaptive,33,clean,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.0023,0.341
+21,series,blur,baseline,11,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n\atop n\subseteq{\frac{1}{1}}}^{\infty},False,0.9091,0.0,0.339
+21,series,blur,baseline,22,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n\atop n\subseteq{\frac{1}{1}}}^{\infty},False,0.9091,0.0,0.326
+21,series,blur,baseline,33,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n\in\frac{1}{1}}^{\infty},False,0.5909,0.0,0.294
+21,series,blur,full,11,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n}^{\infty}{\frac{1}{n}},False,0.0909,0.1171,0.311
+21,series,blur,full,22,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n}^{\infty}{\frac{1}{n}},False,0.0909,0.1048,0.301
+21,series,blur,full,33,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n}^{\infty}{\mathfrak{T}}_{n}^{\frac{n}{n}},False,0.7273,0.0959,0.429
+21,series,blur,adaptive,11,blur,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.0994,0.324
+21,series,blur,adaptive,22,blur,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.1039,0.32
+21,series,blur,adaptive,33,blur,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.0917,0.328
+21,series,noise,baseline,11,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.0,0.34
+21,series,noise,baseline,22,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.0,0.342
+21,series,noise,baseline,33,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.0,0.354
+21,series,noise,full,11,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.0944,0.324
+21,series,noise,full,22,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.103,0.323
+21,series,noise,full,33,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.1112,0.356
+21,series,noise,adaptive,11,noise,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.004,0.32
+21,series,noise,adaptive,22,noise,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.0039,0.359
+21,series,noise,adaptive,33,noise,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.0038,0.292
+21,series,lowres,baseline,11,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty},False,0.3182,0.0,0.179
+21,series,lowres,baseline,22,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}\gamma_{n}^{1},False,0.3636,0.0,0.272
+21,series,lowres,baseline,33,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty},False,0.3182,0.0,0.177
+21,series,lowres,full,11,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n-1}^{\infty}{\frac{1}{n}},False,0.0455,0.0311,0.307
+21,series,lowres,full,22,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n-1}^{\infty}{\frac{1}{n}},False,0.0455,0.0296,0.32
+21,series,lowres,full,33,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n-1}^{\infty}{\frac{1}{n}},False,0.0455,0.0363,0.313
+21,series,lowres,adaptive,11,lowres,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}\frac{1}{n},True,0.0,0.0331,0.255
+21,series,lowres,adaptive,22,lowres,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}\frac{1}{n},True,0.0,0.0305,0.257
+21,series,lowres,adaptive,33,lowres,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}\frac{1}{n},True,0.0,0.0289,0.257
+21,series,photo,baseline,11,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.0,0.322
+21,series,photo,baseline,22,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.0,0.311
+21,series,photo,baseline,33,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.0,0.338
+21,series,photo,full,11,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{2}},False,0.0455,0.2025,0.447
+21,series,photo,full,22,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{2}},False,0.0455,0.1978,0.465
+21,series,photo,full,33,,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{2}},False,0.0455,0.1823,0.477
+21,series,photo,adaptive,11,photo,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.0054,0.337
+21,series,photo,adaptive,22,photo,\sum_{n=1}^{\infty} \frac{1}{n},\sum_{n=1}^{\infty}{\frac{1}{n}},True,0.0,0.0058,0.309
+21,series,photo,adaptive,33,photo,\sum_{n=1}^{\infty} \frac{1}{n},"\sum_{n=1}^{\infty}{\frac{1}{n}}\,",True,0.0,0.0053,0.313
+22,series,clean,baseline,11,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2^{n}}},True,0.0,0.0,0.448
+22,series,clean,baseline,22,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2^{n}}},True,0.0,0.0,0.453
+22,series,clean,baseline,33,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2^{n}}},True,0.0,0.0,0.441
+22,series,clean,full,11,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n-1}^{\infty}{\frac{1}{2}},False,0.125,0.1017,0.315
+22,series,clean,full,22,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n-1}^{\infty}{\frac{1}{2}},False,0.125,0.1073,0.314
+22,series,clean,full,33,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n-1}^{\infty}{\frac{1}{2}},False,0.125,0.1055,0.352
+22,series,clean,adaptive,11,clean,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2^{n}}},True,0.0,0.0019,0.466
+22,series,clean,adaptive,22,clean,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2^{n}}},True,0.0,0.0024,0.497
+22,series,clean,adaptive,33,clean,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2^{n}}},True,0.0,0.0021,0.48
+22,series,blur,baseline,11,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{i=1}^{\infty}{\frac{1}{2}},False,0.125,0.0,0.336
+22,series,blur,baseline,22,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{i=1}^{\infty}{\frac{1}{2}},False,0.125,0.0,0.327
+22,series,blur,baseline,33,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{i=1}^{\infty}{\frac{1}{2}},False,0.125,0.0,0.36
+22,series,blur,full,11,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n}^{\infty}{\frac{1}{1^{n}}},False,0.125,0.1063,0.449
+22,series,blur,full,22,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n}^{\infty}{\frac{1}{1^{n}}},False,0.125,0.1036,0.45
+22,series,blur,full,33,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n}^{\infty}{\frac{1}{1^{n}}},False,0.125,0.1153,0.45
+22,series,blur,adaptive,11,blur,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2}},False,0.0833,0.0971,0.426
+22,series,blur,adaptive,22,blur,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2}},False,0.0833,0.1078,0.431
+22,series,blur,adaptive,33,blur,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2}},False,0.0833,0.1102,0.419
+22,series,noise,baseline,11,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2}},False,0.0833,0.0,0.363
+22,series,noise,baseline,22,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2}},False,0.0833,0.0,0.345
+22,series,noise,baseline,33,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2}},False,0.0833,0.0,0.346
+22,series,noise,full,11,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\bigg.},False,0.3333,0.1217,0.277
+22,series,noise,full,22,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\bigg.},False,0.3333,0.1053,0.268
+22,series,noise,full,33,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\bigg.},False,0.3333,0.1028,0.266
+22,series,noise,adaptive,11,noise,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2^{n}}},True,0.0,0.0041,0.397
+22,series,noise,adaptive,22,noise,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2^{n}}},True,0.0,0.0041,0.389
+22,series,noise,adaptive,33,noise,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2^{n}}},True,0.0,0.0043,0.404
+22,series,lowres,baseline,11,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\mathbf{\hat{z}}_{i},False,0.7917,0.0,0.204
+22,series,lowres,baseline,22,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\mathbf{\hat{z}}_{i},False,0.7917,0.0,0.206
+22,series,lowres,baseline,33,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\mathbf{\hat{z}}_{i},False,0.7917,0.0,0.203
+22,series,lowres,full,11,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{i j\ -1}^{\infty}{\frac{1}{2^{n}}},False,0.1667,0.0376,0.429
+22,series,lowres,full,22,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{i j\ -1}^{\infty}{\frac{1}{2^{n}}},False,0.1667,0.0385,0.401
+22,series,lowres,full,33,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{i j\ -1}^{\infty}{\frac{1}{2^{n}}},False,0.1667,0.0406,0.4
+22,series,lowres,adaptive,11,lowres,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2^{n}}},True,0.0,0.0339,0.431
+22,series,lowres,adaptive,22,lowres,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2^{n}}},True,0.0,0.0323,0.425
+22,series,lowres,adaptive,33,lowres,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2^{n}}},True,0.0,0.0371,0.403
+22,series,photo,baseline,11,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{\sum}{2}},False,0.2083,0.0001,0.328
+22,series,photo,baseline,22,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{\sum}{2}},False,0.2083,0.0001,0.349
+22,series,photo,baseline,33,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{\sum}{2}},False,0.2083,0.0,0.343
+22,series,photo,full,11,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2}},False,0.0833,0.1853,0.403
+22,series,photo,full,22,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2}},False,0.0833,0.1765,0.392
+22,series,photo,full,33,,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2}},False,0.0833,0.1888,0.444
+22,series,photo,adaptive,11,photo,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2}},False,0.0833,0.0051,0.388
+22,series,photo,adaptive,22,photo,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2}},False,0.0833,0.005,0.342
+22,series,photo,adaptive,33,photo,\sum_{n=1}^{\infty} \frac{1}{2^{n}},\sum_{n=1}^{\infty}{\frac{1}{2}},False,0.0833,0.0052,0.343
+23,series,clean,baseline,11,,\sum_{n=1}^{10} n,\sum_{n=1}^{10}r_{l},False,0.25,0.0,0.302
+23,series,clean,baseline,22,,\sum_{n=1}^{10} n,\sum_{n=1}^{10}r_{l},False,0.25,0.0,0.305
+23,series,clean,baseline,33,,\sum_{n=1}^{10} n,\sum_{n=1}^{10}r_{l},False,0.25,0.0,0.3
+23,series,clean,full,11,,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.1162,0.327
+23,series,clean,full,22,,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.0968,0.304
+23,series,clean,full,33,,\sum_{n=1}^{10} n,\sum_{n-1}^{10}n,False,0.0833,0.1074,0.312
+23,series,clean,adaptive,11,clean,\sum_{n=1}^{10} n,\sum_{n=1}^{10}r_{l},False,0.25,0.0015,0.281
+23,series,clean,adaptive,22,clean,\sum_{n=1}^{10} n,\sum_{n=1}^{10}r_{l},False,0.25,0.0023,0.293
+23,series,clean,adaptive,33,clean,\sum_{n=1}^{10} n,\sum_{n=1}^{10}r_{l},False,0.25,0.002,0.281
+23,series,blur,baseline,11,,\sum_{n=1}^{10} n,\sum_{n}^{\mathrm{m}}n,False,0.75,0.0,0.31
+23,series,blur,baseline,22,,\sum_{n=1}^{10} n,\sum_{n}^{\mathrm{m}}n,False,0.75,0.0,0.351
+23,series,blur,baseline,33,,\sum_{n=1}^{10} n,\sum_{n}^{\operatorname{pi}}_{1}n,False,1.5,0.0,0.349
+23,series,blur,full,11,,\sum_{n=1}^{10} n,\sum_{n{\pmod{n}}}^{\mathrm{{m}}}n,False,1.1667,0.1062,0.408
+23,series,blur,full,22,,\sum_{n=1}^{10} n,\sum_{n{\pmod{n}}}^{\mathrm{{m}}}n,False,1.1667,0.1012,0.4
+23,series,blur,full,33,,\sum_{n=1}^{10} n,\sum_{n{\pmod{n}}}^{\mathrm{{m}}}n,False,1.1667,0.097,0.399
+23,series,blur,adaptive,11,blur,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.0884,0.308
+23,series,blur,adaptive,22,blur,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.0978,0.283
+23,series,blur,adaptive,33,blur,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.1017,0.294
+23,series,noise,baseline,11,,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.0,0.225
+23,series,noise,baseline,22,,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.0,0.249
+23,series,noise,baseline,33,,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.0,0.242
+23,series,noise,full,11,,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.1003,0.306
+23,series,noise,full,22,,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.1022,0.303
+23,series,noise,full,33,,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.1081,0.299
+23,series,noise,adaptive,11,noise,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.0038,0.304
+23,series,noise,adaptive,22,noise,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.0038,0.295
+23,series,noise,adaptive,33,noise,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.0042,0.314
+23,series,lowres,baseline,11,,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.0,0.196
+23,series,lowres,baseline,22,,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.0,0.193
+23,series,lowres,baseline,33,,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.0,0.187
+23,series,lowres,full,11,,\sum_{n=1}^{10} n,\sum_{n}^{\mathrm{to}}n,False,0.8333,0.0378,0.323
+23,series,lowres,full,22,,\sum_{n=1}^{10} n,\sum_{n}^{10}n,False,0.1667,0.0357,0.299
+23,series,lowres,full,33,,\sum_{n=1}^{10} n,\sum_{n}^{\mathrm{to}}n,False,0.8333,0.0406,0.322
+23,series,lowres,adaptive,11,lowres,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.0332,0.202
+23,series,lowres,adaptive,22,lowres,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.0288,0.211
+23,series,lowres,adaptive,33,lowres,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.0335,0.198
+23,series,photo,baseline,11,,\sum_{n=1}^{10} n,\sum_{n=1}^{\mathrm{m}}n,False,0.6667,0.0,0.346
+23,series,photo,baseline,22,,\sum_{n=1}^{10} n,\sum_{n=1}^{\mathrm{m}}n,False,0.6667,0.0001,0.348
+23,series,photo,baseline,33,,\sum_{n=1}^{10} n,\sum_{n=1}^{\mathrm{m}}n,False,0.6667,0.0,0.384
+23,series,photo,full,11,,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.2197,0.404
+23,series,photo,full,22,,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.2258,0.332
+23,series,photo,full,33,,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.1887,0.313
+23,series,photo,adaptive,11,photo,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.0049,0.338
+23,series,photo,adaptive,22,photo,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.0049,0.318
+23,series,photo,adaptive,33,photo,\sum_{n=1}^{10} n,\sum_{n=1}^{10}n,True,0.0,0.0048,0.302
+24,series,clean,baseline,11,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{3}}},True,0.0,0.0,0.38
+24,series,clean,baseline,22,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{3}}},True,0.0,0.0,0.386
+24,series,clean,baseline,33,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{3}}},True,0.0,0.0,0.447
+24,series,clean,full,11,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n-1}^{\infty}{\frac{1}{n^{5}}},False,0.0833,0.1162,0.388
+24,series,clean,full,22,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n-1}^{\infty}{\frac{1}{n^{\frac{1}{n^{\cdot3}}}}},False,0.5833,0.1212,0.54
+24,series,clean,full,33,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n-1}^{\infty}{\frac{1}{n^{5}}},False,0.0833,0.1131,0.365
+24,series,clean,adaptive,11,clean,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{3}}},True,0.0,0.0019,0.371
+24,series,clean,adaptive,22,clean,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{3}}},True,0.0,0.0025,0.421
+24,series,clean,adaptive,33,clean,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{3}}},True,0.0,0.003,0.422
+24,series,blur,baseline,11,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n-1}^{\infty}{\frac{1}{n^{3}}},False,0.0417,0.0,0.384
+24,series,blur,baseline,22,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n-1}^{\infty}{\frac{1}{n^{3}}},False,0.0417,0.0,0.382
+24,series,blur,baseline,33,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n-1}^{\infty}{\frac{1}{n^{3}}},False,0.0417,0.0,0.397
+24,series,blur,full,11,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{i}^{\infty}{\frac{1}{i!}}^{n},False,0.25,0.13,0.447
+24,series,blur,full,22,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{i}^{\infty}{\frac{1}{i!}}^{n},False,0.25,0.1078,0.437
+24,series,blur,full,33,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{i}^{\infty}{\frac{1}{i!}}^{n},False,0.25,0.1073,0.454
+24,series,blur,adaptive,11,blur,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\bigg.},False,0.3333,0.0954,0.345
+24,series,blur,adaptive,22,blur,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\bigg.},False,0.3333,0.1079,0.331
+24,series,blur,adaptive,33,blur,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\bigg.},False,0.3333,0.1103,0.356
+24,series,noise,baseline,11,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{3}}},True,0.0,0.0,0.396
+24,series,noise,baseline,22,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{3}}},True,0.0,0.0,0.415
+24,series,noise,baseline,33,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{3}}},True,0.0,0.0,0.392
+24,series,noise,full,11,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{3}}},True,0.0,0.099,0.354
+24,series,noise,full,22,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{3}}},True,0.0,0.0901,0.365
+24,series,noise,full,33,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{3}}},True,0.0,0.1214,0.382
+24,series,noise,adaptive,11,noise,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{3}}},True,0.0,0.0036,0.344
+24,series,noise,adaptive,22,noise,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{3}}},True,0.0,0.0043,0.327
+24,series,noise,adaptive,33,noise,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{3}}},True,0.0,0.0038,0.364
+24,series,lowres,baseline,11,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{3}}},True,0.0,0.0,0.345
+24,series,lowres,baseline,22,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{3}}},True,0.0,0.0,0.352
+24,series,lowres,baseline,33,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{3}}},True,0.0,0.0,0.344
+24,series,lowres,full,11,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},False,0.0417,0.0343,0.372
+24,series,lowres,full,22,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{\prime}}},False,0.25,0.0347,0.391
+24,series,lowres,full,33,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{2}}},False,0.0417,0.0368,0.425
+24,series,lowres,adaptive,11,lowres,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{3}}},True,0.0,0.0333,0.326
+24,series,lowres,adaptive,22,lowres,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{3}}},True,0.0,0.0301,0.335
+24,series,lowres,adaptive,33,lowres,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{3}}},True,0.0,0.0337,0.342
+24,series,photo,baseline,11,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}1,False,0.3333,0.0,0.23
+24,series,photo,baseline,22,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}1,False,0.3333,0.0,0.215
+24,series,photo,baseline,33,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}1,False,0.3333,0.0,0.214
+24,series,photo,full,11,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{1}}},False,0.0417,0.1782,0.433
+24,series,photo,full,22,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{1}}},False,0.0417,0.1799,0.433
+24,series,photo,full,33,,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n^{1}}},False,0.0417,0.1842,0.429
+24,series,photo,adaptive,11,photo,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n}},False,0.0833,0.0049,0.294
+24,series,photo,adaptive,22,photo,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n}},False,0.0833,0.0054,0.295
+24,series,photo,adaptive,33,photo,\sum_{n=1}^{\infty} \frac{1}{n^{3}},\sum_{n=1}^{\infty}{\frac{1}{n}},False,0.0833,0.0051,0.297
+25,simplify,clean,baseline,11,,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0,0.218
+25,simplify,clean,baseline,22,,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0,0.216
+25,simplify,clean,baseline,33,,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0,0.215
+25,simplify,clean,full,11,,\frac{x^{2}-1}{x-1},{\frac{x^{2}\ \ \ \ 1}{x\ \ \ 1}},False,0.5385,0.0586,0.329
+25,simplify,clean,full,22,,\frac{x^{2}-1}{x-1},{\frac{x^{2}\ \ \ \ 1}{x\ \ \ 1}},False,0.5385,0.077,0.324
+25,simplify,clean,full,33,,\frac{x^{2}-1}{x-1},{\frac{x^{2}\ \ \ \ 1}{x\ \ \ 1}},False,0.5385,0.0728,0.344
+25,simplify,clean,adaptive,11,clean,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0016,0.218
+25,simplify,clean,adaptive,22,clean,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0017,0.208
+25,simplify,clean,adaptive,33,clean,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0015,0.213
+25,simplify,blur,baseline,11,,\frac{x^{2}-1}{x-1},\frac{x^{2}\ -\ 1}{x-\ 1},False,0.2308,0.0,0.231
+25,simplify,blur,baseline,22,,\frac{x^{2}-1}{x-1},\frac{x^{2}\ -\ 1}{x-\ 1},False,0.2308,0.0,0.231
+25,simplify,blur,baseline,33,,\frac{x^{2}-1}{x-1},\frac{x^{2}\ -\ 1}{x-\ 1},False,0.2308,0.0,0.233
+25,simplify,blur,full,11,,\frac{x^{2}-1}{x-1},\frac{x^{2}\ }{x\ \ \ 1},False,0.3846,0.0595,0.253
+25,simplify,blur,full,22,,\frac{x^{2}-1}{x-1},\frac{x^{2}\ }{x\ \ \ 1},False,0.3846,0.0721,0.25
+25,simplify,blur,full,33,,\frac{x^{2}-1}{x-1},\frac{x^{2}\ }{x\ \ \ 1},False,0.3846,0.0613,0.245
+25,simplify,blur,adaptive,11,blur,\frac{x^{2}-1}{x-1},\scriptstyle{\frac{x^{2}-1}{x-1}},True,0.0,0.066,0.322
+25,simplify,blur,adaptive,22,blur,\frac{x^{2}-1}{x-1},\scriptstyle{\frac{x^{2}-1}{x-1}},True,0.0,0.0637,0.327
+25,simplify,blur,adaptive,33,blur,\frac{x^{2}-1}{x-1},\scriptstyle{\frac{x^{2}-1}{x-1}},True,0.0,0.0649,0.33
+25,simplify,noise,baseline,11,,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0,0.221
+25,simplify,noise,baseline,22,,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0,0.226
+25,simplify,noise,baseline,33,,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0,0.216
+25,simplify,noise,full,11,,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0619,0.258
+25,simplify,noise,full,22,,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0631,0.262
+25,simplify,noise,full,33,,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0717,0.256
+25,simplify,noise,adaptive,11,noise,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x\cdot1},False,0.3846,0.0022,0.232
+25,simplify,noise,adaptive,22,noise,\frac{x^{2}-1}{x-1},\frac{x^{2}\ -1}{x\ -1},False,0.1538,0.0031,0.237
+25,simplify,noise,adaptive,33,noise,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x\cdot1},False,0.3846,0.0025,0.221
+25,simplify,lowres,baseline,11,,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0,0.187
+25,simplify,lowres,baseline,22,,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0,0.183
+25,simplify,lowres,baseline,33,,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0,0.182
+25,simplify,lowres,full,11,,\frac{x^{2}-1}{x-1},\frac{x^{2}\ }{x}\begin{array}{l}{1}\\ {\frac{}{1}}\end{array},False,2.3077,0.0214,0.47
+25,simplify,lowres,full,22,,\frac{x^{2}-1}{x-1},\frac{x^{2}\ }{x}\begin{array}{c c}{{1}}\\ {{1}}\end{array},False,2.0,0.0237,0.454
+25,simplify,lowres,full,33,,\frac{x^{2}-1}{x-1},\frac{x^{2}\ }{x}\begin{array}{l}{1}\\ {\frac{1}{1}}\end{array},False,2.3846,0.0231,0.481
+25,simplify,lowres,adaptive,11,lowres,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0223,0.181
+25,simplify,lowres,adaptive,22,lowres,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0207,0.183
+25,simplify,lowres,adaptive,33,lowres,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.018,0.181
+25,simplify,photo,baseline,11,,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0,0.203
+25,simplify,photo,baseline,22,,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0,0.202
+25,simplify,photo,baseline,33,,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0,0.197
+25,simplify,photo,full,11,,\frac{x^{2}-1}{x-1},\scriptstyle{\frac{x^{2}-1}{x-1}},True,0.0,0.129,0.282
+25,simplify,photo,full,22,,\frac{x^{2}-1}{x-1},\scriptstyle{\frac{x^{2}-1}{x-1}},True,0.0,0.127,0.279
+25,simplify,photo,full,33,,\frac{x^{2}-1}{x-1},\scriptstyle{\frac{x^{2}-1}{x-1}},True,0.0,0.1155,0.28
+25,simplify,photo,adaptive,11,photo,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0025,0.194
+25,simplify,photo,adaptive,22,photo,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0032,0.197
+25,simplify,photo,adaptive,33,photo,\frac{x^{2}-1}{x-1},\frac{x^{2}-1}{x-1},True,0.0,0.0032,0.204
+26,simplify,clean,baseline,11,,\left(x+2\right)^{2},\left(\mathcal{U}\ \mp\ \mathcal{Z}\right)^{\mathcal{2}},False,4.4286,0.0,0.363
+26,simplify,clean,baseline,22,,\left(x+2\right)^{2},\left(\mathcal{U}\ \mp\ \widehat{\ }\mathcal{V}\right)^{\ 2},False,4.7143,0.0,0.387
+26,simplify,clean,baseline,33,,\left(x+2\right)^{2},\left(\mathcal{U}\ \mp\ \widehat{\ }\mathcal{V}\right)^{\ 2},False,4.7143,0.0,0.375
+26,simplify,clean,full,11,,\left(x+2\right)^{2},\left(\mathcal{W}\ +\ \Sigma\right)^{\textstyle2},False,2.4286,0.0774,0.304
+26,simplify,clean,full,22,,\left(x+2\right)^{2},\left(\mathcal{W}\ +\ \Sigma\right)^{\textstyle2},False,2.4286,0.0724,0.301
+26,simplify,clean,full,33,,\left(x+2\right)^{2},\left(\mathcal{W}\ +\ \Sigma\right)^{\textstyle2},False,2.4286,0.0814,0.303
+26,simplify,clean,adaptive,11,clean,\left(x+2\right)^{2},\left(\mathcal{U}\ \mp\ \mathcal{Z}\right)^{\mathcal{2}},False,4.4286,0.0016,0.371
+26,simplify,clean,adaptive,22,clean,\left(x+2\right)^{2},\left(\mathcal{U}\ \mp\ \widehat{\ }\mathcal{V}\right)^{\ 2},False,4.7143,0.0021,0.393
+26,simplify,clean,adaptive,33,clean,\left(x+2\right)^{2},\left(\mathcal{U}\ \mp\ \widehat{\ }\mathcal{V}\right)^{\ 2},False,4.7143,0.0018,0.393
+26,simplify,blur,baseline,11,,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0,0.157
+26,simplify,blur,baseline,22,,\left(x+2\right)^{2},\left(x+2\right)^{2},True,0.0,0.0,0.194
+26,simplify,blur,baseline,33,,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0,0.147
+26,simplify,blur,full,11,,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0812,0.19
+26,simplify,blur,full,22,,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0741,0.189
+26,simplify,blur,full,33,,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.081,0.191
+26,simplify,blur,adaptive,11,blur,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0685,0.155
+26,simplify,blur,adaptive,22,blur,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0652,0.154
+26,simplify,blur,adaptive,33,blur,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0753,0.156
+26,simplify,noise,baseline,11,,\left(x+2\right)^{2},\left({}_{*}\!\vphantom Q\ \longrightarrow\ \stackrel{\rightharpoonup}{\ }\sum\right)^{*},False,7.5714,0.0,0.442
+26,simplify,noise,baseline,22,,\left(x+2\right)^{2},"\left(\,_{*}\!\vphantom U\:~\longrightarrow\mathrm{~{\it~C}\atop{\sim}}\right)^{\mathrm{~}\ 2}",False,7.8571,0.0,0.572
+26,simplify,noise,baseline,33,,\left(x+2\right)^{2},"\left(\,\!_{\circ}\!\mathcal{D}\,\longrightarrow\,\stackrel{\circ}{\sim}\right)^{*}",False,7.0,0.0,0.459
+26,simplify,noise,full,11,,\left(x+2\right)^{2},(\alpha+\lambda)^{2},False,1.8571,0.0744,0.181
+26,simplify,noise,full,22,,\left(x+2\right)^{2},(\alpha+\lambda)^{2},False,1.8571,0.0688,0.181
+26,simplify,noise,full,33,,\left(x+2\right)^{2},(\alpha+\lambda)^{2},False,1.8571,0.0741,0.178
+26,simplify,noise,adaptive,11,noise,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0031,0.182
+26,simplify,noise,adaptive,22,noise,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0031,0.179
+26,simplify,noise,adaptive,33,noise,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0034,0.177
+26,simplify,lowres,baseline,11,,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0,0.135
+26,simplify,lowres,baseline,22,,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0,0.141
+26,simplify,lowres,baseline,33,,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0,0.142
+26,simplify,lowres,full,11,,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0232,0.167
+26,simplify,lowres,full,22,,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0282,0.169
+26,simplify,lowres,full,33,,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0249,0.168
+26,simplify,lowres,adaptive,11,lowres,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0225,0.135
+26,simplify,lowres,adaptive,22,lowres,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0289,0.139
+26,simplify,lowres,adaptive,33,lowres,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0293,0.138
+26,simplify,photo,baseline,11,,\left(x+2\right)^{2},\left(x+2\right)^{2},True,0.0,0.0,0.218
+26,simplify,photo,baseline,22,,\left(x+2\right)^{2},\left(x+2\right)^{2},True,0.0,0.0,0.21
+26,simplify,photo,baseline,33,,\left(x+2\right)^{2},\left(x+2\right)^{2},True,0.0,0.0,0.207
+26,simplify,photo,full,11,,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.1478,0.177
+26,simplify,photo,full,22,,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.1591,0.178
+26,simplify,photo,full,33,,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.1393,0.172
+26,simplify,photo,adaptive,11,photo,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0038,0.164
+26,simplify,photo,adaptive,22,photo,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0043,0.16
+26,simplify,photo,adaptive,33,photo,\left(x+2\right)^{2},(x+2)^{2},True,0.0,0.0043,0.168
+27,simplify,clean,baseline,11,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0,0.293
+27,simplify,clean,baseline,22,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0,0.294
+27,simplify,clean,baseline,33,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0,0.296
+27,simplify,clean,full,11,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.1077,0.313
+27,simplify,clean,full,22,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.1117,0.309
+27,simplify,clean,full,33,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.11,0.296
+27,simplify,clean,adaptive,11,clean,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0016,0.286
+27,simplify,clean,adaptive,22,clean,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0021,0.275
+27,simplify,clean,adaptive,33,clean,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.002,0.291
+27,simplify,blur,baseline,11,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0,0.229
+27,simplify,blur,baseline,22,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0,0.219
+27,simplify,blur,baseline,33,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0,0.234
+27,simplify,blur,full,11,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.1304,0.283
+27,simplify,blur,full,22,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.1165,0.295
+27,simplify,blur,full,33,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.1135,0.282
+27,simplify,blur,adaptive,11,blur,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.1102,0.251
+27,simplify,blur,adaptive,22,blur,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.1079,0.243
+27,simplify,blur,adaptive,33,blur,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.1015,0.235
+27,simplify,noise,baseline,11,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0,0.304
+27,simplify,noise,baseline,22,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0,0.31
+27,simplify,noise,baseline,33,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0,0.316
+27,simplify,noise,full,11,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.1223,0.291
+27,simplify,noise,full,22,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.1026,0.281
+27,simplify,noise,full,33,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0928,0.282
+27,simplify,noise,adaptive,11,noise,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0039,0.293
+27,simplify,noise,adaptive,22,noise,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0054,0.272
+27,simplify,noise,adaptive,33,noise,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0052,0.28
+27,simplify,lowres,baseline,11,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0,0.224
+27,simplify,lowres,baseline,22,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0,0.21
+27,simplify,lowres,baseline,33,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0,0.21
+27,simplify,lowres,full,11,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0425,0.294
+27,simplify,lowres,full,22,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0301,0.29
+27,simplify,lowres,full,33,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0297,0.313
+27,simplify,lowres,adaptive,11,lowres,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0364,0.242
+27,simplify,lowres,adaptive,22,lowres,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0319,0.225
+27,simplify,lowres,adaptive,33,lowres,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0337,0.238
+27,simplify,photo,baseline,11,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0001,0.264
+27,simplify,photo,baseline,22,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0001,0.264
+27,simplify,photo,baseline,33,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0001,0.272
+27,simplify,photo,full,11,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.1926,0.276
+27,simplify,photo,full,22,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.2006,0.291
+27,simplify,photo,full,33,,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.177,0.272
+27,simplify,photo,adaptive,11,photo,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0092,0.236
+27,simplify,photo,adaptive,22,photo,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.0087,0.228
+27,simplify,photo,adaptive,33,photo,\sin^{2} x + \cos^{2} x,\sin^{2}x+\cos^{2}x,True,0.0,0.008,0.228
+28,simplify,clean,baseline,11,,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0,0.221
+28,simplify,clean,baseline,22,,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0,0.215
+28,simplify,clean,baseline,33,,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0,0.216
+28,simplify,clean,full,11,,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0732,0.263
+28,simplify,clean,full,22,,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0769,0.269
+28,simplify,clean,full,33,,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0708,0.277
+28,simplify,clean,adaptive,11,clean,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0011,0.214
+28,simplify,clean,adaptive,22,clean,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0018,0.213
+28,simplify,clean,adaptive,33,clean,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0019,0.216
+28,simplify,blur,baseline,11,,\frac{x^{3}-1}{x-1},\frac{x^{5}-1}{x-1},False,0.0769,0.0,0.223
+28,simplify,blur,baseline,22,,\frac{x^{3}-1}{x-1},\frac{x^{5}-1}{x-1},False,0.0769,0.0,0.201
+28,simplify,blur,baseline,33,,\frac{x^{3}-1}{x-1},\frac{x^{5}-1}{x-1},False,0.0769,0.0,0.215
+28,simplify,blur,full,11,,\frac{x^{3}-1}{x-1},\frac{x^{3}}{x}\begin{array}{\begin{array}{l l}{1}\\ {1}\end{array}}\quad1,False,2.8462,0.0653,0.621
+28,simplify,blur,full,22,,\frac{x^{3}-1}{x-1},"\frac{x^{3}}{x}\begin{array}{\begin{array}{l l}{1}\\ {1}\end{array}}\,",False,2.7692,0.0796,0.551
+28,simplify,blur,full,33,,\frac{x^{3}-1}{x-1},\frac{x^{3}}{x}\begin{array}{\begin{array}{l l}{1}\\ {1}\end{array}},False,2.7692,0.0643,0.5
+28,simplify,blur,adaptive,11,blur,\frac{x^{3}-1}{x-1},\scriptstyle{\frac{x^{3}-1}{x-1}},True,0.0,0.0697,0.328
+28,simplify,blur,adaptive,22,blur,\frac{x^{3}-1}{x-1},\scriptstyle{\frac{x^{3}-1}{x-1}},True,0.0,0.0637,0.332
+28,simplify,blur,adaptive,33,blur,\frac{x^{3}-1}{x-1},\scriptstyle{\frac{x^{3}-1}{x-1}},True,0.0,0.0535,0.321
+28,simplify,noise,baseline,11,,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0,0.223
+28,simplify,noise,baseline,22,,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0,0.228
+28,simplify,noise,baseline,33,,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0,0.241
+28,simplify,noise,full,11,,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0847,0.275
+28,simplify,noise,full,22,,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0659,0.263
+28,simplify,noise,full,33,,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0851,0.282
+28,simplify,noise,adaptive,11,noise,\frac{x^{3}-1}{x-1},\frac{x^{3}\ldots}{x\ -1},False,0.5385,0.0029,0.255
+28,simplify,noise,adaptive,22,noise,\frac{x^{3}-1}{x-1},\frac{x^{3}\ldots}{x\ -1},False,0.5385,0.003,0.238
+28,simplify,noise,adaptive,33,noise,\frac{x^{3}-1}{x-1},\frac{x^{3}\ldots}{x\ -1},False,0.5385,0.0028,0.229
+28,simplify,lowres,baseline,11,,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0,0.195
+28,simplify,lowres,baseline,22,,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0001,0.199
+28,simplify,lowres,baseline,33,,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0,0.195
+28,simplify,lowres,full,11,,\frac{x^{3}-1}{x-1},\frac{x^{3}}{x}\begin{array}{\begin{array}{l}{1}\\ {1}\\ {x}\end{array}}\overset,False,3.5385,0.0298,0.591
+28,simplify,lowres,full,22,,\frac{x^{3}-1}{x-1},\frac{x^{3}}{x}\begin{array}{\begin{array}{l}{1}\\ {1}\\ {x}\end{array}}\overset{\dag}{1},False,3.8462,0.0249,0.641
+28,simplify,lowres,full,33,,\frac{x^{3}-1}{x-1},\frac{x^{3}}{x}\begin{array}{\begin{array}{l}{1}\\ {1}\\ {x}\end{array}}\overset,False,3.5385,0.0246,0.586
+28,simplify,lowres,adaptive,11,lowres,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.022,0.184
+28,simplify,lowres,adaptive,22,lowres,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0215,0.196
+28,simplify,lowres,adaptive,33,lowres,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0195,0.196
+28,simplify,photo,baseline,11,,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0,0.215
+28,simplify,photo,baseline,22,,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0,0.218
+28,simplify,photo,baseline,33,,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0,0.218
+28,simplify,photo,full,11,,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.1394,0.274
+28,simplify,photo,full,22,,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.1337,0.27
+28,simplify,photo,full,33,,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.1363,0.276
+28,simplify,photo,adaptive,11,photo,\frac{x^{3}-1}{x-1},{\frac{x^{3}-1}{x-1}},True,0.0,0.0035,0.242
+28,simplify,photo,adaptive,22,photo,\frac{x^{3}-1}{x-1},\frac{x^{3}-1}{x-1},True,0.0,0.0037,0.222
+28,simplify,photo,adaptive,33,photo,\frac{x^{3}-1}{x-1},{\frac{x^{3}-1}{x-1}},True,0.0,0.0034,0.225
+29,simplify,clean,baseline,11,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0,0.299
+29,simplify,clean,baseline,22,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0,0.301
+29,simplify,clean,baseline,33,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0,0.307
+29,simplify,clean,full,11,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0636,0.301
+29,simplify,clean,full,22,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0665,0.338
+29,simplify,clean,full,33,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0792,0.315
+29,simplify,clean,adaptive,11,clean,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0014,0.305
+29,simplify,clean,adaptive,22,clean,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.002,0.29
+29,simplify,clean,adaptive,33,clean,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0017,0.296
+29,simplify,blur,baseline,11,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0,0.293
+29,simplify,blur,baseline,22,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0,0.287
+29,simplify,blur,baseline,33,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0,0.298
+29,simplify,blur,full,11,,\frac{1}{x}+\frac{1}{y},{\frac{1}{r}}+{\frac{1}{y}},False,0.0667,0.0704,0.321
+29,simplify,blur,full,22,,\frac{1}{x}+\frac{1}{y},{\frac{1}{r}}+{\frac{1}{y}},False,0.0667,0.0734,0.298
+29,simplify,blur,full,33,,\frac{1}{x}+\frac{1}{y},{\frac{1}{r}}+{\frac{1}{y}},False,0.0667,0.0621,0.319
+29,simplify,blur,adaptive,11,blur,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0684,0.31
+29,simplify,blur,adaptive,22,blur,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0729,0.287
+29,simplify,blur,adaptive,33,blur,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.065,0.271
+29,simplify,noise,baseline,11,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0,0.291
+29,simplify,noise,baseline,22,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0,0.285
+29,simplify,noise,baseline,33,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0,0.283
+29,simplify,noise,full,11,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0607,0.305
+29,simplify,noise,full,22,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0763,0.299
+29,simplify,noise,full,33,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0603,0.298
+29,simplify,noise,adaptive,11,noise,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0028,0.268
+29,simplify,noise,adaptive,22,noise,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0029,0.262
+29,simplify,noise,adaptive,33,noise,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0033,0.262
+29,simplify,lowres,baseline,11,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}\ +{\frac{1}{y}},False,0.0667,0.0,0.243
+29,simplify,lowres,baseline,22,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}\ +{\frac{1}{y}},False,0.0667,0.0,0.248
+29,simplify,lowres,baseline,33,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}\ +{\frac{1}{y}},False,0.0667,0.0,0.257
+29,simplify,lowres,full,11,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0195,0.263
+29,simplify,lowres,full,22,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0188,0.256
+29,simplify,lowres,full,33,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0267,0.257
+29,simplify,lowres,adaptive,11,lowres,\frac{1}{x}+\frac{1}{y},\frac{1}{\overline{{{z}}}}\ \frac{1}{\overline{{{\nu}}}}\ \frac{1}{\overline{{{y}}}},False,2.6,0.0211,0.593
+29,simplify,lowres,adaptive,22,lowres,\frac{1}{x}+\frac{1}{y},\frac{1}{\overline{{{z}}}}\ \frac{1}{\overline{{{\nu}}}}\ \frac{1}{\overline{{{y}}}},False,2.6,0.0205,0.638
+29,simplify,lowres,adaptive,33,lowres,\frac{1}{x}+\frac{1}{y},\frac{1}{\overline{{{z}}}}\ \overline{{{+}}}^{+}\frac{1}{\overline{{{y}}}},False,2.0667,0.024,0.577
+29,simplify,photo,baseline,11,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0,0.269
+29,simplify,photo,baseline,22,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0,0.277
+29,simplify,photo,baseline,33,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0,0.285
+29,simplify,photo,full,11,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.1471,0.296
+29,simplify,photo,full,22,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.1291,0.286
+29,simplify,photo,full,33,,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.1252,0.28
+29,simplify,photo,adaptive,11,photo,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0026,0.27
+29,simplify,photo,adaptive,22,photo,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0034,0.266
+29,simplify,photo,adaptive,33,photo,\frac{1}{x}+\frac{1}{y},{\frac{1}{x}}+{\frac{1}{y}},True,0.0,0.0034,0.25

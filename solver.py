@@ -4,17 +4,68 @@ import re
 
 x = sp.Symbol('x')
 y_func = sp.Function('y')
-n = sp.Symbol('n', positive=True, integer=True)
+
+TASK_TITLES = {
+    "limit": "Предел",
+    "integral": "Интеграл",
+    "derivative": "Производная",
+    "equation": "Уравнение",
+    "ode": "ОДУ",
+    "series": "Ряд",
+    "simplify": "Упрощение",
+    "unknown": "Неизвестно",
+}
+
+_FUNC_NAMES = (
+    "arcsin", "arccos", "arctan", "sinh", "cosh", "tanh",
+    "sin", "cos", "tan", "cot", "sec", "csc", "ln", "log", "exp", "sqrt",
+)
+
 
 class MathSolver:
     def __init__(self):
         print("🧮 Инициализация математического решателя...")
 
+    @staticmethod
+    def prepare_text_input(text: str) -> str:
+        """Приводит формулу, введённую пользователем текстом, к LaTeX.
+
+        Поддерживаются как LaTeX-записи (\\frac{...}{...}, \\int_{0}^{1} ...),
+        так и упрощённая запись: x^2-5x+6=0, sin(x)/x, lim_{x->0} ...
+        """
+        s = text.strip()
+        # убираем обрамление $...$, $$...$$, `...` и блоки кода
+        s = re.sub(r'^```[a-zA-Z]*\s*|\s*```$', '', s).strip()
+        s = s.strip('`').strip()
+        if s.startswith('$$') and s.endswith('$$'):
+            s = s[2:-2]
+        elif s.startswith('$') and s.endswith('$'):
+            s = s[1:-1]
+        s = s.replace('\u2212', '-').replace('\u2013', '-').replace('\u2014', '-')
+        s = s.replace('\u00b7', r'\cdot ').replace('\u00d7', r'\times ')
+        s = s.replace('\u221e', r'\infty ').replace('\u2192', r' \to ')
+        s = re.sub(r'\binfinity\b', r'\\infty', s)
+        s = re.sub(r'\s*->\s*', r' \\to ', s)
+        s = re.sub(r'\\to(?=[A-Za-z0-9])', r'\\to ', s)
+        # lim_{...}, sum_{...}, int_{...} без обратного слеша
+        s = re.sub(r'(?<!\\)\blim\s*_', r'\\lim_', s)
+        s = re.sub(r'(?<!\\)\bsum\s*_', r'\\sum_', s)
+        s = re.sub(r'(?<!\\)\bint\s*(?=_|\^| )', r'\\int', s)
+        # имена функций без обратного слеша: sin(x) -> \sin(x)
+        funcs = "|".join(_FUNC_NAMES)
+        s = re.sub(r'(?<!\\)\b(' + funcs + r')\s*\(', r'\\\1(', s)
+        s = re.sub(r'(?<!\\)\b(' + funcs + r')\s+(?=[a-zA-Z])', r'\\\1 ', s)
+        # y'' -> y'' (штрихи Лейбница не поддерживаются parse_latex)
+        s = ' '.join(s.split()).strip()
+        return s
+
     def _clean_latex(self, latex_expr: str) -> str:
         clean = latex_expr
-        for cmd in ("\\textstyle", "\\displaystyle", "\\scriptstyle"):
+        for cmd in ("\\textstyle", "\\displaystyle", "\\scriptstyle", "\\limits"):
             clean = clean.replace(cmd, "")
-        clean = re.sub(r'\\operatorname\*?\{lim\}', r'\\lim', clean)
+        clean = re.sub(r'\\operatorname\*?\s*\{\s*lim\s*\}', r'\\lim', clean)
+        clean = re.sub(r'\\mathrm\{d\}', 'd', clean)
+        clean = clean.replace('\\dfrac', '\\frac').replace('\\tfrac', '\\frac')
         clean = clean.rstrip(';.,:!?')
         return ' '.join(clean.split()).strip()
 
@@ -66,7 +117,7 @@ class MathSolver:
         raw_expr = expr_match.group(1).strip() if expr_match else clean.split('\\lim')[-1].strip()
         raw_expr = raw_expr.replace('\\left(', '(').replace('\\right)', ')')
         try:
-            func = parse_latex(raw_expr)
+            func = parse_latex(raw_expr).subs(sp.Symbol('e'), sp.E)
         except Exception as e:
             print(f"⚠️ parse_latex для предела: {e}")
             fallback = (raw_expr
@@ -320,32 +371,66 @@ class MathSolver:
         steps.append(f"\\text{{Упрощённое: }} {sp.latex(result)}")
         return self._steps_to_str(steps), sp.latex(result)
 
-    def solve_with_steps(self, latex_expr: str) -> tuple[str, str]:
+    _FAILED_ANSWERS = (
+        "Error",
+        "\\text{нет аналитического решения}",
+        "\\text{сходимость неизвестна}",
+        "\\text{не вычислено}",
+    )
+
+    def solve_task(self, latex_expr: str) -> dict:
+        """Решает задачу и возвращает словарь с шагами, ответом и типом задачи.
+
+        Результат: {"steps": str, "answer": str, "task_type": str,
+                    "title": str, "ok": bool}
+        """
+        task_type = "unknown"
         try:
             clean = self._clean_latex(latex_expr)
             print(f" Очищенный LaTeX: {clean}")
             if "\\sum" in clean:
                 print(" Тип: ряд")
-                return self._solve_series(clean)
-            if "\\lim" in clean:
+                task_type = "series"
+                steps, answer = self._solve_series(clean)
+            elif "\\lim" in clean:
                 print(" Тип: предел")
-                return self._solve_limit(clean)
-            expr = parse_latex(clean)
-            print(f" Распарсено: {expr}, тип: {type(expr)}")
-            task_type = self._detect_type(clean, expr)
-            print(f" Тип задачи: {task_type}")
-            if task_type == "ode":
-                return self._solve_ode(expr)
-            elif task_type == "integral":
-                return self._solve_integral(expr)
-            elif task_type == "derivative":
-                return self._solve_derivative(expr)
-            elif task_type == "equation":
-                return self._solve_equation(expr)
+                task_type = "limit"
+                steps, answer = self._solve_limit(clean)
             else:
-                return self._solve_simplify(expr)
+                expr = parse_latex(clean).subs(sp.Symbol('e'), sp.E)
+                print(f" Распарсено: {expr}, тип: {type(expr)}")
+                task_type = self._detect_type(clean, expr)
+                print(f" Тип задачи: {task_type}")
+                if task_type == "ode":
+                    steps, answer = self._solve_ode(expr)
+                elif task_type == "integral":
+                    steps, answer = self._solve_integral(expr)
+                elif task_type == "derivative":
+                    steps, answer = self._solve_derivative(expr)
+                elif task_type == "equation":
+                    steps, answer = self._solve_equation(expr)
+                else:
+                    task_type = "simplify"
+                    steps, answer = self._solve_simplify(expr)
+            return {
+                "steps": steps,
+                "answer": answer,
+                "task_type": task_type,
+                "title": TASK_TITLES.get(task_type, task_type),
+                "ok": answer not in self._FAILED_ANSWERS,
+            }
         except Exception as e:
             print(f"❌ Общая ошибка: {e}")
             import traceback
             traceback.print_exc()
-            return f"\\text{{Ошибка: {e}}}", "Error"
+            return {
+                "steps": f"\\text{{Ошибка: {e}}}",
+                "answer": "Error",
+                "task_type": task_type,
+                "title": TASK_TITLES.get(task_type, task_type),
+                "ok": False,
+            }
+
+    def solve_with_steps(self, latex_expr: str) -> tuple[str, str]:
+        result = self.solve_task(latex_expr)
+        return result["steps"], result["answer"]

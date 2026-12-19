@@ -21,5 +21,20 @@ answer_*.png
 answer_steps.png
 processed_formula.png
 
+# Локальная база истории решений
+*.db
+*.sqlite3
+
+# Рабочие файлы экспериментов (остаются сводки и графики)
+experiments/**/images/
+experiments/**/records.jsonl
+experiments/_smoke/
+
+# Учебные материалы (не входят в репозиторий)
+Kursovaya*.docx
+Kursovaya*.pptx
+Рассказ*.docx
+Анализ чата*.md
+
 # Прочее
 *.log
