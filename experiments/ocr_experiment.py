@@ -487,20 +487,28 @@ def run(args) -> None:
          "cer_by_condition.png", "{:.2f}"),
     ):
         fig, ax = plt.subplots(figsize=(9, 4.5))
+        all_vals = [summary["by_condition"][p][c][metric]
+                    for p in pipelines for c in conditions]
+        if metric == "accuracy":
+            ax.set_ylim(0, 105)
+            label_offset = 1.5
+        else:
+            top = max(all_vals)
+            ax.set_ylim(0, top * 1.18)
+            label_offset = top * 0.025
         for k, p in enumerate(pipelines):
             vals = [summary["by_condition"][p][c][metric] for c in conditions]
             bars = ax.bar(x + (k - (len(pipelines) - 1) / 2) * width, vals,
                           width, label=PIPELINE_TITLES.get(p, p),
                           color=colors.get(p, None))
             for b, v in zip(bars, vals):
-                ax.text(b.get_x() + b.get_width() / 2, b.get_height() + 1.5,
+                ax.text(b.get_x() + b.get_width() / 2,
+                        b.get_height() + label_offset,
                         fmt.format(v), ha="center", va="bottom", fontsize=8)
         ax.set_xticks(x)
         ax.set_xticklabels([CONDITION_TITLES[c] for c in conditions])
         ax.set_title(title)
         ax.set_ylabel(ylabel)
-        if metric == "accuracy":
-            ax.set_ylim(0, 105)
         ax.grid(axis="y", alpha=0.3)
         ax.legend(fontsize=8)
         fig.tight_layout()

@@ -136,6 +136,64 @@ database.py (SQLite) ──► запись в историю, /history, /stats
 
 Примеры работы бота приведены в каталоге [`examples/`](examples).
 
+## Как протестировать бота
+
+### Полная проверка во ВКонтакте
+
+1. Подготовьте сообщество ВКонтакте:
+   - включите сообщения сообщества: **Управление → Сообщения → Сообщения сообщества → Включены**;
+   - включите Long Poll API: **Управление → Настройки → Работа с API → Long Poll API → Включён**;
+   - там же создайте ключ доступа с правами **«Сообщения сообщества»** и **«Фотографии»**;
+   - при необходимости включите возможности бота в разделе **Сообщения → Настройки для бота**.
+2. Укажите токен в файле `.env` в корне проекта:
+
+   ```env
+   VK_TOKEN=ваш_ключ_доступа
+   ```
+
+3. Запустите бота:
+
+   ```bash
+   python main.py
+   ```
+
+   Дождитесь сообщений «Модель загружена!» и «Бот запущен!». При первом запуске веса pix2tex (около 200 МБ) скачиваются в кэш.
+
+4. Откройте сообщество ВКонтакте и напишите ему. Сценарий проверки:
+   - `/start`, `/help` — бот отвечает приветствием и справкой;
+   - отправьте чёткое фото или скриншот формулы (подойдёт любой чистый скриншот, например изображение из `experiments/_smoke/images/f00_clean.png`, если быстрая проверка эксперимента уже запускалась) — в чат придут сообщения «Получаю фото…», «Распознаю формулу…», «Решаю пошагово…» и картинка «Пошаговое решение:»;
+   - отправьте текст `x^2-5x+6=0`, `\int_0^1 x^2 dx`, `lim_{x->0} sin(x)/x` — бот пришлёт пошаговое решение картинкой;
+   - проверьте `/history` (последние 10 решений) и `/stats` (число решений, распределение по типам, даты первого и последнего решения);
+   - отправьте текст без формулы (например, `привет`) и неизвестную команду `/test` — бот должен подсказать доступные команды и примеры формул.
+
+5. История сохраняется в файл `mathbot.db` в корне проекта. Для изолированной проверки можно задать другой путь переменной окружения `MATHBOT_DB` (PowerShell: `$env:MATHBOT_DB="test_mathbot.db"`).
+
+Если бот не отвечает: проверьте, что сообщения сообщества и Long Poll включены, токен скопирован без пробелов и не истёк, а в консоли нет ошибок авторизации. Если фото не распознаётся — отправьте более чёткое изображение с контрастной формулой на светлом фоне.
+
+### Локальная проверка без ВКонтакте (без токена)
+
+Основные модули можно проверить по отдельности:
+
+```bash
+# 1. Решатель
+python -c "from solver import MathSolver; r=MathSolver().solve_task(MathSolver.prepare_text_input('x^2-5x+6=0')); print(r['ok'], r['task_type'], r['answer'])"
+
+# 2. OCR: быстрая генерация тестовых изображений в gitignored-каталог experiments/_smoke
+python experiments/ocr_experiment.py --limit 1 --seeds 11 --out _smoke
+python -c "from ocr import FormulaRecognizer; print(FormulaRecognizer().recognize(r'experiments/_smoke/images/f00_clean.png'))"
+
+# 3. Рендеринг PNG
+python -c "from solver import MathSolver; from renderer import FormulaRenderer; r=MathSolver().solve_task(MathSolver.prepare_text_input('x^2-5x+6=0')); print(FormulaRenderer.create_steps_image(r['steps'], 'test.png'))"
+
+# 4. История и статистика (отдельная временная БД)
+set MATHBOT_DB=test_mathbot.db
+python -c "from database import HistoryDB; db=HistoryDB(); db.add_record(1,'text','x^2=1','equation','-1,\\; 1'); print(db.get_history(1)); print(db.get_stats(1))"
+```
+
+Ожидаемый результат: решатель выводит `True equation 2,\; 3`; OCR — строку LaTeX вида `\operatorname{lim}_{x\to0}{\frac{\sin x}{x}}`; рендерер сохраняет `test.png` и печатает путь к файлу; база возвращает одну запись и статистику с `total: 1`.
+
+Сквозная проверка обработчиков ВКонтакте выполняется только с реальным токеном (см. выше).
+
 ## Эксперимент по оценке OCR
 
 В каталоге `experiments/` находятся скрипты для воспроизводимой оценки предобработки изображений:
@@ -152,10 +210,8 @@ database.py (SQLite) ──► запись в историю, /history, /stats
 ```bash
 python experiments/ablation.py
 python experiments/ocr_experiment.py
-python experiments/ocr_experiment.py --limit 5   # быстрая проверка
+python experiments/ocr_experiment.py --limit 1 --seeds 11 --out _smoke   # быстрая проверка в experiments/_smoke
 ```
-
-Результаты и графики сохраняются в `experiments/results/` (`summary.md`, `summary.json`, `results.csv`, PNG-графики).
 
 Результаты и графики сохраняются в `experiments/results/` (`summary.md`, `summary.json`, `results.csv`, PNG-графики); результаты абляции — в `experiments/ablation_results/`.
 
